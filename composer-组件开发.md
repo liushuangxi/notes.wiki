@@ -25,6 +25,7 @@
     }
 }
 </pre>
+
 ##使用
 ###composer.json
 <pre>
@@ -40,3 +41,7 @@
   ]
 }
 </pre>
+1. require: [参考](http://docs.phpcomposer.com/02-libraries.html#Branches)<br>
+  说明： dev-master: 只更新master分支代码； *: 更新所有代码；
+2. repositories: [参考](http://docs.phpcomposer.com/04-schema.html#repositories)<br>
+  说明： type: 版本控制资源库； url: 资源链接地址；
