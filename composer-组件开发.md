@@ -9,8 +9,8 @@ Src/
  1. 命名空间是区分大小写的。
  2. Demo.php中需声明命名空间Demo\Demo(第二个Demo表示Demo目录)
 ###composer.json
-<pre>
 
+<pre>
 {
     "name": "demo/demo",
     "description": "demo",
