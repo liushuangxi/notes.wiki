@@ -8,5 +8,5 @@
 ### 7. [结构化查询](https://github.com/liushuangxi/notes/wiki/结构化查询)
 ### 8. [排序](https://github.com/liushuangxi/notes/wiki/排序)
 ### 9. [分布式搜索](https://github.com/liushuangxi/notes/wiki/分布式搜索)
-### 10.[索引管理](https://github.com/liushuangxi/notes/wiki/索引管理)
-### 11.[深入分片](https://github.com/liushuangxi/notes/wiki/深入分片)
+### 10. [索引管理](https://github.com/liushuangxi/notes/wiki/索引管理)
+### 11. [深入分片](https://github.com/liushuangxi/notes/wiki/深入分片)
