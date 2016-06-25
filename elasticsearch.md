@@ -10,3 +10,6 @@
 ### 9. [分布式搜索](https://github.com/liushuangxi/notes/wiki/分布式搜索)
 ### 10. [索引管理](https://github.com/liushuangxi/notes/wiki/索引管理)
 ### 11. [深入分片](https://github.com/liushuangxi/notes/wiki/深入分片)
+### 12. [结构化搜索](https://github.com/liushuangxi/notes/wiki/结构化搜索)
+### 13. [全文搜索](https://github.com/liushuangxi/notes/wiki/全文搜索)
+### 14. [多字段搜索](https://github.com/liushuangxi/notes/wiki/多字段搜索)
