@@ -13,6 +13,8 @@ sudo pip install --upgrade youtube-dl
 </pre>
 
 ### ffmpeg [参考](http://www.oschina.net/question/12_226076)
+<pre>
 sudo add-apt-repository ppa:kirillshkrogalev/ffmpeg-next
 sudo apt-get update
 sudo apt-get install ffmpeg
+</pre>
