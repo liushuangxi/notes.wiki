@@ -18,3 +18,6 @@ sudo add-apt-repository ppa:kirillshkrogalev/ffmpeg-next
 sudo apt-get update
 sudo apt-get install ffmpeg
 </pre>
+
+### 使用
+* [PHP](https://github.com/liushuangxi/tools/blob/master/Video/downSM.php)
