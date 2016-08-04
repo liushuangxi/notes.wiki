@@ -28,6 +28,6 @@ NOT LIKE comparison operators
 make one of the strings a binary string.
 
 * ### 3.3.4.8 Counting Rows
-　　* If you name columns to select in addition to the COUNT() value, a GROUP BY clause should be present that names those same columns
+   * If you name columns to select in addition to the COUNT() value, a GROUP BY clause should be present that names those same columns
 
 * ### 3.3.4.9 Using More Than one Table
