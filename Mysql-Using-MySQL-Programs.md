@@ -6,7 +6,7 @@
 TCP     TCP/IP connection to local or remote server      All
 SOCKET  Unix socket file connection to local server      Unix only
 PIPE    Named-pipe connection to local or remote server  Windows only
-MEMORY  Shared-memory connection to local server Windows only
+MEMORY  Shared-memory connection to local server         Windows only
 </pre>
 
 * ### 4.2.3 Specifying Program Options
