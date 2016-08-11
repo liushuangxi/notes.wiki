@@ -12,24 +12,26 @@ service rabbitmq-server start
 </pre>
 
 ##用户管理##
-* 新增一个用户
+* [使用说明](http://www.rabbitmq.com/man/rabbitmqctl.1.man.html)
+* 新增用户
 <pre>
-rabbitmqctl  add_user  Username  Password
+rabbitmqctl add_user <username> <password>
 </pre>
-* 删除一个用户
+* 删除用户
 <pre>
-rabbitmqctl  delete_user  Username
+rabbitmqctl delete_user <username>
 </pre>
-* 修改用户的密码
+* 修改用户密码
 <pre>
-rabbitmqctl  change_password  Username  Newpassword
+rabbitmqctl change_password <username> <newpassword>
 </pre>
-* 查看当前用户列表
+* 查看用户列表
 <pre>
-rabbitmqctl  list_users 
+rabbitmqctl list_users
 </pre>
 
 ##用户角色##
+* [使用说明](http://www.rabbitmq.com/man/rabbitmqctl.1.man.html)
 * 超级管理员(administrator)
 * 监控者(monitoring)
 * 策略制定者(policymaker) 
@@ -37,5 +39,24 @@ rabbitmqctl  list_users
 * 其他
 * 设置用户角色
 <pre>
-rabbitmqctl  set_user_tags  User  Tag 
+rabbitmqctl set_user_tags <username> <tag> ...
+</pre>
+
+##VHOST设置##
+* [使用说明](http://www.rabbitmq.com/man/rabbitmqctl.1.man.html)
+* 新增vhost
+<pre>
+rabbitmqctl add_vhost <vhost>
+</pre>
+* 删除vhost
+<pre>
+rabbitmqctl delete_vhost <vhost>
+</pre>
+* 查看vhost列表
+<pre>
+rabbitmqctl list_vhosts [<vhostinfoitem> ...]
+</pre>
+* 设置用户权限
+<pre>
+rabbitmqctl set_permissions [-p <vhost>] <user> <conf> <write> <read>
 </pre>
