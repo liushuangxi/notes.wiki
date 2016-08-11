@@ -1,4 +1,4 @@
-[官方教程](http://www.rabbitmq.com/download.html)    [使用说明](https://geewu.gitbooks.io/rabbitmq-quick/content/index.html)
+[官方教程](http://www.rabbitmq.com/download.html)    [使用说明](https://geewu.gitbooks.io/rabbitmq-quick/content/index.html)    [集群部署](www.jianshu.com/p/db0f5496f0d2asdf)
 ##apt-get##
 ###安装###
 <pre>
@@ -6,6 +6,7 @@ echo 'deb http://www.rabbitmq.com/debian/ testing main' | sudo tee /etc/apt/sour
 sudo apt-get update
 sudo apt-get install rabbitmq-server
 </pre>
+
 ###启动###
 <pre>
 service rabbitmq-server start
