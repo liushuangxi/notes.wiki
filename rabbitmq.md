@@ -1,4 +1,4 @@
-[官方教程](http://www.rabbitmq.com/download.html)    [使用说明](https://geewu.gitbooks.io/rabbitmq-quick/content/index.html)    [集群部署](www.jianshu.com/p/db0f5496f0d2asdf)
+[官方教程](http://www.rabbitmq.com/download.html)    [使用说明](https://geewu.gitbooks.io/rabbitmq-quick/content/index.html)    [集群部署](http://www.jianshu.com/p/db0f5496f0d2asdf)
 ##apt-get##
 ###安装###
 <pre>
