@@ -1,4 +1,4 @@
-[官方教程](http://www.rabbitmq.com/download.html)
+[官方教程](http://www.rabbitmq.com/download.html)    [使用说明](https://geewu.gitbooks.io/rabbitmq-quick/content/index.html)
 ##apt-get##
 ###安装###
 <pre>
