@@ -10,7 +10,7 @@ $HOME/.erlang.cookie
 
 ###后台运行 RabbitMQ###
 <pre>
-非主机上运行
+所有机器上运行
 
 rabbitmqctl stop
 rabbitmq-server -detached
@@ -71,4 +71,8 @@ sudo haproxy -f /etc/haproxy/haproxy.cfg
 * 重启
 <pre>
 service haproxy restart
+</pre>
+###使用###
+<pre>
+使用/etc/haproxy/haproxy.cfg中配置的host-01:8000连接RabbitMQ，效果和host-01:5672一致
 </pre>
