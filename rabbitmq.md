@@ -23,7 +23,7 @@ service rabbitmq-server start
 rabbitmq-plugins enable rabbitmq_management
 
 访问：http://server-name:15672/
-说明：guest(默认账号)只能在本机(localhost)登陆, 远程登陆需使用新创建账号。
+说明：guest(默认账号)只能在本机(localhost)登陆, 远程登陆需使用新创建的账号。
 </pre>
 
 ##用户管理##
