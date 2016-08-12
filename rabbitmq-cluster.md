@@ -1,4 +1,4 @@
-##集群##
+##集群##    [RabbitMQ安装](https://github.com/liushuangxi/notes/wiki/rabbitmq)
 ###设置 Erlang Cookie###
 <pre>
 将主机上的.erlang.cookie复制到其他机器上(Erlang通信需要)
@@ -72,6 +72,7 @@ sudo haproxy -f /etc/haproxy/haproxy.cfg
 <pre>
 service haproxy restart
 </pre>
+
 ###使用###
 <pre>
 使用/etc/haproxy/haproxy.cfg中配置的host-01:8000连接RabbitMQ，效果和host-01:5672一致
