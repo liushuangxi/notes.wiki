@@ -1,19 +1,32 @@
-[官方教程](http://www.rabbitmq.com/download.html)    [使用说明](https://geewu.gitbooks.io/rabbitmq-quick/content/index.html)    [集群部署](http://www.jianshu.com/p/db0f5496f0d2)    [集群部署](https://github.com/liushuangxi/notes/wiki/rabbitmq-cluster/)
-##apt-get##
-###安装###
+##资料##
+* [文件下载-官方](http://www.rabbitmq.com/download.html)    
+* [快速入门](https://geewu.gitbooks.io/rabbitmq-quick/content/index.html)    
+* [命令介绍](http://www.rabbitmq.com/man/rabbitmqctl.1.man.html)
+* [集群部署-参考](http://www.jianshu.com/p/db0f5496f0d2)
+* [集群部署](https://github.com/liushuangxi/notes/wiki/rabbitmq-cluster/)
+
+##安装##
+###erlang###
+<pre>
+sudo apt-get install erlang erlang-doc
+</pre>
+###rabbitmq-server###
 <pre>
 echo 'deb http://www.rabbitmq.com/debian/ testing main' | sudo tee /etc/apt/sources.list.d/rabbitmq.list
 sudo apt-get update
 sudo apt-get install rabbitmq-server
-</pre>
 
-###启动###
-<pre>
 service rabbitmq-server start
+</pre>
+###rabbitmq-management###
+<pre>
+rabbitmq-plugins enable rabbitmq_management
+
+访问：http://server-name:15672/
+说明：guest(默认账号)只能在本机(localhost)登陆, 远程登陆需使用新创建账号。
 </pre>
 
 ##用户管理##
-* [使用说明](http://www.rabbitmq.com/man/rabbitmqctl.1.man.html)
 * 新增用户
 <pre>
 rabbitmqctl add_user \<username> \<password>
@@ -32,7 +45,6 @@ rabbitmqctl list_users
 </pre>
 
 ##用户角色##
-* [使用说明](http://www.rabbitmq.com/man/rabbitmqctl.1.man.html)
 * 超级管理员(administrator)
 * 监控者(monitoring)
 * 策略制定者(policymaker) 
@@ -44,7 +56,6 @@ rabbitmqctl set_user_tags \<username> \<tag> ...
 </pre>
 
 ##VHOST设置##
-* [使用说明](http://www.rabbitmq.com/man/rabbitmqctl.1.man.html)
 * 新增vhost
 <pre>
 rabbitmqctl add_vhost \<vhost>
