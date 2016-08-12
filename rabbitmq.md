@@ -73,3 +73,29 @@ rabbitmqctl list_vhosts [\<vhostinfoitem> ...]
 rabbitmqctl set_permissions [-p \<vhost>] \<user> \<conf> \<write> \<read>
 </pre>
 
+##集群设置##
+* 开启应用
+<pre>
+rabbitmqctl start_app
+</pre>
+* 关闭应用
+<pre>
+rabbitmqctl stop_app
+</pre>
+* 加入集群
+<pre>
+rabbitmqctl join_cluster \<clusternode> [--ram]
+注意:关闭应用后使用
+</pre>
+* 集群状态
+<pre>
+rabbitmqctl cluster_status
+</pre>
+* 设置集群名字
+<pre>
+rabbitmqctl set_cluster_name name
+</pre>
+* 修改节点名字
+<pre>
+rabbitmqctl rename_cluster_node oldnode1 newnode1 [oldnode2] [newnode2 ...]
+</pre>
