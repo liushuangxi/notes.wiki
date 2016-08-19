@@ -59,9 +59,9 @@ listen rabbitmq host-01:8000
         mode tcp
         log global
         retries 3
-        contimeout      5000
-        clitimeout      5000
-        srvtimeout      5000
+        timeout connect 5s
+        timeout client  5s
+        timeout server  5s
         option tcplog
         option persist
         balance leastconn
@@ -81,3 +81,7 @@ service haproxy restart
 <pre>
 使用/etc/haproxy/haproxy.cfg中配置的host-01:8000连接RabbitMQ，效果和host-01:5672一致
 </pre>
+
+###问题###
+* [镜像队列故障恢复](http://www.360doc.com/content/15/0312/15/20874412_454584335.shtml)
+* haproxy 超时时间设置，影响程序的连接时间
