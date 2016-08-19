@@ -31,8 +31,8 @@ nodeN # rabbitmqctl start_app
 
 ###设置镜像队列策略###
 <pre>
-任意机器上运行
-rabbitmqctl set_policy ha-all "^" '{"ha-mode":"all"}'
+任意机器上运行(vhost:vhost名字)
+rabbitmqctl -p vhost set_policy ha-all ".*" '{"ha-mode":"all"}'
 </pre>
 
 ##HAPROXY##
@@ -68,13 +68,9 @@ listen rabbitmq host-01:8000
         server rmq-01 host-01:5672 check
         server rmq-02 host-02:5672 check
 </pre>
-* 检查文件
+* 启动
 <pre>
 sudo haproxy -f /etc/haproxy/haproxy.cfg 
-</pre>
-* 重启
-<pre>
-service haproxy restart
 </pre>
 
 ###使用###
@@ -84,4 +80,8 @@ service haproxy restart
 
 ###问题###
 * [镜像队列故障恢复](http://www.360doc.com/content/15/0312/15/20874412_454584335.shtml)
+<pre>
+A/B两台机器,B加入A
+当A挂掉的时候,必须停掉所有机器,再启动A,然后在30s内启动剩余机器。
+</pre>
 * haproxy 超时时间设置，影响程序的连接时间
