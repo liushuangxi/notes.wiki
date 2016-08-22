@@ -3,6 +3,8 @@
 
 [集群介绍](https://www.rabbitmq.com/clustering.html)
 
+[延时队列](https://github.com/rabbitmq/rabbitmq-delayed-message-exchange)
+
 ###设置 Erlang Cookie###
 <pre>
 将主机上的.erlang.cookie复制到其他机器上(Erlang通信需要)
