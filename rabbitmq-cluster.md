@@ -35,7 +35,7 @@ nodeN # rabbitmqctl start_app
 rabbitmqctl -p vhost set_policy ha-all ".*" '{"ha-mode":"all"}'
 </pre>
 
-##HAPROXY##
+##HaProxy##
 ###安装###
 <pre>
 apt-get install haproxy
@@ -80,8 +80,8 @@ sudo haproxy -f /etc/haproxy/haproxy.cfg
 
 ###问题###
 * [镜像队列故障恢复](http://www.360doc.com/content/15/0312/15/20874412_454584335.shtml)
-<pre>
-A/B两台机器,B加入A
-当A挂掉的时候,必须停掉所有机器,再启动A,然后在30s内启动剩余机器。
-</pre>
 * haproxy 超时时间设置，影响程序的连接时间
+* 队列同步，否则会造成数据丢失
+<pre>
+rabbitmq sync_queue [-p \<vhost>] queue
+</pre>
