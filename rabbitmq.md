@@ -1,6 +1,6 @@
 ##资料##
 * [文件下载-官方](http://www.rabbitmq.com/download.html)    
-* [命令介绍-官方](http://www.rabbitmq.com/man/rabbitmqctl.1.man.html)
+* [命令介绍-官方](https://www.rabbitmq.com/manpages.html)
 * [文档说明-官方](https://www.rabbitmq.com/documentation.html)
 * [快速入门](https://geewu.gitbooks.io/rabbitmq-quick/content/index.html)
 * [集群部署-参考](http://www.jianshu.com/p/db0f5496f0d2)
