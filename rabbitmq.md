@@ -46,6 +46,7 @@ rabbitmqctl list_users
 </pre>
 
 ##用户角色##
+* [角色说明](https://www.rabbitmq.com/management.html)
 * 超级管理员(administrator)
 * 监控者(monitoring)
 * 策略制定者(policymaker) 
