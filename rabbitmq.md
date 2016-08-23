@@ -1,7 +1,11 @@
 ##资料##
 * [安装](http://www.rabbitmq.com/download.html)    
 * [文档](https://www.rabbitmq.com/documentation.html)
-* [集群](https://www.rabbitmq.com/clustering.html)
+  * [Clustering ](https://www.rabbitmq.com/clustering.html)
+  * [Highly Available](https://www.rabbitmq.com/ha.html)
+  * [rabbitmqctl](https://www.rabbitmq.com/man/rabbitmqctl.1.man.html)
+  * [Configuration](https://www.rabbitmq.com/configure.html)
+  * [rabbitmq-env.conf](https://www.rabbitmq.com/man/rabbitmq-env.conf.5.man.html)
 * [集群部署](https://github.com/liushuangxi/notes/wiki/rabbitmq-cluster/)
 
 ##安装##
@@ -28,9 +32,9 @@ rabbitmq-plugins enable rabbitmq_management
 </pre>
 
 ###[rabbitmq_delayed_message_exchange](https://github.com/rabbitmq/rabbitmq-delayed-message-exchange)###
-* plugins目录：/usr/lib/rabbitmq/lib/rabbitmq_server-3.6.5/plugins(ubuntu)
-* 下载:[rabbitmq_delayed_message_exchange](http://www.rabbitmq.com/community-plugins.html) 插件到plugins目录
-* 安装:rabbitmq-plugins enable rabbitmq_delayed_message_exchange
+* plugins目录：/usr/lib/rabbitmq/lib/rabbitmq_server-3.6.5/plugins**(ubuntu)**
+* 下载 [rabbitmq_delayed_message_exchange](http://www.rabbitmq.com/community-plugins.html) 插件到plugins目录
+* rabbitmq-plugins enable rabbitmq_delayed_message_exchange
 
 ##用户管理##
 * 新增用户
