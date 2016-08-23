@@ -1,12 +1,6 @@
 ##集群##
 [RabbitMQ安装](https://github.com/liushuangxi/notes/wiki/rabbitmq)
 
-[集群介绍](https://www.rabbitmq.com/clustering.html)
-
-[延时队列](https://github.com/rabbitmq/rabbitmq-delayed-message-exchange)
-
-[环境配置](https://github.com/rabbitmq/rabbitmq-server/blob/stable/docs/rabbitmq.config.example)
-
 ###设置 Erlang Cookie###
 <pre>
 将主机上的.erlang.cookie复制到其他机器上(Erlang通信需要)
