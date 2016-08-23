@@ -1,9 +1,7 @@
 ##资料##
-* [文件下载-官方](http://www.rabbitmq.com/download.html)    
-* [命令介绍-官方](https://www.rabbitmq.com/manpages.html)
-* [文档说明-官方](https://www.rabbitmq.com/documentation.html)
-* [快速入门](https://geewu.gitbooks.io/rabbitmq-quick/content/index.html)
-* [集群部署-参考](http://www.jianshu.com/p/db0f5496f0d2)
+* [安装](http://www.rabbitmq.com/download.html)    
+* [文档](https://www.rabbitmq.com/documentation.html)
+* [集群](https://www.rabbitmq.com/clustering.html)
 * [集群部署](https://github.com/liushuangxi/notes/wiki/rabbitmq-cluster/)
 
 ##安装##
@@ -11,6 +9,7 @@
 <pre>
 sudo apt-get install erlang erlang-doc
 </pre>
+
 ###rabbitmq-server###
 <pre>
 echo 'deb http://www.rabbitmq.com/debian/ testing main' | sudo tee /etc/apt/sources.list.d/rabbitmq.list
@@ -19,13 +18,19 @@ sudo apt-get install rabbitmq-server
 
 service rabbitmq-server start
 </pre>
+
 ###rabbitmq-management###
 <pre>
 rabbitmq-plugins enable rabbitmq_management
 
-访问：http://server-name:15672/
+访问：http://serverName:15672/
 说明：guest(默认账号)只能在本机(localhost)登陆, 远程登陆需使用新创建的账号。
 </pre>
+
+###[rabbitmq_delayed_message_exchange](https://github.com/rabbitmq/rabbitmq-delayed-message-exchange)###
+* plugins目录：/usr/lib/rabbitmq/lib/rabbitmq_server-3.6.5/plugins(ubuntu)
+* 下载:[rabbitmq_delayed_message_exchange](http://www.rabbitmq.com/community-plugins.html) 插件到plugins目录
+* 安装:rabbitmq-plugins enable rabbitmq_delayed_message_exchange
 
 ##用户管理##
 * 新增用户
