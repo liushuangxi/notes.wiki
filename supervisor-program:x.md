@@ -17,7 +17,7 @@
 
 ###numprocs###
 * 进程数量
-* _numprocs_ > 1 时，_process_name_ 必须包含 %(process_num)s
+* _numprocs_ > 1 时，_process_name_ 必须包含 %(process_num)s 或 %(process_num)02d
 
 ###numprocs_start###
 * 启动进程数量
@@ -48,14 +48,17 @@
 ###killasgroup###
 ###user###
 ###redirect_stderr###
+
 ###stdout_logfile###
 * 输出日志文件
+
 ###stdout_logfile_maxbytes###
 ###stdout_logfile_backups###
 ###stdout_capture_maxbytes###
 ###stdout_events_enabled###
 ###stderr_logfile###
 * 错误日志文件
+
 ###stderr_logfile_maxbytes###
 ###stderr_logfile_backups###
 ###stderr_capture_maxbytes###
