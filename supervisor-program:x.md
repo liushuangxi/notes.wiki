@@ -37,3 +37,17 @@
 
 ###startretries###
 * 重试次数
+
+###autorestart###
+* 自动重启
+
+###exitcodes###
+###stopsignal###
+###stopwaitsecs###
+######
+######
+######
+######
+######
+######
+######
