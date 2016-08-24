@@ -79,7 +79,7 @@ sudo haproxy -f /etc/haproxy/haproxy.cfg
 ###问题###
 * [镜像队列故障恢复](http://www.360doc.com/content/15/0312/15/20874412_454584335.shtml)
 * haproxy 超时时间设置，影响程序的连接时间
-* 队列同步，否则会造成数据丢失
+* [队列同步](https://github.com/liushuangxi/tools/blob/master/Queue/sync_queues.php)，否则会造成数据丢失
 <pre>
 rabbitmq sync_queue [-p \<vhost>] queue
 </pre>
