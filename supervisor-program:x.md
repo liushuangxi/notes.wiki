@@ -44,10 +44,23 @@
 ###exitcodes###
 ###stopsignal###
 ###stopwaitsecs###
-######
-######
-######
-######
-######
-######
-######
+###stopasgroup###
+###killasgroup###
+###user###
+###redirect_stderr###
+###stdout_logfile###
+* 输出日志文件
+###stdout_logfile_maxbytes###
+###stdout_logfile_backups###
+###stdout_capture_maxbytes###
+###stdout_events_enabled###
+###stderr_logfile###
+* 错误日志文件
+###stderr_logfile_maxbytes###
+###stderr_logfile_backups###
+###stderr_capture_maxbytes###
+###stderr_events_enabled###
+###environment###
+###directory###
+###umask###
+###serverurl###
