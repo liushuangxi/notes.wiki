@@ -6,8 +6,16 @@
 * [supervisorctl](https://github.com/liushuangxi/notes/wiki/supervisor-supervisorctl)
 
 ##配置##
-* [unix_http_server](https://github.com/liushuangxi/notes/wiki/supervisor-unix_http_server)
-* [inet_http_server](https://github.com/liushuangxi/notes/wiki/supervisor-inet_http_server)
+* unix_http_server
+  * file
+  * chmod
+  * chown
+  * username
+  * password
+* inet_http_server
+  * port
+  * username
+  * password
 * [supervisord](https://github.com/liushuangxi/notes/wiki/supervisor-supervisord)
 * [supervisorctl](https://github.com/liushuangxi/notes/wiki/supervisor-supervisorctl)
 * [program:x](https://github.com/liushuangxi/notes/wiki/supervisor-program:x)
