@@ -1,0 +1,16 @@
+  * logfile
+  * logfile_maxbytes
+  * logfile_backups
+  * loglevel
+  * pidfile
+  * umask
+  * nodaemon
+  * minfds
+  * minprocs
+  * nocleanup 
+  * childlogdir 
+  * user 
+  * directory 
+  * strip_ansi 
+  * environment 
+  * identifier
