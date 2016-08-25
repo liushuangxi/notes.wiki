@@ -1,4 +1,6 @@
-[官方文档](http://supervisord.org/configuration.html)
+##文档##
+* [配置](http://supervisord.org/configuration.html)
+* [插件](http://supervisord.org/plugins.html)
 
 ##命令##
 * [supervisorctl](https://github.com/liushuangxi/notes/wiki/supervisor-supervisorctl)
