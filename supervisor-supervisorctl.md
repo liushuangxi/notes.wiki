@@ -1,0 +1,32 @@
+* add
+  * 开启/增加活动配置文件
+* clear
+  * 清空进程输出日志文件
+* fg
+* open
+  * 连接远程supervisord进程
+* quit
+  * 退出
+* remove
+  * 关闭/移除活动配置文件
+* restart
+  * 重启进程
+* start
+  * 启动进程
+* stop
+  * 关闭进程
+* update
+  * 重新加载配置文件
+* avail
+  * 显示所有配置的进程
+* exit
+* maintail  
+* pid   
+* reload  
+  * 重启supervisord进程
+* reread
+  * 重新加载守护进程配置文件
+* shutdown  
+* status  
+* tail  
+* version
