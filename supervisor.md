@@ -23,7 +23,6 @@
   * password
   * prompt
   * history_file
-* [supervisorctl命令](https://github.com/liushuangxi/notes/wiki/supervisor-supervisorctl)
 * [program:x](https://github.com/liushuangxi/notes/wiki/supervisor-program:x)
 * include
   * files
