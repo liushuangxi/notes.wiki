@@ -1,0 +1,33 @@
+##类库下载##
+* [源码](http://wkhtmltopdf.org/downloads.html)
+* [32位](http://pan.baidu.com/s/1eRKoLxw)
+* [64位](http://pan.baidu.com/s/1o8H6S1W)
+
+##解压下载文件##
+1. 移动 lib下所有文件 移动到 /usr/local/lib
+2. 移动 include下所有文件移动到 /user/local/include
+
+##安装php扩展##
+* [php-wkhtmltox](https://github.com/mreiferson/php-wkhtmltox)
+<pre>
+  $ phpize
+  $ ./configure
+  $ make
+  $ make install
+</pre>
+
+##配置php.ini##
+<pre>
+extension=phpwkhtmltox.so
+</pre>
+检查php错误日志，查看是否有报错日志
+
+##下边内容保存到 a.php 并运行 php a.php 查看有无此文件/tmp/test_baidu.pdf##
+<pre>
+wkhtmltox_convert('pdf',
+    array('out' => '/tmp/test_baidu.pdf'),
+    array(array('page' => 'http://www.baidu.com/'))
+);
+</pre>
+
+[配置说明](http://www.cs.au.dk/~jakobt/libwkhtmltox_0.10.0_doc/pagesettings.html#pagePdfGlobal)
