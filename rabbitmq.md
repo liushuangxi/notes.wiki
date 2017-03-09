@@ -33,7 +33,7 @@ rabbitmq-plugins enable rabbitmq_management
 
 ###[rabbitmq_delayed_message_exchange](https://github.com/rabbitmq/rabbitmq-delayed-message-exchange)###
 * plugins目录：/usr/lib/rabbitmq/lib/rabbitmq_server-3.6.5/plugins**(ubuntu)**
-* 下载 [rabbitmq_delayed_message_exchange](http://www.rabbitmq.com/community-plugins.html) 插件到plugins目录
+* 下载 [rabbitmq_delayed_message_exchange](https://pan.baidu.com/s/1jHNaq7W) [源](http://www.rabbitmq.com/community-plugins.html) 插件到plugins目录
 * rabbitmq-plugins enable rabbitmq_delayed_message_exchange
 
 ##用户管理##
