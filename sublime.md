@@ -6,4 +6,8 @@ sudo apt-get install sublime-text-installer
 </pre>
 
 ##输入法##
-[参考](http://www.jianshu.com/p/bf05fb3a4709)
+[参考](https://github.com/lyfeyaj/sublime-text-imfix)<br>
+[下载](https://pan.baidu.com/s/1nvugiet)<br>
+<pre>
+./sublime-imfix 并重启
+</pre>
