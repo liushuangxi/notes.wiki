@@ -1,5 +1,5 @@
-##开发
-###目录结构 [示例](https://github.com/liushuangxi/tools/tree/master/composer-plugin)
+## 开发
+### 目录结构 [示例](https://github.com/liushuangxi/tools/tree/master/composer-plugin)
 <pre>
 composer.json
 Src/
@@ -9,7 +9,7 @@ Src/
  1. 命名空间是区分大小写的
  2. Demo.php中需声明命名空间Demo\Demo(第二个Demo表示Demo目录)
 
-###composer.json
+### composer.json
 <pre>
 {
     "name": "demo/demo",
@@ -43,8 +43,8 @@ Src/
  4. autoload: [参考](http://docs.phpcomposer.com/04-schema.html#autoload)<br>
     说明： 表示讲Demo映射到src目录
 
-##使用
-###composer.json
+## 使用
+### composer.json
 <pre>
 {
   "require":{
