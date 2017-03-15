@@ -1,7 +1,7 @@
-##集群##
+## 集群
 [RabbitMQ安装](https://github.com/liushuangxi/notes/wiki/rabbitmq)
 
-###设置 Erlang Cookie###
+### 设置 Erlang Cookie
 <pre>
 将主机上的.erlang.cookie复制到其他机器上(Erlang通信需要)
 
@@ -10,7 +10,7 @@ $HOME/.erlang.cookie
 /var/lib/rabbitmq/.erlang.cookie
 </pre>
 
-###后台运行 RabbitMQ###
+### 后台运行 RabbitMQ
 <pre>
 所有机器上运行
 
@@ -18,7 +18,7 @@ rabbitmqctl stop
 rabbitmq-server -detached
 </pre>
 
-###组建集群###
+### 组建集群
 <pre>
 非主机上运行
 
@@ -27,19 +27,19 @@ nodeN # rabbitmqctl join_cluster rabbit@node
 nodeN # rabbitmqctl start_app
 </pre>
 
-###设置镜像队列策略###
+### 设置镜像队列策略
 <pre>
 任意机器上运行(vhost:vhost名字)
 rabbitmqctl -p vhost set_policy ha-all ".*" '{"ha-mode":"all"}'
 </pre>
 
-##HaProxy##
-###安装###
+## HaProxy
+### 安装
 <pre>
 apt-get install haproxy
 </pre>
 
-###设置###
+### 设置
 * 配置文件
 <pre>
 /etc/haproxy/haproxy.cfg
@@ -71,12 +71,12 @@ listen rabbitmq host-01:8000
 sudo haproxy -f /etc/haproxy/haproxy.cfg 
 </pre>
 
-###使用###
+### 使用
 <pre>
 使用/etc/haproxy/haproxy.cfg中配置的host-01:8000连接RabbitMQ，效果和host-01:5672一致
 </pre>
 
-###问题###
+### 问题
 * [镜像队列故障恢复](http://www.360doc.com/content/15/0312/15/20874412_454584335.shtml)
 * haproxy 超时时间设置，影响程序的连接时间
 * [队列同步](https://github.com/liushuangxi/tools/blob/master/Queue/sync_queues.php)，否则会造成数据丢失
