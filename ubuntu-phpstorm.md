@@ -1,4 +1,4 @@
-##安装
+## 安装
 1. 删除OpenJDK<br>
 <pre>
 sudo apt-get remove openjdk*
