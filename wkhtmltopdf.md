@@ -33,3 +33,9 @@ wkhtmltox_convert('pdf',
 [配置说明](http://www.cs.au.dk/~jakobt/libwkhtmltox_0.10.0_doc/pagesettings.html#pagePdfGlobal)
 
 [配置PDF](https://pan.baidu.com/s/1o8wderC)
+
+## 命令行
+<pre>
+cd 解压目录
+./wkhtmltox url url out.pdf
+</pre>
