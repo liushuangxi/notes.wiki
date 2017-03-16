@@ -8,7 +8,7 @@ cd php-profiler-extension
 phpize
 ./configure
 make
-sudo make install
+make install
 </pre>
 
 ### 添加扩展
