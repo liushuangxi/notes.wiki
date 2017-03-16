@@ -32,22 +32,22 @@ rabbitmq-plugins enable rabbitmq_management
 </pre>
 
 ### [rabbitmq_delayed_message_exchange](https://github.com/rabbitmq/rabbitmq-delayed-message-exchange)
-* plugins目录：/usr/lib/rabbitmq/lib/rabbitmq_server-3.6.5/plugins**(ubuntu)**
+* plugins目录：/usr/lib/rabbitmq/lib/rabbitmq_server-3.6.5/plugins
 * 下载 [rabbitmq_delayed_message_exchange](https://pan.baidu.com/s/1jHNaq7W) [源](http://www.rabbitmq.com/community-plugins.html) 插件到plugins目录
 * rabbitmq-plugins enable rabbitmq_delayed_message_exchange
 
 ## 用户管理
 * 新增用户
 <pre>
-rabbitmqctl add_user \<username> \<password>
+rabbitmqctl add_user &lt;username> &lt;password>
 </pre>
 * 删除用户
 <pre>
-rabbitmqctl delete_user \<username>
+rabbitmqctl delete_user &lt;username>
 </pre>
 * 修改用户密码
 <pre>
-rabbitmqctl change_password \<username> \<newpassword>
+rabbitmqctl change_password &lt;username> &lt;newpassword>
 </pre>
 * 查看用户列表
 <pre>
@@ -63,25 +63,25 @@ rabbitmqctl list_users
 * 其他
 * 设置用户角色
 <pre>
-rabbitmqctl set_user_tags \<username> \<tag> ...
+rabbitmqctl set_user_tags &lt;username> &lt;tag> ...
 </pre>
 
 ## VHOST设置
 * 新增vhost
 <pre>
-rabbitmqctl add_vhost \<vhost>
+rabbitmqctl add_vhost &lt;vhost>
 </pre>
 * 删除vhost
 <pre>
-rabbitmqctl delete_vhost \<vhost>
+rabbitmqctl delete_vhost &lt;vhost>
 </pre>
 * 查看vhost列表
 <pre>
-rabbitmqctl list_vhosts [\<vhostinfoitem> ...]
+rabbitmqctl list_vhosts [&lt;vhostinfoitem> ...]
 </pre>
 * 设置用户权限
 <pre>
-rabbitmqctl set_permissions [-p \<vhost>] \<user> \<conf> \<write> \<read>
+rabbitmqctl set_permissions [-p &lt;vhost>] &lt;user> &lt;conf> &lt;write> &lt;read>
 </pre>
 
 ## 集群设置
@@ -95,7 +95,7 @@ rabbitmqctl stop_app
 </pre>
 * 加入集群
 <pre>
-rabbitmqctl join_cluster \<clusternode> [--ram]
+rabbitmqctl join_cluster &lt;clusternode> [--ram]
 注意:关闭应用后使用
 </pre>
 * 集群状态
