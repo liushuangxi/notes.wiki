@@ -1,4 +1,4 @@
-redis cluster
+## redis cluster
 * [官方教程](http://redis.io/topics/cluster-tutorial#creating-the-cluster)
 * redis-server服务安装
 * 启动多个redis实例
@@ -19,7 +19,7 @@ appendonly yes
 4.[redis-trib](https://github.com/antirez/redis/) 文件位置: src/redis-trib.rb
 </pre>
 
-twemproxy
+## twemproxy
 * [官方教程](https://github.com/twitter/twemproxy)
 * 默认配置文件： conf/nutcracker.yml
 * 需要安装的服务
