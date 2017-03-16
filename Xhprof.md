@@ -27,9 +27,9 @@ Tools::xhprof_tideways_start();
 Tools::xhprof_tideways_end();
 </pre>
 
-## web展示 [参考](https://github.com/phacility/xhprof)
+## web展示 
 
-### xhprof框架下载
+### xhprof框架 [下载](https://github.com/phacility/xhprof)
 <pre>
 cd /data/www
 git clone https://github.com/phacility/xhprof.git
