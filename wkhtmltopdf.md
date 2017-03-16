@@ -36,6 +36,6 @@ wkhtmltox_convert('pdf',
 
 ## 命令行
 <pre>
-cd 解压目录
-./wkhtmltox url url out.pdf
+cd wkhtmltox/bin
+./wkhtmltopdf url url out.pdf
 </pre>
