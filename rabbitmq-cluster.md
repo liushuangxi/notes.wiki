@@ -81,5 +81,5 @@ sudo haproxy -f /etc/haproxy/haproxy.cfg
 * haproxy 超时时间设置，影响程序的连接时间
 * [队列同步](https://github.com/liushuangxi/tools/blob/master/Queue/sync_queues.php)，否则会造成数据丢失
 <pre>
-rabbitmq sync_queue [-p \<vhost>] queue
+rabbitmq sync_queue [-p &lt;vhost>] queue
 </pre>
