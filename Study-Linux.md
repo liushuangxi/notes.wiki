@@ -1,4 +1,4 @@
-## root免密码登录 [参考](http://www.jianshu.com/p/5d02428f313d)
+## root免密码登录
 <pre>
 groupadd wheel
 usermod -G wheel user_name
