@@ -15,3 +15,8 @@ auth       sufficient pam_wheel.so trust user_uid
 apt-get install sshpass
 sshpass -p password ssh root@hostname
 </pre>
+
+## composer更新加速
+<pre>
+composer config -g repo.packagist composer https://packagist.phpcomposer.com
+</pre>
