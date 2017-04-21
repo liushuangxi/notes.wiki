@@ -37,5 +37,10 @@ wkhtmltox_convert('pdf',
 ## 命令行
 <pre>
 cd wkhtmltox/bin
+
+生成pdf
 ./wkhtmltopdf url url out.pdf
+
+生成image
+./wkhtmltoimage url url out.png
 </pre>
