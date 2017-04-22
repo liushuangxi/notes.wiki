@@ -34,7 +34,7 @@ wkhtmltox_convert('pdf',
 
 [配置PDF](https://pan.baidu.com/s/1o8wderC)
 
-## 命令行
+## 命令行 [参考](https://github.com/liushuangxi/htmltopdf)
 <pre>
 cd wkhtmltox/bin
 
