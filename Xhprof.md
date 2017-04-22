@@ -18,10 +18,8 @@ extension=tideways.so
 添加并重启
 </pre>
 
-### 使用
+### 使用 [引入文件](https://github.com/liushuangxi/tools/blob/master/src/Linux/Xhprof.php)
 <pre>
-引入文件 https://github.com/liushuangxi/tools/blob/master/Linux/xhprof.php
-
 Tools::xhprof_tideways_start();
 ......
 Tools::xhprof_tideways_end();
