@@ -33,6 +33,25 @@ nodeN # rabbitmqctl start_app
 rabbitmqctl -p vhost set_policy ha-all ".*" '{"ha-mode":"all"}'
 </pre>
 
+### 故障恢复
+<pre>
+正常节点：rabbit@up；故障节点：rabbit@down
+rabbit@up机器上
+./rabbitmqctl forget_cluster_node rabbit@down
+
+rabbit@down机器上
+cd 安装目录
+
+rm -rf ./var/libs/rabbitmq/*
+
+./rabbitmq-server -detached
+
+./rabbitmqctl stop_app
+./rabbitmqctl join_cluster_node rabbit@up
+./rabbitmqctl start_up
+
+</pre>
+
 ## HaProxy
 ### 安装
 <pre>
