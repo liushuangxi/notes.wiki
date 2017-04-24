@@ -1,5 +1,5 @@
 ## 开发
-### 目录结构 [示例](https://github.com/liushuangxi/tools/tree/master/composer-plugin)
+### 目录结构
 <pre>
 composer.json
 Src/
@@ -53,7 +53,7 @@ Src/
   "repositories": [
     {
       "type": "vcs",
-      "url": "git@github.com:liushuangxi/public.git"
+      "url": "git@github.com:demo/demo.git"
     }
   ]
 }
