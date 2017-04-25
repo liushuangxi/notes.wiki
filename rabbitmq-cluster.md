@@ -13,6 +13,7 @@ $HOME/.erlang.cookie
 ### 后台运行 RabbitMQ
 <pre>
 非主机上运行
+需要在每台机器上设置集群节点的HOST
 
 rabbitmqctl stop
 rabbitmq-server -detached
