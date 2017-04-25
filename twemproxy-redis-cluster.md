@@ -13,10 +13,12 @@ appendonly yes
 </pre>
 **注意：cluster-config-file文件名不可重名，重名时，服务无法启动，也不会报错**<br>
 * 需要安装的服务
+<pre>
 1. ruby环境安装（redis-trib需要）： apt-get install ruby
 2. gem的安装（**需要翻墙**）： apt-get install gem
 3. ruby的redis接口安装： gem install redis
 4. [redis-trib](https://github.com/antirez/redis/) 文件位置: src/redis-trib.rb
+</pre>
 
 ## twemproxy
 * [官方教程](https://github.com/twitter/twemproxy)
