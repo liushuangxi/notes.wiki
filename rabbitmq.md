@@ -8,13 +8,13 @@
   * [rabbitmq-env.conf](https://www.rabbitmq.com/man/rabbitmq-env.conf.5.man.html)
 * [集群部署](https://github.com/liushuangxi/notes/wiki/rabbitmq-cluster/)
 
-## 安装
+## 安装 [源码](https://pan.baidu.com/s/1skCaZTz)
 ### erlang
 <pre>
 sudo apt-get install erlang erlang-doc
 </pre>
 
-### rabbitmq-server
+### rabbitmq-server [源码](https://pan.baidu.com/s/1eRRVX4Y)
 <pre>
 echo 'deb http://www.rabbitmq.com/debian/ testing main' | sudo tee /etc/apt/sources.list.d/rabbitmq.list
 sudo apt-get update
