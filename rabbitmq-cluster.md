@@ -12,7 +12,7 @@ $HOME/.erlang.cookie
 
 ### 后台运行 RabbitMQ
 <pre>
-所有机器上运行
+非主机上运行
 
 rabbitmqctl stop
 rabbitmq-server -detached
@@ -30,12 +30,15 @@ nodeN # rabbitmqctl start_app
 ### 设置镜像队列策略
 <pre>
 任意机器上运行(vhost:vhost名字)
+
 rabbitmqctl -p vhost set_policy ha-all ".*" '{"ha-mode":"all"}'
 </pre>
 
 ### 故障恢复
 <pre>
 正常节点：rabbit@up；故障节点：rabbit@down
+摘除故障节点，以一个新的节点加入集群
+
 rabbit@up机器上
 ./rabbitmqctl forget_cluster_node rabbit@down
 
