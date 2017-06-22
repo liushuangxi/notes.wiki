@@ -20,4 +20,4 @@ sudo apt-get install ffmpeg
 </pre>
 
 ### 使用
-* [PHP](https://github.com/liushuangxi/tools/blob/master/src/Videos.php)
+* [PHP](https://github.com/liushuangxi/tools/blob/master/src/Video/Down.php)
