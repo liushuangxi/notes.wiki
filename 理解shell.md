@@ -18,4 +18,13 @@
 * 后台作业信息
     * jobs
     * jobs -l
-* 作业结束，会突然在窗口显示结束信息
+* 作业结束，会突然在窗口显示结束信息。
+
+## 协程
+* 生成一个子shell；在这个子shell中执行命令。
+* coproc (commands)
+* coproc My_Job { commands; }
+
+## 内部/外部命令
+* 区分：which/type
+* 外部命令
