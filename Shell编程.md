@@ -5,3 +5,4 @@
 3. [Linux文件权限](https://github.com/liushuangxi/notes/wiki/Linux文件权限)
 4. [Vim编辑器](https://github.com/liushuangxi/notes/wiki/Vim编辑器)
 5. [构建基本命令](https://github.com/liushuangxi/notes/wiki/构建基本命令)
+6. [结构化命令](https://github.com/liushuangxi/notes/wiki/结构化命令)
