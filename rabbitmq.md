@@ -6,6 +6,7 @@
   * [rabbitmqctl](https://www.rabbitmq.com/man/rabbitmqctl.1.man.html)
   * [Configuration](https://www.rabbitmq.com/configure.html)
   * [rabbitmq-env.conf](https://www.rabbitmq.com/man/rabbitmq-env.conf.5.man.html)
+  * [交换机类型](https://www.rabbitmq.com/tutorials/tutorial-one-php.html)
 * [集群部署](https://github.com/liushuangxi/notes/wiki/rabbitmq-cluster/)
 
 ## 安装 
