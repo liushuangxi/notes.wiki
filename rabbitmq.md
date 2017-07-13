@@ -7,6 +7,8 @@
   * [Configuration](https://www.rabbitmq.com/configure.html)
   * [rabbitmq-env.conf](https://www.rabbitmq.com/man/rabbitmq-env.conf.5.man.html)
   * [交换机类型](https://www.rabbitmq.com/tutorials/tutorial-one-php.html)
+  * [Time-To-Live Extensions](http://www.rabbitmq.com/ttl.html)
+  * [Dead Letter Exchanges](http://www.rabbitmq.com/dlx.html)
 * [集群部署](https://github.com/liushuangxi/notes/wiki/rabbitmq-cluster/)
 
 ## 安装 
