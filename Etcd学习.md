@@ -1,5 +1,16 @@
-## 文档
+## 教程
 * [学习笔记](https://skyao.gitbooks.io/learning-etcd3/content/)
-* [客户端,管理工具等](https://coreos.com/etcd/docs/latest/integrations.html)
+
+## API
 * [API-V2](https://coreos.com/etcd/docs/latest/v2/api.html)
 * [API-V3](https://coreos.com/etcd/docs/latest/learning/api.html)
+
+## 工具类
+### 管理工具
+* [etcd-browser](https://github.com/henszey/etcd-browser)
+* [etcd-viewer](https://github.com/nikfoundas/etcd-viewer)
+
+## 备份
+* [etcd-backup](https://github.com/fanhattan/etcd-backup)
+* [etcd-dump](https://npmjs.org/package/etcd-dump)
+* [etcdtool](https://github.com/mickep76/etcdtool)
