@@ -14,3 +14,7 @@
 * [etcd-backup](https://github.com/fanhattan/etcd-backup)
 * [etcd-dump](https://npmjs.org/package/etcd-dump)
 * [etcdtool](https://github.com/mickep76/etcdtool)
+
+### PHP客户端
+* [etcd-php](https://github.com/linkorb/etcd-php)
+* [etcd](https://github.com/activecollab/etcd)
