@@ -18,6 +18,8 @@
     * [Store Statistics](https://coreos.com/etcd/docs/latest/v2/api.html#store-statistics)
 * [Members](https://coreos.com/etcd/docs/latest/v2/members_api.html)
 * [Miscellaneous](https://coreos.com/etcd/docs/latest/v2/other_apis.html)
+* [Auth and Security](https://github.com/liushuangxi/notes/wiki/etcd-restful-auth)
+    * [原文](https://coreos.com/etcd/docs/latest/v2/auth_api.html)
 
 ### [gRPC](https://coreos.com/etcd/docs/latest/learning/api.html)
 
