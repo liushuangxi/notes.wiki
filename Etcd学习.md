@@ -23,7 +23,7 @@
 
 ### [gRPC](https://coreos.com/etcd/docs/latest/learning/api.html)
 
-## 工具类
+## [工具类](https://coreos.com/etcd/docs/latest/integrations.html)
 ### 管理工具
 * [etcd-browser](https://github.com/henszey/etcd-browser)
 * [etcd-viewer](https://github.com/nikfoundas/etcd-viewer)
