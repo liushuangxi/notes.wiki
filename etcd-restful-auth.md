@@ -7,7 +7,7 @@
 
 ## Key-Value Resources
 * exact keys
-    * A permission on /foo is for that exact key or directory, not its children or recursively
+    * a permission on /foo is for that exact key or directory, not its children or recursively
 * prefixes
     * /foo* is a prefix that matches /foo recursively, and all keys thereunder, and keys with that prefix
     * .* alone is permission on the full keyspace
