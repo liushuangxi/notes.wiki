@@ -66,3 +66,8 @@ curl https://discovery.etcd.io/new?size=3 https://discovery.etcd.io/3e86b59982e4
 </pre>
 
 ## dns discovery
+### Create DNS SRV records
+### Bootstrap the etcd cluster using DNS
+
+## Proxy
+* When the --proxy flag is set, etcd runs in proxy mode. This proxy mode only supports the etcd v2 API; there are no plans to support the v3 API. Instead, for v3 API support, there will be a new proxy with enhanced features following the etcd 3.0 release.
