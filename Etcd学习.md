@@ -2,7 +2,8 @@
 * [学习笔记](https://skyao.gitbooks.io/learning-etcd3/content/)
 
 ## API
-* [restful api](https://coreos.com/etcd/docs/latest/v2/api.html)
+### Restful Api
+* Client   
     * [Using key TTL](https://coreos.com/etcd/docs/latest/v2/api.html#using-key-ttl)
     * [Waiting for a change](https://coreos.com/etcd/docs/latest/v2/api.html#waiting-for-a-change)
     * Atomic
@@ -11,10 +12,14 @@
         * Atomic Compare-and-Delete
     * [Creating Directories](https://coreos.com/etcd/docs/latest/v2/api.html#creating-directories)
     * [Creating a hidden node](https://coreos.com/etcd/docs/latest/v2/api.html#creating-a-hidden-node)
+* Statistics
     * [Leader Statistics](https://coreos.com/etcd/docs/latest/v2/api.html#leader-statistics)
     * [Self Statistics](https://coreos.com/etcd/docs/latest/v2/api.html#self-statistics)
     * [Store Statistics](https://coreos.com/etcd/docs/latest/v2/api.html#store-statistics)
-* [gRPC](https://coreos.com/etcd/docs/latest/learning/api.html)
+* [Members](https://coreos.com/etcd/docs/latest/v2/members_api.html)
+* [Miscellaneous](https://coreos.com/etcd/docs/latest/v2/other_apis.html)
+
+### [gRPC](https://coreos.com/etcd/docs/latest/learning/api.html)
 
 ## 工具类
 ### 管理工具
