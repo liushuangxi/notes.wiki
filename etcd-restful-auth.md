@@ -1,3 +1,5 @@
+## [原文](https://coreos.com/etcd/docs/latest/v2/auth_api.html)
+
 ## Permission Resources
 * Users: root
 * Roles: ROOT/GUEST
