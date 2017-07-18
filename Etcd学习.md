@@ -25,6 +25,7 @@
 
 ## [工具类](https://coreos.com/etcd/docs/latest/integrations.html)
 ### 管理工具
+* [etcd-console](https://github.com/matishsiao/etcd-console)
 * [etcd-browser](https://github.com/henszey/etcd-browser)
 * [etcd-viewer](https://github.com/nikfoundas/etcd-viewer)
 
