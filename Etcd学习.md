@@ -2,8 +2,8 @@
 * [学习笔记](https://skyao.gitbooks.io/learning-etcd3/content/)
 
 ## API
-* [API-V2](https://coreos.com/etcd/docs/latest/v2/api.html)
-* [API-V3](https://coreos.com/etcd/docs/latest/learning/api.html)
+* [restful api](https://coreos.com/etcd/docs/latest/v2/api.html)
+* [gRPC](https://coreos.com/etcd/docs/latest/learning/api.html)
 
 ## 工具类
 ### 管理工具
