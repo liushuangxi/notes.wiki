@@ -22,7 +22,7 @@
     * [原文](https://coreos.com/etcd/docs/latest/v2/auth_api.html)
 
 ### [gRPC](https://github.com/liushuangxi/notes/wiki/grpc)
-    * [原文](https://coreos.com/etcd/docs/latest/learning/api.html)
+* [etcd api](https://coreos.com/etcd/docs/latest/learning/api.html)
 
 ## [工具类](https://coreos.com/etcd/docs/latest/integrations.html)
 ### 管理工具
