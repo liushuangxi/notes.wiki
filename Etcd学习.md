@@ -36,5 +36,6 @@
 * [etcdtool](https://github.com/mickep76/etcdtool)
 
 ### PHP客户端
+* [etcd-php](https://github.com/ouqiang/etcd-php)
 * [etcd-php](https://github.com/linkorb/etcd-php)
 * [etcd](https://github.com/activecollab/etcd)
