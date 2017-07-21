@@ -11,6 +11,7 @@ protoc --version
 </pre>
 
 ## 生成代码
+### Php
 <pre>
 protoc --php_out=/data/ test.proto
 </pre>
@@ -24,9 +25,27 @@ protoc --php_out=/data/ --plugin=protoc-gen-grpc=grpc_php_plugin test.proto
 <pre>
 syntax = "proto3";
 
-message SearchRequest {
-  required string query = 1;
-  required int32 page_number = 2;
-  required int32 result_per_page = 3;
+package math;
+
+message DivArgs {
+  int64 dividend = 1;
+  int64 divisor = 2;
+}
+
+message DivReply {
+  int64 quotient = 1;
+  int64 remainder = 2;
+}
+
+message FibArgs {
+  int64 limit = 1;
+}
+
+message Num {
+  int64 num = 1;
+}
+
+message FibReply {
+  int64 count = 1;
 }
 </pre>
