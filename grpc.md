@@ -19,7 +19,7 @@ curl -sS https://getcomposer.org/installer | php
 sudo mv composer.phar /usr/local/bin/composer
 </pre>
 
-### gRPC php扩展
+### [gRPC php扩展](https://github.com/grpc/grpc/tree/master/src/php)
 <pre>
 sudo pecl install grpc
 </pre>
