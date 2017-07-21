@@ -13,3 +13,8 @@ protoc --version
 <pre>
 protoc --php_out=/data/ test.proto
 </pre>
+
+### [grpc_php_plugin](https://pan.baidu.com/s/1o8G5F0u)
+<pre>
+protoc --php_out=/data/ --plugin=protoc-gen-grpc=grpc_php_plugin test.proto
+</pre>
