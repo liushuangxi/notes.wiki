@@ -22,7 +22,7 @@ protoc --php_out=/data/ --plugin=protoc-gen-grpc=grpc_php_plugin test.proto
 
 ## Proto(示例)
 <pre>
-syntax = "proto2";
+syntax = "proto3";
 
 message SearchRequest {
   required string query = 1;
