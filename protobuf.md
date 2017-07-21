@@ -1,3 +1,5 @@
+## [语法](http://colobu.com/2015/01/07/Protobuf-language-guide/)
+
 ## 编译器安装
 ### Mac
 <pre>
@@ -9,12 +11,22 @@ protoc --version
 </pre>
 
 ## 生成代码
-### php 
 <pre>
 protoc --php_out=/data/ test.proto
 </pre>
 
-### [grpc_php_plugin](https://pan.baidu.com/s/1o8G5F0u)
+[grpc_php_plugin](https://pan.baidu.com/s/1o8G5F0u)
 <pre>
 protoc --php_out=/data/ --plugin=protoc-gen-grpc=grpc_php_plugin test.proto
+</pre>
+
+## Proto(示例)
+<pre>
+syntax = "proto2";
+
+message SearchRequest {
+  required string query = 1;
+  optional int32 page_number = 2;
+  optional int32 result_per_page = 3;
+}
 </pre>
