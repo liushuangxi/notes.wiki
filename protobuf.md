@@ -7,3 +7,9 @@ brew install protobuf
 
 protoc --version
 </pre>
+
+## 代码生成
+* php 
+<pre>
+protoc --php_out=/data/ test.proto
+</pre>
