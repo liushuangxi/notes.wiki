@@ -2,7 +2,7 @@
 * [学习笔记](https://skyao.gitbooks.io/learning-etcd3/content/)
 
 ## API
-### Restful Api
+### [Restful Api](https://coreos.com/etcd/docs/latest/v2/api.html)
 * Client   
     * [Using key TTL](https://coreos.com/etcd/docs/latest/v2/api.html#using-key-ttl)
     * [Waiting for a change](https://coreos.com/etcd/docs/latest/v2/api.html#waiting-for-a-change)
