@@ -10,12 +10,11 @@ sudo mkdir -p /etc/confd/templates
 </pre>
 
 ## [模版资源](https://github.com/kelseyhightower/confd/blob/master/docs/template-resources.md)
+* [动态加载文章](https://github.com/kelseyhightower/confd/pull/332)
+* [动态加载代码](https://github.com/kelseyhightower/confd/pull/332/commits/4e2eb7e94da569ebaf14c91e5f132d12fc672d60)
 <pre>
-通过(reload_cmd/check_cmd)动态生成的新的模版资源无法自动加载
-因confd启动的时候已将模版资源加载到内存后，没有再进行动态加载
-
-https://github.com/kelseyhightower/confd/pull/332
-https://github.com/kelseyhightower/confd/pull/332/commits/4e2eb7e94da569ebaf14c91e5f132d12fc672d60
+通过(reload_cmd/check_cmd)动态生成的模版资源无法自动加载
+confd启动的时候将模版资源加载到内存，不再对模版资源进行检查
 </pre>
 
 ## [模版](https://github.com/kelseyhightower/confd/blob/master/docs/templates.md)
