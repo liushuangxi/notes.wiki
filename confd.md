@@ -22,3 +22,8 @@ confd启动的时候将模版资源加载到内存，不再对模版资源进行
 ## [配置文件](https://github.com/kelseyhightower/confd/blob/master/docs/configuration-guide.md)
 
 ## [命令行](https://github.com/kelseyhightower/confd/blob/master/docs/command-line-flags.md)
+
+## 问题
+### ERROR client: etcd cluster is unavailable or misconfigured
+* https://github.com/kelseyhightower/confd/pull/329
+* https://github.com/projectcalico/calicoctl/issues/1179
