@@ -1,5 +1,6 @@
 ## 教程
-* [学习笔记](https://skyao.gitbooks.io/learning-etcd3/content/)
+* [安装教程](https://skyao.gitbooks.io/learning-etcd3/content/)
+* [系统讲解](https://yq.aliyun.com/articles/11035?spm=5176.100240.searchblog.119.SzChNX&do=login)
 
 ## API
 ### [Restful Api](https://coreos.com/etcd/docs/latest/v2/api.html)
