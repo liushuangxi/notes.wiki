@@ -3,7 +3,6 @@
 * [系统讲解-简介](https://yq.aliyun.com/articles/11035)
 * [系统讲解-部署集群](https://yq.aliyun.com/articles/29897)
 * [系统讲解-网络层实现](https://yq.aliyun.com/articles/29900)
-* [笔记](https://github.com/liushuangxi/notes/wiki/etcd学习笔记)
 
 ## [Raft协议](https://github.com/maemual/raft-zh_cn/blob/master/raft-zh_cn.md)
 
