@@ -33,6 +33,32 @@ extension=molten.so
 molten.enable                   1/0     开关
 molten.service_name             ''      服务名称(自定义)
 molten.tracing_cli              1/0     开关
+
+上报模块配置
+molten.report_interval          10      上报间隔
+molten.report_limit             10      上报请求上限
+
+控制模块配置
+molten.notify_uri
+
+采样配置
+molten.sampling_type            1/2     采样类别: 1,采样率; 2,请求数
+molten.sampling_request         1       采样请求数
+molten.sampling_rate            1       采样几率
+
+追踪块配置
+molten.span_format              ""      追踪块格式: zipkin/opentracing
+molten.span_id_format           ""      level/random
+
+数据模块
+molten.sink_type                1       数据落地类型: 1,文件; 2,标准输入输出; 3,SYSLOG; 4,CURL发送
+molten.output_type              1       输出类型: 1,全部追踪块; 2:一行输出一个块          
+
+molten.sink_http_uri            ""
+molten.sink_log_path            ""
+molten.sink_syslog_unix_socket  ""
+molten.sink_kafka_brokers       ""
+molten.sink_kafka_topic         ""
 </pre>
 
 ## 测试
@@ -42,4 +68,3 @@ cd example
 sh run.sh
 sh complex.sh
 </pre>
-
