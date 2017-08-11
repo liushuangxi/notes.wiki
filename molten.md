@@ -60,6 +60,7 @@ molten.sink_syslog_unix_socket  ""
 molten.sink_kafka_brokers       ""
 molten.sink_kafka_topic         ""
 </pre>
+[配置定义](https://github.com/chuan-yun/Molten/blob/master/molten.c)
 
 ## 测试
 <pre>
