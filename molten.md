@@ -39,7 +39,7 @@ molten.report_interval          10      上报间隔
 molten.report_limit             10      上报请求上限
 
 控制模块配置
-molten.notify_uri
+molten.notify_uri               ""
 
 采样配置
 molten.sampling_type            1/2     采样类别: 1,采样率; 2,请求数
