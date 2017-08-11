@@ -5,7 +5,6 @@
 ### 创建confdir
 <pre>
 sudo mkdir -p /etc/confd/conf.d 
-OR
 sudo mkdir -p /etc/confd/templates
 </pre>
 
