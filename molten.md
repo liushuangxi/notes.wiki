@@ -13,6 +13,20 @@ docker run -d -p 9411:9411 openzipkin/zipkin
 Mac Docker https://store.docker.com/editions/community/docker-ce-desktop-mac
 </pre>
 
+### Jar内容修改
+<pre>
+mkdir zipkin & cd zipkin
+
+jar xvf zipkin.jar
+
+vim BOOT-INF/classes/zipkin-server-shared.yml
+修改 STORAGE_TYPE 存储类型以及存储设置
+
+rm -f zipkin.jar
+
+jar c0fm zipkin.jar META-INF/MANIFEST.MF BOOT-INF/ META-INF/ org
+</pre>
+
 ### 安装Molten
 <pre>
 wget https://github.com/chuan-yun/Molten/archive/master.zip
