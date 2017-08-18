@@ -27,6 +27,8 @@ rm -f zipkin.jar
 jar c0fm zipkin.jar META-INF/MANIFEST.MF BOOT-INF/ META-INF/ org
 </pre>
 
+### [mysql 建表](https://github.com/openzipkin/zipkin/blob/5f2e29c72119fbf1623b3cb1d934e6f17892dc94/zipkin-storage/mysql/src/main/resources/mysql.sql)
+
 ### 安装Molten
 <pre>
 wget https://github.com/chuan-yun/Molten/archive/master.zip
