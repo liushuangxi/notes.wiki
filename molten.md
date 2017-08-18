@@ -13,9 +13,9 @@ docker run -d -p 9411:9411 openzipkin/zipkin
 Mac Docker https://store.docker.com/editions/community/docker-ce-desktop-mac
 </pre>
 
-### Jar内容修改
+### jar包内容修改
 <pre>
-mkdir zipkin & cd zipkin
+mkdir zipkin && cd zipkin
 
 jar xvf zipkin.jar
 
