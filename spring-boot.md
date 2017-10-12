@@ -7,7 +7,8 @@
 * [SpringApplication](https://docs.spring.io/spring-boot/docs/1.5.2.RELEASE/api/org/springframework/boot/SpringApplication.html)
 
 ### 简易教程
-* [Spring Boot基础教程](http://blog.didispace.com/Spring-Boot基础教程/)
+* [基础教程](http://blog.didispace.com/Spring-Boot基础教程/)
+* [官方指南](http://ifeve.com/spring-boot-documentation/)
 
 ## 安装
 ### Maven
