@@ -7,12 +7,15 @@
 * [SpringApplication](https://docs.spring.io/spring-boot/docs/1.5.2.RELEASE/api/org/springframework/boot/SpringApplication.html)
 
 ## 安装
-### [Maven](https://github.com/liushuangxi/notes/wiki/maven)
+### Maven
+brew install maven
+* [文档](https://maven.apache.org/guides/index.html)
+* [命令](https://maven.apache.org/plugins/index.html)
 
 ### Gradle
 brew update && brew install gradle
-* [文档](http://wiki.jikexueyuan.com/project/GradleUserGuide-Wiki/)
+* [中文文档](http://wiki.jikexueyuan.com/project/GradleUserGuide-Wiki/)
 
 ### Spring Boot CLI
-brew tap pivotal/tap
+brew tap pivotal/tap<br>
 brew install springboot
