@@ -1,10 +1,13 @@
 ## 教程
 * [Spring Boot](http://blog.geekidentity.com/spring/spring_boot_translation/)
-* [Spring Boot Tutorial](https://waylau.gitbooks.io/spring-boot-tutorial/content/)
 * [1.5.2](https://docs.spring.io/spring-boot/docs/1.5.2.RELEASE/reference/htmlsingle/)
 * [2.0.x](https://docs.spring.io/spring-boot/docs/2.0.x/reference/htmlsingle/)
+
 ### Spring Boot
 * [SpringApplication](https://docs.spring.io/spring-boot/docs/1.5.2.RELEASE/api/org/springframework/boot/SpringApplication.html)
+
+### 简易教程
+* [Spring Boot基础教程](http://blog.didispace.com/Spring-Boot基础教程/)
 
 ## 安装
 ### Maven
