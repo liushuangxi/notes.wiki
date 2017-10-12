@@ -3,7 +3,7 @@
 * [1.5.2](https://docs.spring.io/spring-boot/docs/1.5.2.RELEASE/reference/htmlsingle/)
 * [2.0.x](https://docs.spring.io/spring-boot/docs/2.0.x/reference/htmlsingle/)
 ### Spring Boot
-[SpringApplication](https://docs.spring.io/spring-boot/docs/1.5.2.RELEASE/api/org/springframework/boot/SpringApplication.html)
+* [SpringApplication](https://docs.spring.io/spring-boot/docs/1.5.2.RELEASE/api/org/springframework/boot/SpringApplication.html)
 
 ## 安装
 ### [Maven](https://github.com/liushuangxi/notes/wiki/maven)
