@@ -11,6 +11,7 @@
 
 ### Gradle
 brew update && brew install gradle
+* [文档](http://wiki.jikexueyuan.com/project/GradleUserGuide-Wiki/)
 
 ### Spring Boot CLI
 brew tap pivotal/tap
