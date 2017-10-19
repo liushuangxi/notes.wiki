@@ -8,9 +8,8 @@
 
 ### 简易教程
 * [教程](http://blog.didispace.com/Spring-Boot基础教程/)
-* [教程](http://ifeve.com/spring-boot-documentation/)
-* [教程](https://www.bysocket.com/?page_id=1639)
 * [spring-principle](https://www.ibm.com/developerworks/cn/java/j-lo-spring-principle/)
+
 ## 安装
 ### Maven
 brew install maven
