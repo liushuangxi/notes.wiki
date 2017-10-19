@@ -9,6 +9,7 @@
 ### 简易教程
 * [教程](http://blog.didispace.com/Spring-Boot基础教程/)
 * [spring-principle](https://www.ibm.com/developerworks/cn/java/j-lo-spring-principle/)
+* [spring-boot-basics](https://www.ibm.com/developerworks/cn/java/j-spring-boot-basics-perry/index.html)
 
 ## 安装
 ### Maven
