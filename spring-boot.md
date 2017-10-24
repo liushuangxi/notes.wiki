@@ -1,5 +1,4 @@
 ## 教程
-* [Spring Boot](http://blog.geekidentity.com/spring/spring_boot_translation/)
 * [1.5.2](https://docs.spring.io/spring-boot/docs/1.5.2.RELEASE/reference/htmlsingle/)
 * [2.0.x](https://docs.spring.io/spring-boot/docs/2.0.x/reference/htmlsingle/)
 
@@ -7,7 +6,8 @@
 * [SpringApplication](https://docs.spring.io/spring-boot/docs/1.5.2.RELEASE/api/org/springframework/boot/SpringApplication.html)
 
 ### 简易教程
-* [教程](http://blog.didispace.com/Spring-Boot基础教程/)
+* [Spring-Boot基础教程](http://blog.didispace.com/Spring-Boot基础教程/)
+* [spring_boot_translation](http://blog.geekidentity.com/spring/spring_boot_translation/)
 * [spring-principle](https://www.ibm.com/developerworks/cn/java/j-lo-spring-principle/)
 * [spring-boot-basics](https://www.ibm.com/developerworks/cn/java/j-spring-boot-basics-perry/index.html)
 
