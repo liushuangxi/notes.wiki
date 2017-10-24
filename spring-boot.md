@@ -1,6 +1,6 @@
 ## 教程
 * [1.5.2](https://docs.spring.io/spring-boot/docs/1.5.2.RELEASE/reference/htmlsingle/)
-* [1.5.2翻译](http://blog.geekidentity.com/spring/spring_boot_translation/)
+* [1.5.2 翻译](http://blog.geekidentity.com/spring/spring_boot_translation/)
 * [2.0.x](https://docs.spring.io/spring-boot/docs/2.0.x/reference/htmlsingle/)
 
 ### Spring Boot
