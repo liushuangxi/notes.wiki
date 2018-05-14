@@ -21,6 +21,12 @@ git remote set-url origin https://mirrors.tuna.tsinghua.edu.cn/git/homebrew/home
 brew update
 </pre>
 
+## Coding.net
+<pre>
+cd "$(brew --repo)" 
+git remote set-url origin https://git.coding.net/homebrew/homebrew.git
+</pre>
+
 ## 官方
 <pre>
 cd "$(brew --repo)"
