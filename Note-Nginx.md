@@ -1,0 +1,5 @@
+# Socket
+* [Unix/Tcp Socket](https://www.jianshu.com/p/aefe19723667)
+
+# 其他
+* [Nginx Php 工作原理](https://www.jianshu.com/p/d0b858ed5030)
