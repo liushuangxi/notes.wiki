@@ -9,3 +9,4 @@
 
 # 其他
 * [依赖注入和控制反转](https://laravel-china.org/topics/2104/understanding-dependency-injection-and-inversion-of-control)
+* [trait interface abstract 区别](https://blog.csdn.net/ST091ZSC/article/details/64923584)
