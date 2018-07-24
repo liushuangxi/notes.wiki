@@ -8,9 +8,9 @@ XSS
 
 Trait
 * [trait](https://secure.php.net/manual/zh/language.oop5.traits.php)
-* [trait interface abstract 区别](https://blog.csdn.net/ST091ZSC/article/details/64923584)
+* [trait interface abstract](https://blog.csdn.net/ST091ZSC/article/details/64923584)
 
-[自动加载注册](http://php.net/manual/zh/function.spl-autoload-register.php)<br>
+[自动加载](http://php.net/manual/zh/function.spl-autoload-register.php)<br>
 [一致性哈希](https://www.cnblogs.com/lpfuture/p/5796398.html)<br>
 [依赖注入和控制反转](https://laravel-china.org/topics/2104/understanding-dependency-injection-and-inversion-of-control)<br>
 [排序算法](https://www.cnblogs.com/onepixel/articles/7674659.html)
