@@ -12,5 +12,5 @@ $line = explode("_", $line);
 @preg_match_all('/[\x{4e00}-\x{9fff}]+/u', $text, $matches);
 $text = @join('', $matches[0]);
 </pre>
-4.(strtotime日期错落)[http://www.laruence.com/2018/07/31/3188.html]
-5.(性能调优配置)[http://www.laruence.com/2015/12/04/3086.html]
+4.[strtotime日期错落](http://www.laruence.com/2018/07/31/3188.html)
+5.[性能调优配置](http://www.laruence.com/2015/12/04/3086.html)
