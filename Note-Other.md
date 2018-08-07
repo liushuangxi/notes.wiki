@@ -11,4 +11,6 @@ LVS
 * [简介](http://www.linuxvirtualserver.org/zh/index.html)
 
 安全
-* [SSL/TLS](https://segmentfault.com/a/1190000002554673)
+* [SSL/TLS](https://segmentfault.com/a/1190000002554673)<br>
+
+[设计模式](https://github.com/liushuangxi/notes/wiki/设计模式)
