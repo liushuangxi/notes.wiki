@@ -30,7 +30,7 @@ wkhtmltox_convert('pdf',
 );
 </pre>
 
-[配置说明](http://www.cs.au.dk/~jakobt/libwkhtmltox_0.10.0_doc/pagesettings.html#pagePdfGlobal)
+[配置说明](https://www.mankier.com/1/wkhtmltopdf)
 
 [配置PDF](https://pan.baidu.com/s/1o8wderC)
 
