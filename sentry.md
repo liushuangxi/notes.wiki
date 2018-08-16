@@ -8,10 +8,16 @@
 * [文档](https://www.postgresql.org/docs/manuals/)
 
 ## Redis
+* [下载](http://www.redis.cn/download.html)
 
 ## Python
+* [下载](https://www.python.org/downloads/)
+
 ## Pip
+* [安装](https://pip.pypa.io/en/stable/installing/)
+
 ## Sentry
+1. 安装
 <pre>
 $ pip install -U virtualenv
 $ virtualenv /data/www/sentry/
