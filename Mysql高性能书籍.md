@@ -1,1 +1,1 @@
-## [第4章 Schema与数据类型优化](https://github.com/liushuangxi/notes/wiki/Mysql高性能书籍-Schema与数据类型优化)
+## [第4章 Schema与数据类型优化](https://github.com/liushuangxi/notes/wiki/Mysql高性能书籍---Schema与数据类型优化)
