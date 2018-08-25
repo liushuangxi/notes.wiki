@@ -1,1 +1,6 @@
 ## [第4章 Schema与数据类型优化](https://github.com/liushuangxi/notes/wiki/Mysql高性能书籍---Schema与数据类型优化)
+## [第5章 创建高性能的索引](https://github.com/liushuangxi/notes/wiki/Mysql高性能书籍---创建高性能的索引)
+## [第6章 查询性能优化](https://github.com/liushuangxi/notes/wiki/Mysql高性能书籍---查询性能优化)
+## [第7章 MYSQL高级特性](https://github.com/liushuangxi/notes/wiki/Mysql高性能书籍---MYSQL高级特性)
+## [第8章 优化服务器设置](https://github.com/liushuangxi/notes/wiki/Mysql高性能书籍---优化服务器设置)
+## [第9章 操作系统和硬件优化](https://github.com/liushuangxi/notes/wiki/Mysql高性能书籍---操作系统和硬件优化)
