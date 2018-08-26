@@ -111,3 +111,22 @@
 * SQL_CALC_FOUND_ROWS
 * FOR UPDATE/LOCK IN SHARE MODE
 * USE INDEX/IGNORE INDEX/FORCE INDEX 
+## 6.7 优化特定类型的查询
+* COUNT查询
+  * 作用
+    * 统计某列数量
+    * 统计行数
+    * 统计结果集的行数
+  * MYISAM没有任何WHERE条件时COUNT(*)非常快，无需实际的计算表的行数
+* 关联查询
+* 子查询
+* GROUP BY/DISTINCT查询
+* LIMIT分页
+  * 索引覆盖扫描
+  * 转换为已知位置的查询
+* SQL_CALC_FOUND_ROWS
+  * 多取1条数据，检查下一页
+  * 缓存较多的数据
+* UNION查询
+* 静态查询分析
+  * [pt-variable-advisor](https://github.com/percona/percona-toolkit/blob/master/bin/pt-variable-advisor)
