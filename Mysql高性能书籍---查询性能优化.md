@@ -88,3 +88,26 @@
         3.直接返回排序结果
 ### 查询执行引擎
 ### 返回结果给客户端
+## MYSQL查询优化器的局限性
+* 关联子查询
+* UNION的限制
+* 索引合并优化
+* 等值传递
+* 哈希关联
+* 松散索引扫描
+* 最大值和最小值优化
+## 6.6 查询优化器的提示
+* HIGH_PRIORITY/LOW_PRIORITY 高/低优先级
+* DELAYED 插入缓冲区，延迟执行
+* STRIGHT_JOIN
+  * 所有表按照在语句中出现的顺序进行关联
+  * 固定前后两个表的关联顺序
+* SQL_SMALL_RESULT/SQL_BIG_RESULT 
+  * 优化器如何对GROUP BY或者DISTINCT使用临时表及排序
+* SQL_BUFFER_RESULT
+  * 将查询结果放到临时表，尽快释放表锁
+* SQL_CACHE/SQL_NO_CACHE 
+  * 结果集是否缓存在查询缓存
+* SQL_CALC_FOUND_ROWS
+* FOR UPDATE/LOCK IN SHARE MODE
+* USE INDEX/IGNORE INDEX/FORCE INDEX 
