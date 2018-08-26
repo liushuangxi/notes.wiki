@@ -65,6 +65,7 @@ IPV4地址转换
 3. 删除旧表
 ### 影子拷贝
 * [online schema change](https://github.com/facebookincubator/OnlineSchemaChange)
+* [pt-online-schema-change](https://github.com/percona/percona-toolkit/blob/master/bin/pt-online-schema-change)
 * [Flexviews 物化视图](https://github.com/greenlion/swanhart-tools/tree/master/flexviews)
 ### 修改列默认值
 * ALTER TABLE table_name MODIFY/CHANGE COLUMN ...... ，拷贝整个表到一个新表
