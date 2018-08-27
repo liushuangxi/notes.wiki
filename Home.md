@@ -2,3 +2,4 @@
 ## [学习文档](https://github.com/liushuangxi/notes/wiki/学习文档)
 ## [软件安装](https://github.com/liushuangxi/notes/wiki/软件安装)
 ## [软件开发](https://github.com/liushuangxi/notes/wiki/软件开发)
+## [阅读资料](https://github.com/liushuangxi/notes/wiki/阅读资料)
