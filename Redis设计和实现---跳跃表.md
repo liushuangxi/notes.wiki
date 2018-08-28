@@ -27,3 +27,16 @@ typedef struct zskiplistNode {
     robj *obj;
 }zskiplistNode;
 </pre>
+### 跳跃表结构 redis.h/zskiplist
+<pre>
+typedef struct zskiplist {
+    //表头节点和表尾节点
+    struct zskiplistNode *header, *tail;
+
+    //表中节点的数量
+    unsigned long length;
+
+    //表中层数最大的节点的层数
+    int level;
+}zskiplist;
+</pre>
