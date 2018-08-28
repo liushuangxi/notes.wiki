@@ -32,3 +32,48 @@ typedef struct dictht {
     unsinged long used;
 }dictht;
 </pre>
+### 字典结构 dict.h/dict
+<pre>
+typedef struct dict {
+    //类型特定函数
+    dictType *type;
+
+    //私有数据
+    void *privdata;
+
+    //哈希表
+    dictht ht[2];
+
+    //rehash索引
+    //当rehash不在进行时，值为-1
+    int rehashidx;
+}dict;
+</pre>
+## 4.2 哈希算法
+* Murmurhash，随机分布，速度快
+## 4.3 解决健冲突
+* 新加节点添加到链表表头位置
+## rehash
+### 步骤
+1. 为字典ht[1]哈希表分配空间
+  * 扩展，第一个大于ht[0].used*2 2的n次方
+  * 收缩，第一个大于ht[0].used   2的n次方
+2. 将ht[0]中所有健值对rehash到ht[1]
+3. 释放ht[0]，将ht[1]设置为ht[0]，ht[1]新建空白哈希表
+### 哈希表的扩展和收缩
+<pre>
+# 负载因子   = 哈希表已保存节点数量 / 哈希表大小
+load_factor = ht[0].used / ht[0].size
+</pre>
+#### 触发条件
+* NO BGSAVE/BGREWRITEAOF && load_factor >= 1
+*    BGSAVE/BGREWRITEAOF && load_factor >= 5
+## 4.5 渐进式rehash
+### 步骤
+1. 为ht[1]分配空间
+2. rehashidx = 0
+3. rehash ht[0][rehashidx] 到 ht[1]，++rehashidx
+4. 完成，rehashidx = -1
+### 渐进式rehas执行期间的哈希表操作
+* 查找 ht[0] => ht[1]
+* 新增 ht[1]
