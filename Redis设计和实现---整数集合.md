@@ -12,11 +12,11 @@ typedef struct intset {
     int8_t contents[];
 }
 </pre>
-
 encoding
 * INTSET_ENC_INT16
 * INTSET_ENC_INT32
 * INTSET_ENC_INT64
+
 contents[]
 * 从小到大排列
 * 不包含重复项
