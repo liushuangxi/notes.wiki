@@ -1,0 +1,29 @@
+## 应用
+* 有序集合键
+  * 使用跳跃表场景
+    * 元素数量比较多
+    * 元素成员(字符串)比较长
+* 集群节点内部数据结构
+## 5.1 跳跃表的实现
+### 跳跃表节点结构 redis.h/zskiplistNode
+<pre>
+typedef struct zskiplistNode {
+    //层
+    struct zskiplistLevel{
+        //前进指针
+        struct zskiplistNode *forward;
+
+        //跨度
+        unsigned int span;
+    }level[];
+
+    //后退指针
+    struct zskiplistNode *backward;
+    
+    //分值
+    double score;
+
+    //成员对象
+    robj *obj;
+}zskiplistNode;
+</pre>
