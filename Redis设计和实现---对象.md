@@ -1,0 +1,27 @@
+## 对象结构
+<pre>
+typedef struct redisObject {
+    //类型
+    unsigned type:4;
+
+    //编码
+   unsigned encoding:4;
+
+    //指向底层实现数组的指针
+    void *ptr;
+}robj;
+</pre>
+## 8.1 对象的类型与编码
+| 类型| 编码 | 对象 |
+| ------------- |:-------------:| -----:|
+|REDIS_STRING|REDIS_ENCODING_INT|整数|
+|REDIS_STRING|REDIS_ENCODING_EMBSTR|embstr编码的简单动态字符串|
+|REDIS_STRING|REDIS_ENCODING_RAW|简单动态字符串|
+|REDIS_LIST|REDIS_ENCODING_ZIPLIST|压缩列表|
+|REDIS_LIST|REDIS_ENCODING_LINKEDLIST|双端列表|
+|REDIS_HASH|REDIS_ENCODING_ZIPLIST|压缩列表|
+|REDIS_HASH|REDIS_ENCODING_HT|字典|
+|REDIS_SET|REDIS_ENCODING_INTSET|整数集合|
+|REDIS_SET|REDIS_ENCODING_HT|字典|
+|REDIS_ZSET|REDIS_ENCODING_ZIPLIST|压缩列表|
+|REDIS_ZSET|REDIS_ENCODING_SKIPLIST|跳表和字典|
