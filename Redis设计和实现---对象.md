@@ -25,3 +25,20 @@ typedef struct redisObject {
 |REDIS_SET|REDIS_ENCODING_HT|字典|
 |REDIS_ZSET|REDIS_ENCODING_ZIPLIST|压缩列表|
 |REDIS_ZSET|REDIS_ENCODING_SKIPLIST|跳表和字典|
+## 8.2 字符串对象
+### 保存方式
+* int
+  * 整数&&可以用long类型表示
+* embstr
+  * 字符串&&长度<=32字节
+* raw
+  * 字符串&&长度>32字节
+### 注意
+embstr对象只读，修改时embstr对象=>raw对象，保存为raw对象
+## 8.3 列表对象
+### 保存方式
+* ziplist
+  * 字符串长度<64字节&&元素数量<512个
+  * list-max-ziplist-value, list-max-ziplist-entries
+* linkedlist
+  * 其他情况
