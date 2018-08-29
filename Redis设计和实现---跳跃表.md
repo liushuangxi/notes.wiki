@@ -4,6 +4,7 @@
     * 元素数量比较多
     * 元素成员(字符串)比较长
 * 集群节点内部数据结构
+## [详解](http://www.cnblogs.com/jiangz222/p/7117908.html)
 ## 5.1 跳跃表的实现
 ### 跳跃表节点结构 redis.h/zskiplistNode
 <pre>
