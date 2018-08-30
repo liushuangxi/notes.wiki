@@ -64,10 +64,10 @@ typedef struct zset{
   
     dict *dict;
 }zset;
+</pre>
 ### 保存方式
 * ziplist
   * 数量<128&&长度<64
   * zset-max-ziplist-value, zset-max-ziplist-entries
 * skiplist
   * 其他情况
-</pre>
