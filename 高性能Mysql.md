@@ -1,4 +1,4 @@
-# [高性能Mysql](https://pan.baidu.com/s/1Gy-X9eM9IBTYrL8ZAmkqOg)
+# [高性能Mysql](https://pan.baidu.com/s/1_Tfp559RPb_4U1A8PV1pMA)
 ## [第4章 Schema与数据类型优化](https://github.com/liushuangxi/notes/wiki/高性能Mysql---Schema与数据类型优化)
 ## [第5章 创建高性能的索引](https://github.com/liushuangxi/notes/wiki/高性能Mysql---创建高性能的索引)
 ## [第6章 查询性能优化](https://github.com/liushuangxi/notes/wiki/高性能Mysql---查询性能优化)
