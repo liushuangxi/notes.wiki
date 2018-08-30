@@ -42,3 +42,17 @@ embstr对象只读，修改时embstr对象=>raw对象，保存为raw对象
   * list-max-ziplist-value, list-max-ziplist-entries
 * linkedlist
   * 其他情况
+## 8.4 哈希对象
+### 保存方式
+* ziplist
+  * 键和值长度<64&&键值对数量<512
+  * hash-max-ziplist-value, hash-max-ziplist-entries
+* hashtable
+  * 其他情况
+## 8.5 集合对象
+### 保存方式
+* intset 
+  * 整数&&数量<512
+  * set-max-intset-entries
+* hashtable
+  * 其他情况
