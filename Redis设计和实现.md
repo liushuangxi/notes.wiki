@@ -7,3 +7,8 @@
 ## [第7章 压缩列表](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---压缩列表)
 ## [第8章 对象](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---对象)
 # 第二部分 单机数据库的实现
+## [第8章 对象](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---对象)
+## [第8章 对象](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---对象)
+## [第8章 对象](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---对象)
+## [第8章 对象](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---对象)
+## [第8章 对象](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---对象)
