@@ -1,3 +1,4 @@
+# [Redis设计和实现](https://pan.baidu.com/s/113zzUz-xiX_Z10Bbc12FPQ)
 # 第一部分 数据结构与对象
 ## [第2章 简单动态字符串](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---简单动态字符串)
 ## [第3章 链表](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---链表)
