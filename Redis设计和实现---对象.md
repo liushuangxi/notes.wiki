@@ -9,6 +9,12 @@ typedef struct redisObject {
 
     //指向底层实现数组的指针
     void *ptr;
+
+    //引用计数
+    int refcount;
+
+    //最后访问时间
+    unsigned lru:22;
 }robj;
 </pre>
 ## 8.1 对象的类型与编码
@@ -71,3 +77,15 @@ typedef struct zset{
   * zset-max-ziplist-value, zset-max-ziplist-entries
 * skiplist
   * 其他情况
+## 8.7 类型检查和命令多态
+* 通用命令
+  * 基于类型的多态
+* 类型限定命令
+  * 基于编码的多态
+## 8.8 内存回收
+* 引用计数
+## 8.9 对象共享
+初始化字符串
+* 0-9999
+* redis.h/REDIS_SHARED_INTEGERS
+## 8.10 对象的空转时长
