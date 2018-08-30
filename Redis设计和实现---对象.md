@@ -56,3 +56,18 @@ embstr对象只读，修改时embstr对象=>raw对象，保存为raw对象
   * set-max-intset-entries
 * hashtable
   * 其他情况
+## 8.6 有序集合对象
+zset结构
+<pre>
+typedef struct zset{
+    zskiplist *zsl;
+  
+    dict *dict;
+}zset;
+### 保存方式
+* ziplist
+  * 数量<128&&长度<64
+  * zset-max-ziplist-value, zset-max-ziplist-entries
+* skiplist
+  * 其他情况
+</pre>
