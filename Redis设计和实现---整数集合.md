@@ -1,5 +1,5 @@
 ## 6.1 整数集合的实现
-### 整数集合结构 intset.h/intset
+### 整数集合结构 [intset.h/intset])(https://github.com/antirez/redis/blob/5.0/src/intset.h)
 <pre>
 typedef struct intset {
     //编码方式
