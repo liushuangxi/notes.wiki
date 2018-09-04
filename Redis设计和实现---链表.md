@@ -1,5 +1,5 @@
 ## 3.1 链表和链表节点的实现
-### 链表节点结构 adlist.h/listNode
+### 链表节点结构 [adlist.h/listNode](https://github.com/antirez/redis/blob/unstable/src/adlist.h)
 <pre>
 typedef struct listNode {
     //前置节点
@@ -12,7 +12,7 @@ typedef struct listNode {
     void *value;
 }listNode;
 </pre>
-### 链表结构 adlist.h/list
+### 链表结构 [adlist.h/list]((https://github.com/antirez/redis/blob/unstable/src/adlist.h))
 <pre>
 typedef struct list {
     //表头节点
