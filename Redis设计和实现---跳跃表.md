@@ -6,7 +6,7 @@
 * 集群节点内部数据结构
 ## [详解](http://www.cnblogs.com/jiangz222/p/7117908.html)
 ## 5.1 跳跃表的实现
-### 跳跃表节点结构 redis.h/zskiplistNode
+### 跳跃表节点结构 [server.h/zskiplistNode](https://github.com/antirez/redis/blob/5.0/src/server.h)
 <pre>
 typedef struct zskiplistNode {
     //层
@@ -28,7 +28,7 @@ typedef struct zskiplistNode {
     robj *obj;
 }zskiplistNode;
 </pre>
-### 跳跃表结构 redis.h/zskiplist
+### 跳跃表结构 [server.h/zskiplist](https://github.com/antirez/redis/blob/5.0/src/server.h)
 <pre>
 typedef struct zskiplist {
     //表头节点和表尾节点
