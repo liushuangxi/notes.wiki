@@ -1,5 +1,5 @@
 ## 4.1 字典的实现
-### 哈希表节点结构 [dict.h/dictEntry](https://github.com/antirez/redis/blob/unstable/src/dict.h)
+### 哈希表节点结构 [dict.h/dictEntry](https://github.com/antirez/redis/blob/5.0/src/dict.h)
 <pre>
 typedef struct dictEntry {
     void *key;
@@ -15,7 +15,7 @@ typedef struct dictEntry {
 }dictEntry;
 </pre>
 next属性:解决哈希冲突
-### 哈希表结构 [dict.h/dictht](https://github.com/antirez/redis/blob/unstable/src/dict.h)
+### 哈希表结构 [dict.h/dictht](https://github.com/antirez/redis/blob/5.0/src/dict.h)
 <pre>
 typedef struct dictht {
     //哈希表数组
@@ -32,7 +32,7 @@ typedef struct dictht {
     unsinged long used;
 }dictht;
 </pre>
-### 字典结构 [dict.h/dict](https://github.com/antirez/redis/blob/unstable/src/dict.h)
+### 字典结构 [dict.h/dict](https://github.com/antirez/redis/blob/5.0/src/dict.h)
 <pre>
 typedef struct dict {
     //类型特定函数
