@@ -12,7 +12,7 @@ typedef struct listNode {
     void *value;
 }listNode;
 </pre>
-### 链表结构 [adlist.h/list]((https://github.com/antirez/redis/blob/5.0/src/adlist.h))
+### 链表结构 [adlist.h/list](https://github.com/antirez/redis/blob/5.0/src/adlist.h)
 <pre>
 typedef struct list {
     //表头节点
