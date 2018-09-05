@@ -21,3 +21,56 @@ typedef struct redisClient {
     redisDb *db;
 }redisClient;
 </pre>
+## 9.3 数据库键空间
+<pre>
+typedef struct redisDb {
+    //数据库键空间，保存着数据库中的所有键值对
+    dict *dict;
+}redisDb;
+</pre>
+### 9.3.1 添加新键
+### 9.3.2 删除键
+### 9.3.3 更新键
+### 9.3.4 对键取值
+### 9.3.5 其他键空间操作
+* FLUSHDB
+* RAMDOMKEY
+* DBSIZE
+### 读写键空间时的维护操作
+* 键空间命中(hit)次数和未命中(miscc)次数
+* LRU(最后一次使用)时间
+* 过期，删除键
+* WATCH键，修改时标记键为脏
+* 键修改，服务器通知
+## 9.4 设置键的生存时间或过期时间
+### 9.4.1 设置过期时间
+* EXPIRE
+* PEXPIRE
+* EXPIREAT
+* PEXPIREAT
+### 9.4.2 保存过期时间
+<pre>
+typedef struct redisDb {
+    //过期字典，保存着键的过期时间
+    dict *expires;
+}redisDb;
+</pre>
+### 9.4.3 移除过期时间
+<pre>
+PERSIST
+</pre>
+### 9.4.4 计算并返回剩余生存时间
+* TTL
+* PTTL
+### 9.4.5 过期键的判定
+## 9.5 过期键删除策略
+### 9.5.1 定时删除
+* 内存友好，CPU不友好
+### 9.5.2 惰性删除
+* CPU友好，内存不友好
+### 9.5.3 定期删除
+## 9.6 Redis的过期键删除策略
+### 9.6.1 惰性删除策略的实现
+实现函数 [db.c/expireIfNeeded](https://github.com/antirez/redis/blob/5.0/src/db.c)
+### 9.6.2 定期删除策略的实现
+实现函数 [server.h/activeExpireCycle](https://github.com/antirez/redis/blob/5.0/src/server.h)
