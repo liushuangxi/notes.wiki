@@ -40,3 +40,16 @@ struct saveparam {
 | 60 | 10000 |
 ### 10.2.2 dirty计数器和lastsave属性
 ### 10.2.3 检查保存条件是否满足
+## 10.3 RDB文件结构
+<pre>
+REDIS | db_version | databases | EOF | check_sum
+</pre>
+### 10.3.1 databases部分
+<pre>
+SELECTDB | db_number | key_value_pairs
+</pre>
+### 10.3.2 key_value_pairs部分
+<pre>
+EXPIRETIME_MS | ms | TYPE | key | value
+</pre>
+### values的编码
