@@ -53,3 +53,4 @@ SELECTDB | db_number | key_value_pairs
 EXPIRETIME_MS | ms | TYPE | key | value
 </pre>
 ### values的编码
+## 10.4 分析RDB文件
