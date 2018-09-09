@@ -10,6 +10,27 @@
 ### 10.1.3 RDB文件载入时的服务器状态
 * 一直处于阻塞状态
 ## 10.2 自动间隔性保存
+### 服务器状态 [server.h/redisServer](https://github.com/antirez/redis/blob/5.0/src/server.h)
+<pre>
+struct redisServer {
+    //记录了保存条件的数组
+    struct saveparam *saveparams;
+
+    //修改计数器
+    long long dirty;
+
+    //上一次执行保存的时间
+    time_t lastsave;
+};
+
+struct saveparam {
+    //秒数
+    time_t seconds;
+
+    //修改数
+    int changes;
+}saveparam;
+</pre>
 ### 10.2.1 设置保存条件
 #### 默认条件
 | 时间间隔 | 修改次数 |
@@ -17,3 +38,5 @@
 | 900 | 1 |
 | 300 | 10 |
 | 60 | 10000 |
+### 10.2.2 dirty计数器和lastsave属性
+### 10.2.3 检查保存条件是否满足
