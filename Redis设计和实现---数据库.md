@@ -37,7 +37,7 @@ typedef struct redisDb {
 * RAMDOMKEY
 * DBSIZE
 ### 读写键空间时的维护操作
-* 键空间命中(hit)次数和未命中(miscc)次数
+* 键空间命中(hit)次数和未命中(miss)次数
 * LRU(最后一次使用)时间
 * 过期，删除键
 * WATCH键，修改时标记键为脏
