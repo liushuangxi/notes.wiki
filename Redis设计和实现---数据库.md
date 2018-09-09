@@ -74,3 +74,16 @@ PERSIST
 实现函数 [db.c/expireIfNeeded](https://github.com/antirez/redis/blob/5.0/src/db.c)
 ### 9.6.2 定期删除策略的实现
 实现函数 [server.h/activeExpireCycle](https://github.com/antirez/redis/blob/5.0/src/server.h)
+## 9.7 AOF、RDB和复制功能对过期键的处理
+### 9.7.1 生成RDB文件
+### 9.7.2 载入RDB文件
+* 主服务器，载入未过期的键
+* 从服务器，载入所有的键
+### 9.7.3 AOF文件写入
+### 9.7.4 AOF重写
+### 9.7.5 复制
+## 9.8 数据库通知
+* 键空间通知
+* 键事件通知
+### 9.8.1 发送通知
+### 9.8.2 发送通知的实现
