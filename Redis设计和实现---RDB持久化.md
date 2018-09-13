@@ -52,5 +52,20 @@ SELECTDB | db_number | key_value_pairs
 <pre>
 EXPIRETIME_MS | ms | TYPE | key | value
 </pre>
-### values的编码
+### 10.3.3 values的编码
+#### 字符串对象
+* REDIS_ENCODING_INT
+<pre>
+ENCODING | integer
+</pre>
+* REDIS_ENCODING_RAW 
+
+无压缩，len <= 20字节
+<pre>
+len | string
+</pre>
+有压缩，len > 20字节
+<pre>
+REDIS_RDB_ENC_LZF | compressed_len | origin_len | compressed_string
+</pre>
 ## 10.4 分析RDB文件
