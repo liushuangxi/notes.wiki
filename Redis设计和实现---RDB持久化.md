@@ -68,4 +68,19 @@ len | string
 <pre>
 REDIS_RDB_ENC_LZF | compressed_len | origin_len | compressed_string
 </pre>
+#### 列表对象
+* REDIS_ENCODING_LINKEDLIST
+<pre>
+list_length | item1 | ... | itemN
+</pre>
+#### 集合对象
+* REDIS_ENCODING_HT
+<pre>
+set_size | elem1 | ... | elemN
+</pre>
+#### 哈希表对象
+* REDIS_ENCODING_HT
+<pre>
+hash_size | key1 | value1 | ... | keyN | valueN
+</pre>
 ## 10.4 分析RDB文件
