@@ -13,5 +13,7 @@
 5. 结束 
 ## 11.3 AOF重写
 ### 11.3.1 AOF文件重写的实现
+#### 多元素键，命令分割
 * REDIS_AOF_REWRITE_ITEMS_PER_CMD 64
 ### 11.3.2 AOF后台重写
+* AOF重写缓冲区
