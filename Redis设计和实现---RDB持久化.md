@@ -83,4 +83,11 @@ set_size | elem1 | ... | elemN
 <pre>
 hash_size | key1 | value1 | ... | keyN | valueN
 </pre>
+#### 有序集合对象
+* REDIS_ENCODING_SKIPLIST
+<pre>
+sorted_set_size | member1 | score1 | ... | memberN | scoreN
+</pre>
+#### INTSET编码的集合
+#### ZIPLIST编码的列表、哈希表或者有序集合
 ## 10.4 分析RDB文件
