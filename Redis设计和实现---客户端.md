@@ -22,6 +22,17 @@ typedef struct redisClient{
 
     //命令索引
     struct redisCommand *cmd;
+
+    //身份认证
+    int authenticated;
+
+    //创建时间
+    time_t ctime;
+    
+    //最后交互时间
+    time_t lastinteraction;
+
+    time_t obuf_soft_limit_reached_time;
 }redisClient;
 </pre>
 ### 13.1.1 套接字描述符
@@ -59,7 +70,23 @@ CLIENT setname
 * size < 1GB
 ### 13.1.5 命令与命令参数
 ### 13.1.6 命令的实现函数
-
+### 13.1.7 输出缓冲区
+#### 固定大小
+REDIS_REPLY_CHUNK_BYTES 16KB
+<pre>
+typedef struct redisClient{
+    char buf[REDIS_REPLY_CHUNK_BYTES];
+    int bufpos;
+}redisClient;
+</pre>
+#### 可变大小
+<pre>
+typedef struct redisClient{
+    list *reply;
+}redisClient;
+</pre>
+### 13.1.8 身份认证
+### 13.1.9 时间
 ## 13.2 客户端的创建与关闭
 ### 13.2.1 创建普通客户端
 ### 13.2.2 关闭普通客户端
