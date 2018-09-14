@@ -76,6 +76,7 @@ REDIS_REPLY_CHUNK_BYTES 16KB
 <pre>
 typedef struct redisClient{
     char buf[REDIS_REPLY_CHUNK_BYTES];
+
     int bufpos;
 }redisClient;
 </pre>
