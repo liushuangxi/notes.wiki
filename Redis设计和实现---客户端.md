@@ -10,6 +10,18 @@ typedef struct redisClient{
 
     //标志
     int flags;
+
+    //输入缓冲区
+    sds querybuf;
+
+    //命令与参数
+    robj **argv   
+
+    //命令个数
+    int argc;
+
+    //命令索引
+    struct redisCommand *cmd;
 }redisClient;
 </pre>
 ### 13.1.1 套接字描述符
@@ -43,6 +55,11 @@ CLIENT setname
 * REDIS_ASKING
 * REDIS_FORCE_AOF
 * REDIS_FORCE_REPL
+### 13.1.4 输入缓冲区
+* size < 1GB
+### 13.1.5 命令与命令参数
+### 13.1.6 命令的实现函数
+
 ## 13.2 客户端的创建与关闭
 ### 13.2.1 创建普通客户端
 ### 13.2.2 关闭普通客户端
