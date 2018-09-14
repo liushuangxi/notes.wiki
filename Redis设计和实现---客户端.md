@@ -1,3 +1,30 @@
+## 13.1 客户端属性
+### 客户端结构 [server.h/client](https://github.com/antirez/redis/blob/5.0/src/server.h)
+<pre>
+typedef struct redisClient{
+    //套接字描述符
+    int fd;
+
+    //名字
+    robj *name;
+
+    //标志
+    int flags;
+}redisClient;
+</pre>
+### 13.1.1 套接字描述符
+* -1，伪客户端
+* \> -1，普通客户端
+#### 列出普通客户端
+<pre>
+CLIENT list
+</pre>
+### 13.1.2 名字
+#### 设置客户端名字
+<pre>
+CLIENT setname
+</pre>
+### 13.1.3 标志
 ## 13.2 客户端的创建与关闭
 ### 13.2.1 创建普通客户端
 ### 13.2.2 关闭普通客户端
@@ -6,4 +33,4 @@
 在Redis服务器的整个生命周期中存在
 ### 13.2.4 AOF文件的伪客户端
 #### 生命周期
-载入AOF文件过程中
+载入AOF文件的过程中
