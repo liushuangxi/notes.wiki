@@ -12,9 +12,10 @@
 | 属性 | 类型 | 作用 |
 | ------------- |:-------------:| -----:|
 | name | char * | 名字 |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| proc | redisCommandProc * | 函数指针，指向命令的实现函数 |
+| arity | int | 命令参数的个数 |
+| sflags | char * | 字符串形式的标识值 |
+| flags | int | 二进制形式的标识值 |
+| calls | long long | 总执行次数 |
+| milliseconds| long long | 总执行时间 |
 ### 14.1.4 
