@@ -18,4 +18,18 @@
 | flags | int | 二进制形式的标识值 |
 | calls | long long | 总执行次数 |
 | milliseconds| long long | 总执行时间 |
+#### sflags属性的标识
+| 标识 | 意义 | 示例 |
+| ------------- |:-------------:| -----:|
+| w | 写入 | SET\RPUSH\DEL |
+| r | 只读 | GET\STRLEN\EXISTS |
+| m | 检查内存 | SET\APPEND\RPUSH\LPUSH\SADD |
+| a | 管理 | SAVE\BGSAVE\SHUTDOWN |
+| P | 发布订阅 | PUBLISH\SUBSCRIBE\PUBSUB |
+| s | Lua中使用 |  |
+| R | 随机命令 | SPOP\SRANDMEMBER\SSCAN\RANDOMEKEY |
+| S | 排序 | SINTER\SUNION\SDIFF\SMEMBER |
+| l | 载入数据使用 | INFO\SHUTDOWN |
+| t | 过期数据相关 | SLAVEOF\PING |
+| M | 监视器相关 | EXEC |
 ### 14.1.4 
