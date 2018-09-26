@@ -38,8 +38,21 @@
 * 特殊的调试点
   * debug_points [ stop | abort ]
 * 指定客户端输出debug级别日志
- * debug_connection [ IP | CIDR ]
+  * debug_connection [ IP | CIDR ]
 * coredump大小
   * worker_rlimit_core size;
 * coredump目录
   * working_directory path;
+### 2.3.2 正常运行的配置项
+* 定义环境变量
+  * env VAR|VAR=VALUE
+* 嵌入其他配置文件
+  * include /path/file;
+* pid文件的路径
+  * pid path/file;
+* 用户和用户组
+  * user username [groupname];
+* 句柄描述符个数
+  * worker_rlimit_nofile limit;
+* 限制信号队列
+  * worker_rlimit_sigpending limit;
