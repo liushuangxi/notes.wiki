@@ -40,6 +40,47 @@
 * net.core.wmem_max
 * net.ipv4.tcp_synccookies
 * net.ipv4.tcp_max_syn_backlog
-### 1.3.5 获取Ngxin源码
-## 1.4 编译安装Ngxin
+### 1.3.5 获取Nginx源码
+## 1.4 编译安装Nginx
 ## 1.5 configure详解
+### 1.5.1 configure的命令参数
+* 路径相关参数
+* 编译相关参数
+* 依赖软件的相关参数
+* 模块相关的参数
+  * 事件模块
+  * HTTP模块(默认编译)
+  * HTTP模块(默认不会编译)
+  * mail模块
+  * 其他模块
+### 1.5.2 configure执行流程
+### 1.5.3 configure生成的文件
+## 1.6 Nginx的命令行控制
+* 指定配置文件
+<pre>
+nginx -c nginx.conf
+</pre>
+* 指定安装目录
+<pre>
+nginx -p /usr/local/nginx
+</pre>
+* 测试配置信息
+<pre>
+nginx -t
+</pre>
+* 快速停止
+<pre>
+nginx -s stop
+</pre>
+* 优雅停止
+<pre>
+nginx -s quit
+* 重读配置
+<pre>
+nginx -s reload
+</pre>
+* 日志回滚
+<pre>
+nginx -s reopen
+</pre>
+</pre>
