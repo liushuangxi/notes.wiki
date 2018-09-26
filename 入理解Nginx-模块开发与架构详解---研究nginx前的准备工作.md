@@ -75,6 +75,7 @@ nginx -s stop
 * 优雅停止
 <pre>
 nginx -s quit
+</pre>
 * 重读配置
 <pre>
 nginx -s reload
@@ -82,5 +83,4 @@ nginx -s reload
 * 日志回滚
 <pre>
 nginx -s reopen
-</pre>
 </pre>
