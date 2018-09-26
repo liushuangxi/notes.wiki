@@ -27,4 +27,19 @@
   * M, 月
   * y, 年
 ### 2.2.5 在配置中使用变量
-
+## 2.3 Nginx服务的基本配置
+### 2.3.1 用于调试进程和定位问题的配置项
+* 守护进程
+  * daemon on | off
+* master/worker工作方式
+  * master_process on | off
+* error日志
+  * error_log /path/file level;
+* 特殊的调试点
+  * debug_points [ stop | abort ]
+* 指定客户端输出debug级别日志
+ * debug_connection [ IP | CIDR ]
+* coredump大小
+  * worker_rlimit_core size;
+* coredump目录
+  * working_directory path;
