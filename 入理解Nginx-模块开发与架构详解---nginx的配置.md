@@ -30,15 +30,15 @@
 ## 2.3 Nginx服务的基本配置
 ### 2.3.1 用于调试进程和定位问题的配置项
 * 守护进程
-  * daemon on | off
+  * daemon on|off
 * master/worker工作方式
-  * master_process on | off
+  * master_process on|off
 * error日志
   * error_log /path/file level;
 * 特殊的调试点
-  * debug_points [ stop | abort ]
+  * debug_points [stop|abort]
 * 指定客户端输出debug级别日志
-  * debug_connection [ IP | CIDR ]
+  * debug_connection [IP|CIDR]
 * coredump大小
   * worker_rlimit_core size;
 * coredump目录
@@ -56,3 +56,25 @@
   * worker_rlimit_nofile limit;
 * 限制信号队列
   * worker_rlimit_sigpending limit;
+### 2.3.3 优化性能的配置项
+* 进程个数
+  * worker_processes numbers;
+* 绑定进程到内核
+  * worker_cpu_affinity cpumask [cpumask ...]
+* SSL硬件加速
+  * ssl_engine device;
+* 进程优先级
+  * worker_priority nice;
+### 2.3.4 事件类配置项
+* accept锁
+  * accept_mutex [on|off]
+* lock文件
+  * lock_file path/file;
+* 延迟时间
+  * accept_mutex_delay Nms;
+* 批量建立新连接
+  * multi_accept [on|off]
+* 选择事件模型
+  * use [kqueue|rtsig|epoll|/dev/poll|select|poll|eventport];
+* 最大连接数
+  * worker_connections numbers;
