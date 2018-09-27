@@ -78,3 +78,27 @@
   * use [kqueue|rtsig|epoll|/dev/poll|select|poll|eventport];
 * 最大连接数
   * worker_connections numbers;
+## 2.4 用http核心模块配置一个静态web服务器
+### 2.4.1 虚拟主机与请求的分发
+* 监听端口
+  * listen address:port [default_server|[backlog=num|rcvbuf=size|sndbuf=size|accept_filter=filter|deferred|bind|ssl]];
+* 主机名称
+  * server_name name [...];
+  * 匹配优先级
+    * 完全匹配
+    * 后缀匹配
+    * 前缀匹配
+    * 正则匹配
+* server_names_hash_bucket_size
+  * server_names_hash_bucket_size size;
+* server_names_hash_max_size
+  * server_names_hash_max_size size;
+* 重定向主机名称的处理
+  * server_name_in_redirect on|off;
+* location
+  * location [=|~|~*|^~|@] /uri/ {...}
+  * =, 完全匹配
+  * ~, 大小写敏感
+  * ~*, 大小写不敏感
+  * ^~, 前缀匹配
+  * @, 内部重定向
