@@ -132,3 +132,28 @@
   * connection_pool_size size(256);
 * request_pool_size
   * request_pool_size size(4k);
+### 2.4.4 网络连接的设置
+* 读取HTTP头部的超时时间
+  * client_header_timeout time(60s);
+* 读取HTTP包体的超时时间
+  * client_body_timeout time(60s);
+* 发送响应的超时时间
+  * sent_timeout time(60s);
+* reset_timeout_connection
+  * reset_timeout_connection on|off;
+* lingering_close
+  * lingering_close off|on|always
+* lingering_time
+  * lingering_time time(30s);
+* lingering_timeout
+  * lingering_time time(5s);
+* keepalive_disable
+  * keepalive_disable [msie6|safari|none];
+* keepalive_timeout
+  * keepalive_timeout time(75s);
+* keepalive_request
+  * keepalive_request n(100);
+* tcp_nodelay
+  * tcp_nodelay on|off;
+* tcp_nopush
+  * tcp_nopush on|off;
