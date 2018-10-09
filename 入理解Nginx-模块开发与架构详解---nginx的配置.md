@@ -157,3 +157,19 @@
   * tcp_nodelay on|off;
 * tcp_nopush
   * tcp_nopush on|off;
+### 2.4.5 MIME类型的设置
+* MIME type与文件扩展的映射 
+<pre>
+types {
+    text/html html;
+    text/html conf;
+    image/gif gif;
+    image/jpg jpg;
+}
+</pre>
+* 默认MIME type
+  * default_type MIME-type(text/plain);
+* types_hash_bucket_size
+  * types_hash_bucket_size size(32|64|128);
+* types_hash_max_size
+  * types_hash_max_size size(1024);
