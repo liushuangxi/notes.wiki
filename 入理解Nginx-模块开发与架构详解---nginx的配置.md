@@ -102,3 +102,33 @@
   * ~*, 大小写不敏感
   * ^~, 前缀匹配
   * @, 内部重定向
+### 2.4.2 文件路径的定义
+* root
+  * root path;
+* alias
+  * alias path;
+* index
+  * index file ...;
+* error_page
+  * error_page code [code ...] [=|=answer-code] uri | @named_location
+* 递归使用error_page
+  * recursive_error_page [on|off]
+* try_files
+  * try_files path1 [path2] uri;
+### 2.4.3 内存及磁盘资源的配置
+* 存储HTTP头部的内存buffer大小
+  * client_header_buffer_size size(1k);
+* 存储超大HTTP头部的内存buffer大小
+  * large_client_header_buffers number(4) size(8k);
+* HTTP包体只存储到磁盘文件中
+  * client_body_in_file_only on|clean|off;
+* HTTP包体尽量写入到一个内存buffer中
+  * client_body_in_single_buffer on|off;
+* 存储HTTP包体的内存buffer大小
+  * client_body_buffer_size size(8k/16k);
+* HTTP包体的临时存放目录
+  * client_body_temp_path dir-path [level1[level2[level3]]]
+* connection_pool_size
+  * connection_pool_size size(256);
+* request_pool_size
+  * request_pool_size size(4k);
