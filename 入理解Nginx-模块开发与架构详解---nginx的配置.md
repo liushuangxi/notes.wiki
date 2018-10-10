@@ -173,3 +173,47 @@ types {
   * types_hash_bucket_size size(32|64|128);
 * types_hash_max_size
   * types_hash_max_size size(1024);
+### 2.4.6 对客户端请求的限制
+* 按HTTP方法名限制用户请求
+  * limit_except method ... {...};
+* HTTP请求包体的最大值
+  * client_max_body_size size(1m);
+* 对请求的限速
+  * limit_rate speed(0);
+* limit_rate_after
+  * limit_rate_after time(1m);
+### 2.4.7 文件操作的优化
+* sendfile系统调用
+  * sendfile on|off;
+* AIO系统调用
+  * aio on|off;
+* directio
+  * directio on|off;
+* directio_alignment
+  * directio_alignment size(512b);
+* 打开文件缓存
+  * open_file_cache max=N [inactive=time] | off
+* 是否缓存打开文件错误的信息
+  * open_file_cache_errors on|off;
+* 不被淘汰的最小访问次数
+  * open_file_cache_min_uses number(1);
+* 检查缓存中元素有效性的频率
+  * open_file_cache_valid time(60s);
+### 2.4.8 对客户端请求的特殊处理
+* 忽略不合法的HTTP头部
+  * ignore_invalid_headers on|off;
+* HTTP头部是否允许下划线
+  * underscores_in_headers on|off;
+* 对If-Modified-Since头部的处理策略
+  * if_modified_since [off|exact|before];
+* 文件未找到时是否记录到error日志
+  * log_not_found on|off;
+* merge_slashes
+  * merge_slashes on|off;
+* DNS解析地址
+  * resolver address ...;
+* DNS解析的超时时间
+  * resolver_timeout time(30s);
+* 返回错误页面时是否在Server中注明Nginx版本
+  * server_tokens on|off;
+* ngx_http_core_module模块提供的变量
