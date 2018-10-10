@@ -216,4 +216,29 @@ types {
   * resolver_timeout time(30s);
 * 返回错误页面时是否在Server中注明Nginx版本
   * server_tokens on|off;
-* ngx_http_core_module模块提供的变量
+* [ngx_http_core_module模块提供的变量](http://nginx.org/en/docs/http/ngx_http_core_module.html#variables)
+## 2.5 用HTTP proxy module配置一个反向代理服务器
+### 2.5.1 负载均衡的基本配置
+* upstream块
+  * upstream name {...}
+* server块
+  * server name [weight=number|max_fails=number|fail_timeout=time|down|backup]
+* ip_hash
+  * ip_hash;
+### 2.5.2 反向代理的基本配置
+* proxy_pass
+  * proxy_pass URL;
+* proxy_method
+  * proxy_method method;
+* proxy_hide_header
+  * proxy_hide_header the_header;
+* proxy_pass_header
+  * proxy_pass_header the_header;
+* proxy_pass_request_body
+  * proxy_pass_request_body on|off;
+* proxy_pass_request_headers
+  * proxy_pass_request_headers
+* proxy_redirect
+  * proxy_redirect [default|off|redirect replacement]
+* proxy_next_upstream
+  * proxy_next_upstream [error|timeout|invalid_header|http_500|http_502|http_503|http_504|http_404|off]
