@@ -51,3 +51,4 @@ blacklist snd-pcsp
 #install nf_conntrack_ipv4 /bin/true
 #install nf_conntrack_ipv6  /bin/true
 </pre>
+3.reboot
