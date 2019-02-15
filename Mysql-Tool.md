@@ -6,7 +6,8 @@
 set global log_output='table';
 
 set global general_log=on;
-set global general_log=off;
 
 select * from mysql.general_log;
+
+set global general_log=off;
 </pre>
