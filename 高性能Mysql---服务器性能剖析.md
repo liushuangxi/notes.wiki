@@ -3,5 +3,17 @@
 ## 3.3 剖析MySQL查询
 ### 3.3.1 剖析服务器负载
 * [percona toolkit](https://www.cnblogs.com/zishengY/p/6852280.html)
+### 3.3.2 剖析单条查询
+#### SHOW PROFILE
+<pre>
+set profiling=0/1;
+
+show profiles;
+show profile for query 1;
+
+set @query_id = 1;
+
+select state, sum(duration) as total_r, round(100 * sum(duration) / (select sum(duration) from information_schema.profiling where query_id = @query_id), 2) as pct_r, count(*) as calls, sum(duration) / count(*) as "r/call" from information_schema.profiling where query_id = @query_id group by state order by total_r desc;
+</pre>
 ## 3.4 诊断间歇性问题
 ## 3.5 其他剖析工具
