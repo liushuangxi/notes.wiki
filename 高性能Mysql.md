@@ -1,7 +1,7 @@
 # [高性能Mysql](https://pan.baidu.com/s/1_Tfp559RPb_4U1A8PV1pMA)
 # 第一部分 基础 _Done_
 ## [第1章 Mysql架构与历史](https://github.com/liushuangxi/notes/wiki/高性能Mysql---Mysql架构与历史)
-## [第2章 Mysql基准测试](https://github.com/liushuangxi/notes/wiki/高性能Mysql---Mysql基准测试) _UNDone_
+## 第2章 Mysql基准测试
 ## [第3章 服务器性能剖析](https://github.com/liushuangxi/notes/wiki/高性能Mysql---服务器性能剖析)
 ## [第4章 Schema与数据类型优化](https://github.com/liushuangxi/notes/wiki/高性能Mysql---Schema与数据类型优化)
 ## [第5章 创建高性能的索引](https://github.com/liushuangxi/notes/wiki/高性能Mysql---创建高性能的索引)
