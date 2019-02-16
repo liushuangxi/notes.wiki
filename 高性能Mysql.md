@@ -1,5 +1,5 @@
 # [高性能Mysql](https://pan.baidu.com/s/1_Tfp559RPb_4U1A8PV1pMA)
-# 基础
+# 基础 _Done_
 ## [第1章 Mysql架构与历史](https://github.com/liushuangxi/notes/wiki/高性能Mysql---Mysql架构与历史)
 ## [第2章 Mysql基准测试](https://github.com/liushuangxi/notes/wiki/高性能Mysql---Mysql基准测试)
 ## [第3章 服务器性能剖析](https://github.com/liushuangxi/notes/wiki/高性能Mysql---服务器性能剖析)
