@@ -103,3 +103,10 @@
 * query_cache_min_res_unit 分配内存的最小单位
 * query_cache_limit 缓存的最大查询结果
 * query_cache_wlock_invalidate OFF|ON 数据表被其他连接锁住，是否仍然从查询缓存中返回结果
+
+减少碎片
+* 平均缓存大小
+  * (query_cache_size - Qcache_free_memory) / Qcache_queries_in_cache
+* Qcache_free_blocks 查询缓存中空闲块的多少
+* Qcache_total_blocks 查询缓存中块的多少
+* Qcache_lowmem_prunes 内存少导致的查询缓存清除
