@@ -60,8 +60,10 @@
 ### 7.6.1 绑定变量的优化
 ### 7.6.2 SQL接口的绑定变量
 ### 7.6.3 绑定变量的限制
+* 绑定变量是会话级别的
+* 5.1之前，不能使用查询缓存
 ## 7.7 用户自定义函数
-### [mysqludf](https://github.com/mysqludf/repositories)
+### [仓库](https://github.com/mysqludf/repositories)
 ## 7.8 插件
 ## 7.9 字符集和校对
 ## 7.10 全文索引
