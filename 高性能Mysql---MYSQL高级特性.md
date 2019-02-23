@@ -95,3 +95,11 @@
 2. 回收内存块(used_size)
   * used_size < size，变成碎片
   * used_size > size，继续使用
+### 7.12.3 什么情况下查询缓存能发挥作用
+### 7.12.4 如何配置和维护查询缓存
+参数
+* query_cache_type OFF|ON|DEMAND
+* query_cache_size 1024*N
+* query_cache_min_res_unit 分配内存的最小单位
+* query_cache_limit 缓存的最大查询结果
+* query_cache_wlock_invalidate OFF|ON 数据表被其他连接锁住，是否仍然从查询缓存中返回结果
