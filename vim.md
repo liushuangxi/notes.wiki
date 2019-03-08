@@ -12,6 +12,9 @@
 ## [链接](https://github.com/Yggdroot/LeaderF)
 ## [使用](https://www.v2ex.com/t/388940)
 
+# neocomplete
+## [链接](https://github.com/Shougo/neocomplete.vim)
+
 # \.Vimrc
 <pre>
 set tabstop=4
