@@ -11,3 +11,10 @@
 # LeaderF
 ## [链接](https://github.com/Yggdroot/LeaderF)
 ## [使用](https://www.v2ex.com/t/388940)
+
+# \.Vimrc
+<pre>
+set tabstop=4
+set expandtab
+set ignorecase
+</pre>
