@@ -108,4 +108,11 @@ struct ngx_chain_s {
     ngx_buf_t    *buf;
     ngx_chain_t  *next;
 };
-</pre
+</pre>
+## 3.3 如何将自己的HTTP模块编译进Nginx
+### 3.3.1 config文件的写法
+* ngx_addon_name, 模块名称
+* HTTP_MODULES, 所有的HTTP模块名称
+* NGX_ADDON_SRCS, 新增模块源代码目录
+### 3.3.2 利用configure脚本将定制的模块加入到Nginx中
+### 3.3.3 直接修改Makefile文件
