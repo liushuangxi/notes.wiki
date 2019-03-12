@@ -1,4 +1,4 @@
-# [深入理解Nginx-模块开发与架构详解](https://pan.baidu.com/s/1Wph_-tH9C3Q3vDHUqzJdcQ)
+# [深入理解Nginx-模块开发与架构详解](https://pan.baidu.com/s/1oni7IHKJarLF_69b1qphfw)
 # 第一部分 Nginx能帮我们做什么
 ## [第1章 研究nginx前的准备工作](https://github.com/liushuangxi/notes/wiki/入理解Nginx-模块开发与架构详解---研究nginx前的准备工作)
 ## [第2章 nginx的配置](https://github.com/liushuangxi/notes/wiki/入理解Nginx-模块开发与架构详解---nginx的配置)
