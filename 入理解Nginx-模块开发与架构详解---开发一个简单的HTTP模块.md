@@ -19,3 +19,35 @@
    * 控制权交还
 8. 事件模块
    * 控制权交还
+## 3.2 准备工作
+### 3.2.1 [整形的封装](https://github.com/nginx/nginx/blob/release-1.14.0/src/core/ngx_config.h)
+<pre>
+typedef intptr_t        ngx_int_t;
+typedef uintptr_t       ngx_uint_t;
+typedef intptr_t        ngx_flag_t;
+</pre>
+### 3.2.2 [ngx_str_t数据结构](https://github.com/nginx/nginx/blob/release-1.14.0/src/core/ngx_string.h)
+<pre>
+typedef struct {
+    size_t      len;
+    u_char     *data;
+} ngx_str_t;
+</pre>
+### 3.2.3 [ngx_list_t数据结构](https://github.com/nginx/nginx/blob/release-1.14.0/src/core/ngx_list.h)
+<pre>
+typedef struct ngx_list_part_s  ngx_list_part_t;
+
+struct ngx_list_part_s {
+    void             *elts;     //指向数组的起始地址
+    ngx_uint_t        nelts;    //数组中已经使用了多少元素
+    ngx_list_part_t  *next;     //下一个链表元素ngx_list_part_t的地址
+};
+
+typedef struct {
+    ngx_list_part_t  *last;     //指向链表的最后一个数组元素
+    ngx_list_part_t   part;     //链表的首个元素数组
+    size_t            size;     //单个元素存储大小
+    ngx_uint_t        nalloc;   //ngx_list_part_t数组的容量
+    ngx_pool_t       *pool;     //内存池对象
+} ngx_list_t;
+</pre>
