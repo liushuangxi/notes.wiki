@@ -51,3 +51,61 @@ typedef struct {
     ngx_pool_t       *pool;     //内存池对象
 } ngx_list_t;
 </pre>
+### 3.2.4 [ngx_table_elt_t数据结构](https://github.com/nginx/nginx/blob/release-1.14.0/src/core/ngx_hash.h)
+<pre>
+typedef struct {
+    ngx_uint_t        hash;
+    ngx_str_t         key;
+    ngx_str_t         value;
+    u_char           *lowcase_key;
+} ngx_table_elt_t;
+</pre>
+### 3.2.5 [ngx_buf_t数据结构](https://github.com/nginx/nginx/blob/release-1.14.0/src/core/ngx_buf.h)
+<pre>
+typedef struct ngx_buf_s  ngx_buf_t;
+
+struct ngx_buf_s {
+    u_char          *pos;
+    u_char          *last;
+    off_t            file_pos;
+    off_t            file_last;
+
+    u_char          *start;         /* start of buffer */
+    u_char          *end;           /* end of buffer */
+    ngx_buf_tag_t    tag;
+    ngx_file_t      *file;
+    ngx_buf_t       *shadow;
+
+
+    /* the buf's content could be changed */
+    unsigned         temporary:1;
+
+    /*
+     * the buf's content is in a memory cache or in a read only memory
+     * and must not be changed
+     */
+    unsigned         memory:1;
+
+    /* the buf's content is mmap()ed and must not be changed */
+    unsigned         mmap:1;
+
+    unsigned         recycled:1;
+    unsigned         in_file:1;
+    unsigned         flush:1;
+    unsigned         sync:1;
+    unsigned         last_buf:1;
+    unsigned         last_in_chain:1;
+
+    unsigned         last_shadow:1;
+    unsigned         temp_file:1;
+
+    /* STUB */ int   num;
+};
+</pre>
+### 3.2.6 [ngx_chain_t数据结构](https://github.com/nginx/nginx/blob/release-1.14.0/src/core/ngx_buf.h)
+<pre>
+struct ngx_chain_s {
+    ngx_buf_t    *buf;
+    ngx_chain_t  *next;
+};
+</pre
