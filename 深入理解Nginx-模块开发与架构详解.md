@@ -5,7 +5,7 @@
 # 第二部分 如何编写http模块
 ## [第3章 开发一个简单的HTTP模块](https://github.com/liushuangxi/notes/wiki/入理解Nginx-模块开发与架构详解---开发一个简单的HTTP模块)
 # 第三部分 深入nginx
-## 第8章 nginx基础架构
+## 第8章 [nginx基础架构](https://github.com/liushuangxi/notes/wiki/入理解Nginx-nginx基础架构)
 ## 第9章 事件模块
 ## 第10章 http框架的初始化
 ## 第11章 http框架的执行流程
