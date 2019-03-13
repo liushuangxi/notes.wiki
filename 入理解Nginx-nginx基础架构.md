@@ -66,7 +66,7 @@ struct ngx_listening_s {
     /* handler of accepted connection */
     ngx_connection_handler_pt   handler;    //新的TCP连接成功建立后的处理方法
 
-    void               *servers;  /* array of ngx_http_in_addr_t, for example */
+    void               *servers;    //保存当前端口对应着的所有主机名
 
     ngx_log_t           log;
     ngx_log_t          *logp;
@@ -130,8 +130,8 @@ struct ngx_cycle_s {
     ngx_uint_t                log_use_stderr;  /* unsigned  log_use_stderr:1; */
 
     ngx_connection_t        **files;
-    ngx_connection_t         *free_connections;
-    ngx_uint_t                free_connection_n;
+    ngx_connection_t         *free_connections;    //可用连接池
+    ngx_uint_t                free_connection_n;    //可用连接池中连接的总数
 
     ngx_module_t            **modules;
     ngx_uint_t                modules_n;
@@ -168,3 +168,6 @@ struct ngx_cycle_s {
 };
 </pre>
 ### 8.3.3 ngx_cycle_t支持的方法
+## 8.4 Nginx启动时框架的处理流程
+## 8.5 worker进程是如何工作的
+## 8.6 master进程是如何工作的
