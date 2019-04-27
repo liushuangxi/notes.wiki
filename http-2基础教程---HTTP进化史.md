@@ -14,10 +14,22 @@
 * 多个请求不能共用一个连接
 * 缺少强制的Host首部
 * 缓存的选择相当丑陋
-## HTTP/1.1
+## 1.2 HTTP/1.1
 * 缓存相关首部的扩展
 * OPTIONS方法
 * Upgrade首部
-* Range(范围)请求
-* 压缩和传输编码(transfer-encoding)
-* 管道化(pipling)
+* Range（范围）请求
+* 压缩和传输编码（transfer-encoding）
+* 管道化（pipelining）
+## 1.3 1.1版本之后
+## 1.4 SPDY
+## 1.5 HTTP/2
+使用SPDY作为HTTP/2.0的起点
+
+目标
+* 延迟有明显改善
+* 解决HTTP队头阻塞问题
+* 并行实现机制
+* 保留HTTP/1.1的语义
+* 明确定义HTTP/2.0和HTTP/1.x交互的方法
+* 新的扩展点和策略
