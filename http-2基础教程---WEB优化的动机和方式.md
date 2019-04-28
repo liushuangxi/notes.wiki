@@ -27,3 +27,29 @@
 * 受限的优先级设置
 * 第三方资源
 ## 3.2 Web性能优化技术 
+### 3.2.1 Web性能的最佳实践
+* DNS查询优化
+  * 限制不同域名的数量
+  * 保证低限度的解析延迟
+  * DNS预取指令
+    * \<link rel="dns-prefetch" href="//ajax.googleapis.com\>
+* 优化TCP连接
+  * 利用preconnect指令
+    * \<link rel="preconnect" href="//fonts.example.com" crossorigin\>
+  * 尽早终止并响应
+* 避免重定向
+  * 消灭重定向
+  * 利用CDN代替客户端在云端进行重定向
+  * Web服务器rewrite
+* 客户端缓存
+  * 纯静态内容，客户端永久缓存
+  * 个性化资源，缓存时间大约是会话时间的2倍
+* 网络边缘的缓存
+* 条件缓存
+* 压缩和代码极简化
+* 避免阻塞CSS/JS
+* 图片优化
+### 3.2.2 反模式
+* 生成精灵图和资源合并/内联
+* 域名拆分
+* 禁用cookie的域名
