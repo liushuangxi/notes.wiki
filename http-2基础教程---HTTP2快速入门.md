@@ -16,3 +16,4 @@ https://nghttp2.org/
     /etc/letsencrypt/live/yoursite.com/privkey.pem \
     /etc/letsencrypt/live/yoursite.com/cert.pem
 </pre>
+## 2.4 选择浏览器
