@@ -15,6 +15,6 @@
 ## [第13章 客户端](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---客户端)
 ## [第14章 服务器](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---服务器)
 # 第三部分 多机数据库的实现 
-## [第15章 复制](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---复制)
-## [第16章 Sentinel](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---Sentinel)
-## [第17章 集群](https://github.com/liushuangxi/notes/wiki/Redis设计和实现---集群)
+## 第15章 复制
+## 第16章 Sentinel
+## 第17章 集群
