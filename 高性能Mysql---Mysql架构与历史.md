@@ -11,7 +11,11 @@
 ### 1.2.1 读写锁
 ### 1.2.2 锁粒度
 * 表锁
+  * 开销最小
 * 行锁
+  * 开销最大
+  * 最大程度的支持并发处理
+  * 只在存储引擎层实现
 ## 1.3 事务
 ACID
 * 原子性 atomicity
@@ -19,10 +23,12 @@ ACID
 * 隔离性 isolation
 * 持久性 durablity
 ### 1.3.1 隔离级别
-* READ UNCOMMITTED
-* READ COMMITTED
-* REPEATABLE READ
-* SERIALIZABLE
+隔离级别 | 脏读可能性 | 不可重复度可能性 | 幻读可能性 | 加锁读  
+-|-|-|-|-
+READ UNCOMMITTED | YES | YES | YES | NO
+READ COMMITTED | NO | YES | YES | NO
+REPEATABLE READ | NO | NO | YES| NO
+SERIALIZABLE | NO | NO | NO | YES
 ### 1.3.2 死锁
 解决方案
 * 死锁检测
