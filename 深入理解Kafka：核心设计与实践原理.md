@@ -1,0 +1,1 @@
+# [深入理解Kafka：核心设计与实践原理](https://pan.baidu.com/s/1ObinuwxmvKZD-JTuEaMPzA)
