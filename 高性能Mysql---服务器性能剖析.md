@@ -30,4 +30,10 @@ select state, sum(duration) as total_r, round(100 * sum(duration) / (select sum(
 #### 使用 Performance Schema
 ### 3.3.3 使用性能剖析 
 ## 3.4 诊断间歇性问题
+### 3.4.1 单条查询问题还是服务器问题
+* 使用 SHOW GLOBAL STATUS
+* 使用 SHOW PROCESSLIST
+* 使用 查询日志
 ## 3.5 其他剖析工具
+### 3.5.1 使用 USER_STATISTICS 表
+### 3.5.2 使用 strace
