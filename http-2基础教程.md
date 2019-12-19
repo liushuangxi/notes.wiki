@@ -5,6 +5,6 @@
 ## 第四章 HTTP/2迁移
 ## [第五章 HTTP/2协议](https://github.com/liushuangxi/notes/wiki/http-2基础教程---HTTP2协议)
 ## [第六章 HTTP/2性能](https://github.com/liushuangxi/notes/wiki/http-2基础教程---HTTP2性能)
-## [第七章 HTTP/2实现](https://github.com/liushuangxi/notes/wiki/http-2基础教程---HTTP2实现)
-## [第八章 HTTP/2调节](https://github.com/liushuangxi/notes/wiki/http-2基础教程---HTTP2调节)
-## [第九章 展望未来](https://github.com/liushuangxi/notes/wiki/http-2基础教程---展望未来)
+## 第七章 HTTP/2实现
+## 第八章 HTTP/2调节
+## 第九章 展望未来
