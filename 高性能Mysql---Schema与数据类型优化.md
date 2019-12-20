@@ -8,13 +8,13 @@
 ### 整数
 * 存储空间
 
-| 类型 | 存储空间 |
+| 类型 | 存储空间（字节） |
 | ---- |:----:|
-| TINYINT | 8 |
-| SMALLINT | 16 |
-| MEDIUMINT | 24 |
-| INT | 32 |
-| BIGINT | 64 |
+| TINYINT | 1 |
+| SMALLINT | 2 |
+| MEDIUMINT | 3 |
+| INT | 4 |
+| BIGINT | 8 |
 * UNSIGNED属性
 * 指定列宽，即显示字符的个数
 ### 实数
@@ -23,7 +23,8 @@
 * 浮点运算明显更快（CPU原生支持）
 ### 字符串
 #### VARCHAR
-* 记录字符串长度
+* 通常来说节省存储空间
+* 需要记录字符串长度
   * <= 255，1个字节
   * \> 255，2个字节
 * 更新时，长度增长
@@ -32,34 +33,49 @@
 * INNODB会把过长的VARCHAR存储为BLOB
 #### CHAR
 * 删除所有的末尾空格
+#### TEXT和BLOB
+* 存储空间
+
+| 类型 | 存储空间（字节） |
+| ---- |:----:|
+| TINYBLOB, TINYTEXT | 2 ^ 8 |
+| BLOB, TEXT | 2 ^ 16 |
+| MEDIUMBLOB, MEDIUMTEXT | 2 ^ 24 |
+| LONGBLOB, LONGTEXT | 2 ^ 32 |
+* 只对每个列的最前max_sort_length进行排序
 #### 枚举
 * 存储紧凑
 * 数值转换，数字<==>字符串
-* 按内部整数排序，非定义的字符串排序
+* 按内部整数排序，而不是定义的字符串排序
 * FIELD()，自定义排序规则
-* 添加/删除枚举，使用ALTER TABLE
+* 添加、删除枚举，使用ALTER TABLE
 * VARCHAR和ENUM关联查询效率比较差
 ### 时间和日期
 TIMESTAMP 和 DATETIME 比较
-* 存储空间小，只占用一半存储空间
+* 存储空间更小，只占用一半存储空间
 * 根据时区变化
 * 自动更新能力
+### 选择标示符（identifier）
 ### 特殊类型数据
 IPV4地址转换
-* INET_ATON()
-* INET_NTOA()
+* IP转整数，INET_ATON()
+* 整数转IP，INET_NTOA()
 ## 4.2 MYSQL schema 设计中的陷阱
 * 太多的列
+  * MyISAM的定长行结构和服务器的行结构相匹配，不需要转换
 * 太多的关联
 * 全能的枚举
 * 变相的枚举
 * 非此发明的NULL
-## 4.3 范式的优点和缺点
-### 优点
+## 4.3 范式和反范式
+[三范式](https://blog.csdn.net/drdongshiye/article/details/80738482)
+### 4.3.1 范式的优点和缺点
 * 更新操作通常更快
-* 很少/没有重复数据，修改的数据更少
+* 很少、没有重复数据，修改的数据更少
 * 表通常很小，更好的放在内存，执行操作更快
 * 更少需要DISTINCT()，GROUP BY
+### 4.3.2 反范式的优点和缺点
+### 4.3.3 混用范式化和反范式化
 ## 4.4 缓存表和汇总表
 * [Flexviews 物化视图](https://github.com/greenlion/swanhart-tools/tree/master/flexviews)
 ## 4.5 加快ALTER TABLE操作的速度
