@@ -6,7 +6,6 @@
 * [Ctags](http://ctags.sourceforge.net/)
 * [LeaderF](https://github.com/Yggdroot/LeaderF)
 * [neocomplete](https://github.com/Shougo/neocomplete.vim)
-* [GV](https://github.com/junegunn/gv.vim)
 * [vim-fugitive](https://github.com/tpope/vim-fugitive)
 * [use_vim_as_ide](https://www.bookstack.cn/books/use_vim_as_ide)
 
