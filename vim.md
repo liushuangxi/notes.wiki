@@ -5,6 +5,7 @@
 ## 插件
 * [Ctags](http://ctags.sourceforge.net/)
 * [LeaderF](https://github.com/Yggdroot/LeaderF)
+* [ag](https://github.com/rking/ag.vim)
 * [neocomplete](https://github.com/Shougo/neocomplete.vim)
 * [vim-fugitive](https://github.com/tpope/vim-fugitive)
 * [use_vim_as_ide](https://www.bookstack.cn/books/use_vim_as_ide)
