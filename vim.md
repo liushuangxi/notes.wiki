@@ -12,6 +12,7 @@
 
 ## 使用技巧
 * [链接](https://github.com/liushuangxi/notes/blob/master/Vim%E5%AE%9E%E7%94%A8%E6%8A%80%E5%B7%A7.pdf)
+* [Go-Ide](https://github.com/BroQiang/vim-go-ide)
 
 ## \.Vimrc
 <pre>
