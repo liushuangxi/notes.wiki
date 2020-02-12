@@ -23,10 +23,32 @@
 
 ## 1.3 MySQL存储引擎
 ### 1.3.1 InnoDB
+* 支持事务
+* 行锁设计
+* 支持外键
+* 支持非锁定一致性读
+* 通过多版本并发控制（MVCC）获得高并发性
+* 实现了SQL标准的4种隔离级别，默认为：REPEATABLE
+* 使用next-key locking策略避免幻读现象
+* 插入缓冲（Insert Buffer）
+* 二次写（Double Write）
+* 自适应哈希索引（Adaptive hash index）
+* 预读（read ahead）
+* 聚蔟索引
 ### 1.3.2 MyISAM
+* 不支持事务
+* 表锁设计
+* 支持全文索引
+* 缓冲池只缓冲索引文件，不缓冲数据文件
 ### 1.3.3 NDB
 ### 1.3.4 Memory
 ### 1.3.5 Archive
 ### 1.3.6 Federated
 ### 1.3.7 Maria
 ### 1.3.8 其他
+## 1.4 各存储引擎之间的比较
+[Storage Engines](https://dev.mysql.com/doc/refman/5.7/en/storage-engines.html)
+## 1.5 连接MySQL
+### 1.5.1 TCP/IP
+### 1.5.2 命名管道和共享内存
+### 1.5.3 UNIX域套接字
