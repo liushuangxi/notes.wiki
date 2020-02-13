@@ -37,3 +37,19 @@
 4. Page Cleaner Thread
 * 负责脏页的刷新操作
 ### 2.3.2 内存
+1. 缓冲池
+* 读取页
+  * 将从磁盘读到的页存放在缓冲池中；再次访问相同页时，优先从缓冲池中读取
+* 修改页
+  * 首先修改在缓冲池中的页，再以一定的频率刷新到磁盘上
+  * 并不是每次页发生更新时触发，而是通过Checkpoint机制刷新回磁盘（为了提高数据库的整体性能）
+* 缓存的数据页类型
+  * 索引页
+  * 数据页
+  * undo页
+  * 插入缓冲（innsert buffer）
+  * 自适应哈希（adaptive hash index）
+  * InnoDB存储的锁信息（lock info）
+  * 数据字典信息（data dictionary）
+* innodb_buffer_pool_size
+* innodb_buffer_poll_instances
