@@ -17,4 +17,23 @@
 * 保证数据库异常的情况下InnoDB能恢复到正常的运行状态
 
 ### 2.3.1 后台线程
+1. Master Thread
+* 核心线程
+* 负责将缓冲池中的数据异步刷新到磁盘，保证数据的一致性。包括：
+  * 脏页的刷新
+  * 合并插入缓冲（Insert Buffer）
+  * UNDO页的回收
+2. IO Thread
+* 负责IO请求（Async IO）的回调（call back）
+  * write
+    * innodb_write_io_threads
+  * read
+    * innodb_read_io_threads
+  * insert buffer
+  * log IO thread
+3. Purge Thread
+* 回收已经使用并分配的undo页
+  * innodb_purge_threads
+4. Page Cleaner Thread
+* 负责脏页的刷新操作
 ### 2.3.2 内存
