@@ -37,7 +37,7 @@
 4. Page Cleaner Thread
 * 负责脏页的刷新操作
 ### 2.3.2 内存
-1. 缓冲池
+1. [缓冲池](https://dev.mysql.com/doc/refman/5.7/en/innodb-buffer-pool.html)
 * 读取页
   * 将从磁盘读到的页存放在缓冲池中；再次访问相同页时，优先从缓冲池中读取
 * 修改页
@@ -53,3 +53,9 @@
   * 数据字典信息（data dictionary）
 * innodb_buffer_pool_size
 * innodb_buffer_poll_instances
+2. LRU List、Free List和Flush List
+* [midpoint insertion strategy](https://dev.mysql.com/doc/refman/5.7/en/images/innodb-buffer-pool-list.png)
+* 朴素LRU算法不适用原因
+  * 索引或数据扫描会将访问到的数据页（仅本次查询需要）加载到LRU列表从而将热点数据页移除
+* innodb_old_blocks_pct（midpoint position, default:37）
+* innodb_old_blocks_time（time to wait for move to head）
