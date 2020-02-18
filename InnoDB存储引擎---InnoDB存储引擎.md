@@ -17,13 +17,13 @@
 * 保证数据库异常的情况下InnoDB能恢复到正常的运行状态
 
 ### 2.3.1 后台线程
-1. Master Thread
+#### 1. Master Thread
 * 核心线程
 * 负责将缓冲池中的数据异步刷新到磁盘，保证数据的一致性。包括：
   * 脏页的刷新
   * 合并插入缓冲（Insert Buffer）
   * UNDO页的回收
-2. IO Thread
+#### 2. IO Thread
 * 负责IO请求（Async IO）的回调（call back）
   * write
     * innodb_write_io_threads
@@ -31,13 +31,13 @@
     * innodb_read_io_threads
   * insert buffer
   * log IO thread
-3. Purge Thread
+#### 3. Purge Thread
 * 回收已经使用并分配的undo页
   * innodb_purge_threads
-4. Page Cleaner Thread
+#### 4. Page Cleaner Thread
 * 负责脏页的刷新操作
 ### 2.3.2 内存
-1. [缓冲池](https://dev.mysql.com/doc/refman/5.7/en/innodb-buffer-pool.html)
+#### 1. [缓冲池](https://dev.mysql.com/doc/refman/5.7/en/innodb-buffer-pool.html)
 * 读取页
   * 将从磁盘读到的页存放在缓冲池中；再次访问相同页时，优先从缓冲池中读取
 * 修改页
@@ -53,9 +53,16 @@
   * 数据字典信息（data dictionary）
 * innodb_buffer_pool_size
 * innodb_buffer_poll_instances
-2. LRU List、Free List和Flush List
+#### 2. LRU List、Free List和Flush List
 * [midpoint insertion strategy](https://dev.mysql.com/doc/refman/5.7/en/images/innodb-buffer-pool-list.png)
 * 朴素LRU算法不适用原因
   * 索引或数据扫描会将访问到的数据页（仅本次查询需要）加载到LRU列表从而将热点数据页移除
-* innodb_old_blocks_pct（midpoint position, default:37）
-* innodb_old_blocks_time（time to wait for move to head）
+* innodb_old_blocks_pct（百分比, default:37）
+* innodb_old_blocks_time（等待时长, default:1000(ms)）
+#### 3.重做日志缓冲
+* innodb_log_buffer_size（default: 8MB）
+* 刷新回磁盘策略
+  * Master Thread 每隔一秒
+  * 每个事务提交时
+  * 剩余空间大小小于1/2
+#### 4.额外的内存池
