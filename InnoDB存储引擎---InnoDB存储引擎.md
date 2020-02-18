@@ -66,3 +66,25 @@
   * 每个事务提交时
   * 剩余空间大小小于1/2
 #### 4.额外的内存池
+## 2.4 Checkpoint技术
+### Write Ahead Log 策略
+* 事务提交时，先写重做日志，再修改页
+* 由于发生宕机而导致数据丢失时，通过重做日志来完成数据的恢复
+* 事务ACID中D（Durability持久性）的要求
+### 解决的问题
+* 缩短数据库的恢复时间
+* 缓冲池不够用时，将脏页刷新到磁盘
+* 重做日志不可用时，刷新脏页
+### 分类
+* Sharp Checkpoint
+* Fuzzy Checkpoint
+### Fuzzy Checkpoint
+* Master Thread Checkpoint
+  * 每秒/每十秒的速度从缓冲池的脏页列表中刷新一定比例的页回磁盘
+  * 异步处理
+* FLUSH_LRU_LIST Checkpoint(LRU列表)
+  * Page Cleaner 线程处理
+  * innodb_lru_scan_depth（default:1024）
+* Async/sync Flush Checkpoint(重做日志)
+* Dirty Page too much Checkpoint
+  * innodb_max_dirty_pages_pct（default:75）
