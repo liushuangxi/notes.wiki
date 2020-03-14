@@ -88,3 +88,16 @@
 * Async/sync Flush Checkpoint(重做日志)
 * Dirty Page too much Checkpoint
   * innodb_max_dirty_pages_pct（default:75）
+## 2.5 Master Thread 工作方式
+### 2.5.1 InnoDB 1.0.x 版本之前的 Master Thread
+#### 主循环
+##### 每1秒一次操作
+* 重做日志缓冲刷新到磁盘，即使这个事务还没有提交（总是）
+* 合并插入缓冲（可能）
+* 至多刷新 100 个 InnoDB 的缓冲池中的脏页到磁盘（可能）
+* 如果当前没有用户活动，则切换到后台循环（可能）
+##### 每10秒一次操作
+#### 后台循环
+#### 刷新循环
+#### 暂停循环
+### 2.5.2 InnoDB 1.2.x 版本之前的 Master Thread
