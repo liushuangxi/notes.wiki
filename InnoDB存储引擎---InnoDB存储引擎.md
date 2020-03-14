@@ -109,3 +109,13 @@
 #### 刷新循环
 #### 暂停循环
 ### 2.5.2 InnoDB 1.2.x 版本之前的 Master Thread
+#### innodb_io_capacity
+* 合并插入缓冲：5% x innodb_io_capacity
+* 刷新脏页：innodb_io_capacity
+#### innodb_max_dirty_pages_pct
+默认值修改：90 => 75
+#### innodb_adaptive_flushing
+在缓冲池脏页比例小于innodb_max_dirty_pages_pct时，与buf_flush_get_desired_flush_rate函数来判断需要刷新脏页最合适的数量。
+通过判断生成重做日志的速度来决定最合适的刷新脏页数量
+#### innodb_purge_batch_size
+控制full purge回收的undo页的数量
