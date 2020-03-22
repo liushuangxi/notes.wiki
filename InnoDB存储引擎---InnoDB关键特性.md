@@ -68,5 +68,21 @@ IBUF_BITMAP_IBUF | 1b | 1：该页为Insert Buffer B+树的索引页
 2. 通过doublewrite buffer再分两次，每次1MB顺序的写入共享表空间的物理磁盘上，然后马上调用fsync函数，同步磁盘，避免缓冲写带来的问题
 3. 完成doublewrite页的写入后，再将doublewrite buffer中的页写入各个表空间文件中，此时的写入是离散的
 ### 自适应哈希索引（Adaptive Hash Index）
+要求
+1. 以同样的模式访问了100次
+2. 页通过该模式访问了N次，N=页中的记录*1/16
+
+特点
+* 只能用来搜索等值的查询
 ### 异步IO（Async IO）
+优势
+* IO请求异步处理
+* 可以进行IO Merge操作
+
+参数
+* innodb_use_native_aio
 ### 刷新邻接页（Flush Neighbor Page）
+当刷新一个脏页时，检测该页所在区的所有页，如果是脏页，那么一起进行刷新。通过AIO可以将多个IO写入操作合并为一个IO操作
+
+参数
+* innodb_flush_neighbors
