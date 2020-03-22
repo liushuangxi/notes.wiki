@@ -50,6 +50,10 @@ metadata | 4B | 元信息
 IBUF_BITMAP_FREE | 2b | 辅助索引页可用空间数量<br>0：无<br>1：剩余空间>1/32<br>2：剩余空间>1/16<br>3：剩余空间>1/8
 IBUF_BITMAP_BUFFERED | 1b | 1：有记录被缓存在Insert Buffer B+树中
 IBUF_BITMAP_IBUF | 1b | 1：该页为Insert Buffer B+树的索引页
+#### Merge Insert Buffer
+* 辅助索引页被读取到缓冲池时
+* Insert Buffer Bitmap页追踪到该辅助索引页已无可用空间时
+* Master Thread
 ### 两次写（Double Writer）
 ### 自适应哈希索引（Adaptive Hash Index）
 ### 异步IO（Async IO）
