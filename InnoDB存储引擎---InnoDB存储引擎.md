@@ -121,3 +121,4 @@
 控制full purge回收的undo页的数量
 ### 2.5.3 InnoDB 1.2.x 版本的 Master Thread
 ## 2.6 [InnoDB关键特性](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---InnoDB关键特性)
+## 2.7 启动、关闭与恢复
