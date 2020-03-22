@@ -10,7 +10,7 @@
 1. 写密集的情况下，插入缓冲会占用过多的缓冲池内存
     * 默认：1/2缓冲池空间
     * 参数：IBUF_POOL_SIZE_PER_MAX_SIZE
-2. 写密集的情况下宕机，数据恢复可能需要很长的时间
+2. 写密集的情况下数据库宕机，数据库恢复可能需要很长的时间
 #### Change Buffer
 对一条记录进行UPDATE，分为两个过程
 1. 将记录标记为已删除
@@ -18,7 +18,7 @@
 
 配置项
 * innodb_change_buffering
-  * inserts,deletes,purges,changes,all,none
+  * inserts、deletes、purges、changes、all、none
 * innodb_change_buffer_max_size
   * 默认：25（1/4缓冲池空间）
 #### Insert Buffer的内部实现
@@ -42,12 +42,12 @@ offset | 4B | 页所在的偏移量
 metadata | 4B | 元信息
 
 #### Insert Buffer Bitmap
-标记辅助索引页的可用空间；每个Bitmap页追踪16384个辅助索引页（256个区）
+标记每个辅助索引页的可用空间；每个Bitmap页追踪16384个辅助索引页（256个区）
 
 数据结构
 名称 | 大小 | 说明 
 -|-|-
-IBUF_BITMAP_FREE | 2b | 辅助索引页可用空间数量。<br>0：无<br>1：>1/32<br>2：1/16<br>3：/1/8
+IBUF_BITMAP_FREE | 2b | 辅助索引页可用空间数量<br>0：无<br>1：剩余空间>1/32<br>2：剩余空间>1/16<br>3：剩余空间>1/8
 IBUF_BITMAP_BUFFERED | 1b | 1：有记录被缓存在Insert Buffer B+树中
 IBUF_BITMAP_IBUF | 1b | 1：该页为Insert Buffer B+树的索引页
 ### 两次写（Double Writer）
