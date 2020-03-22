@@ -55,6 +55,18 @@ IBUF_BITMAP_IBUF | 1b | 1：该页为Insert Buffer B+树的索引页
 * Insert Buffer Bitmap页追踪到该辅助索引页已无可用空间时
 * Master Thread
 ### 两次写（Double Writer）
+架构
+
+![InnoDB存储引擎doublewriter架构](https://ss0.bdstatic.com/70cFuHSh_Q1YnxGkpoWK1HF6hhy/it/u=488597271,1292826697&fm=15&gp=0.jpg)
+
+组成
+* 内存中的doublewrite buffer，2MB
+* 物理磁盘上共享表空间中连续的128个页（2个区），2MB
+
+过程
+1. 通过memcpy函数将脏页复制到内存中的doublewrite buffer
+2. 通过doublewrite buffer再分两次，每次1MB顺序的写入共享表空间的物理磁盘上，然后马上调用fsync函数，同步磁盘，避免缓冲写带来的问题
+3. 完成doublewrite页的写入后，再将doublewrite buffer中的页写入各个表空间文件中，此时的写入是离散的
 ### 自适应哈希索引（Adaptive Hash Index）
 ### 异步IO（Async IO）
 ### 刷新邻接页（Flush Neighbor Page）
