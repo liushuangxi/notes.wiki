@@ -22,7 +22,34 @@
 * innodb_change_buffer_max_size
   * 默认：25（1/4缓冲池空间）
 #### Insert Buffer的内部实现
+数据结构：B+树
 
+存储位置：共享表空间（ibdata1）
+
+非叶子节点
+名称 | 空间 | 描述  
+-|-|-
+space | 4B | 表空间ID
+marker | 1B | 标记：兼容老版本
+offset | 4B | 页所在的偏移量
+
+叶子节点
+名称 | 空间 | 描述  
+-|-|-
+space | 4B | 表空间ID
+marker | 1B | 标记：兼容老版本
+offset | 4B | 页所在的偏移量
+metadata | 4B | 元信息
+
+#### Insert Buffer Bitmap
+标记辅助索引页的可用空间；每个Bitmap页追踪16384个辅助索引页（256个区）
+
+数据结构
+名称 | 大小 | 说明 
+-|-|-
+IBUF_BITMAP_FREE | 2b | 辅助索引页可用空间数量。<br>0：无<br>1：>1/32<br>2：1/16<br>3：/1/8
+IBUF_BITMAP_BUFFERED | 1b | 1：有记录被缓存在Insert Buffer B+树中
+IBUF_BITMAP_IBUF | 1b | 1：该页为Insert Buffer B+树的索引页
 ### 两次写（Double Writer）
 ### 自适应哈希索引（Adaptive Hash Index）
 ### 异步IO（Async IO）
