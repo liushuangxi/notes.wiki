@@ -61,6 +61,11 @@ SET
   * MIXED（混合使用STATEMENT和ROW；默认使用STATEMENT）
 ### 3.2.4 查询日志（log）
 ## 3.3 套接字文件
+参数
+* socket（文件位置）
 ## 3.4 pid文件
+参数
+* pid_file（文件位置）
 ## 3.5 表结构定义文件
+\.frm文件
 ## 3.6 InnoDB存储引擎文件
