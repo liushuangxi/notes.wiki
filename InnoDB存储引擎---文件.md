@@ -38,6 +38,7 @@ SET
 * long_query_io（逻辑IO次数）
 ### 3.2.3 二进制日志（binlog）
 记录了对MySQL数据库执行更改的所有操作（包括空操作，不包括SELECT和SHOW这类操作）
+
 作用
 * 恢复
 * 复制
@@ -53,8 +54,11 @@ SET
 * sync_binlog（每写缓冲多少次就同步磁盘；默认0）
 * binlog-do-db（同步那些DB）
 * binlog-ignore-db（排除那些DB）
-* log-slave-update（将master的binlog写入自己的binlog，默认OFF）
-* binlog_format
+* log-slave-update（将master的binlog写入自己的binlog；默认OFF）
+* binlog_format（二进制日志的格式；默认：STATEMENT）
+  * STATEMENT（逻辑SQL语句）
+  * ROW（数据行更改）
+  * MIXED（混合使用STATEMENT和ROW；默认使用STATEMENT）
 ### 3.2.4 查询日志（log）
 ## 3.3 套接字文件
 ## 3.4 pid文件
