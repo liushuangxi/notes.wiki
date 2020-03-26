@@ -37,6 +37,24 @@ SET
 * long_query_time（慢查询时间）
 * long_query_io（逻辑IO次数）
 ### 3.2.3 二进制日志（binlog）
+记录了对MySQL数据库执行更改的所有操作（包括空操作，不包括SELECT和SHOW这类操作）
+作用
+* 恢复
+* 复制
+* 审计
+
+参数
+* datadir（文件路径）
+* log-bin（文件名称）
+* max_binlog_size（单个二进制文件的最大值；默认1G）
+* binlog_cache_size（存储未提交的二进制日志；基于会话，默认32K）
+  * binlog_cache_use
+  * binlog_cache_disk_use
+* sync_binlog（每写缓冲多少次就同步磁盘；默认0）
+* binlog-do-db（同步那些DB）
+* binlog-ignore-db（排除那些DB）
+* log-slave-update（将master的binlog写入自己的binlog，默认OFF）
+* binlog_format
 ### 3.2.4 查询日志（log）
 ## 3.3 套接字文件
 ## 3.4 pid文件
