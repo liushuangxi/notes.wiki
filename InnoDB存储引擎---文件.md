@@ -75,6 +75,6 @@ SET
 参数
 * innodb_data_file_path（表空间文件路径）
 * innodb_file_per_table（独立表空间）
-  * 表名.ibd
-  * 存储：数据、索引、Insert Buffer BitMap。其余信息存放在默认的表空间中
+  * 命名：表名.ibd
+  * 存储：数据、索引、Insert Buffer BitMap；其他信息存放在默认的表空间中
 ### 3.6.2 重做日志文件
