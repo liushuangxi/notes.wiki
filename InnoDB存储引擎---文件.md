@@ -69,3 +69,12 @@ SET
 ## 3.5 表结构定义文件
 \.frm文件
 ## 3.6 InnoDB存储引擎文件
+### 3.6.1 表空间文件
+存储的数据按表空间进行存放
+
+参数
+* innodb_data_file_path（表空间文件路径）
+* innodb_file_per_table（独立表空间）
+  * 表名.ibd
+  * 存储：数据、索引、Insert Buffer BitMap。其余信息存放在默认的表空间中
+### 3.6.2 重做日志文件
