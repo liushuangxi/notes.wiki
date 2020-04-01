@@ -57,7 +57,7 @@ IBUF_BITMAP_IBUF | 1b | 1：该页为Insert Buffer B+树的索引页
 ### 两次写（Double Writer）
 架构
 
-![InnoDB存储引擎doublewriter架构](http://cmsblogs.com/wp-content/resources/image.cmsblogs/framework/database//202001102000_1.png)
+<img alt='InnoDB存储引擎doublewriter架构' width='500px' src='https://github.com/liushuangxi/resource/blob/master/images/2020/LhFprlrqgRGgTxu0N5tLvdj1a8ZFvpCw.png'>
 
 组成
 * 内存中的doublewrite buffer，2MB
