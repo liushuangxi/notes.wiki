@@ -78,3 +78,8 @@ SET
   * 命名：表名.ibd
   * 存储：数据、索引、Insert Buffer BitMap；其他信息存放在默认的表空间中
 ### 3.6.2 重做日志文件
+日志文件组中每个重做日志文件的大小一致，并以循环写入的方式运行
+
+<img alt='日志文件组' width='500px' src='https://github.com/liushuangxi/resource/blob/master/images/2020/m3g4WRnm7hkuISSZk0CIkQODxVOesulK.png'>
+
+<img alt='重做日志写入过程' width='500px' src='https://github.com/liushuangxi/resource/blob/master/images/2020/CoSi5vJGJT4tbchfEgvborovkw1G8oZ6.png'>
