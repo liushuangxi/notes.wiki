@@ -8,7 +8,7 @@
 * 参数生效规则：以最后一个文件设置的为准
 
 ## 1.2 MySQL体系结构
-![体系结构图](https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/mWnu9PszgYx0h18ProPHgSVzqLM4G0b6.jpg)
+<img alt='体系结构图' width='500px' src='https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/mWnu9PszgYx0h18ProPHgSVzqLM4G0b6.jpg'>
 
 体系结构
 * 连接池组件
