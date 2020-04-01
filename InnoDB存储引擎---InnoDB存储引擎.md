@@ -1,8 +1,9 @@
 ## 2.1 InnoDB存储引擎概述
 ## 2.2 InnoDB存储引擎的版本
-![InnoDB各版本功能对比](https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/yDFWwV5aUxWkPhYGxYZ4NucdN0kzdwlt.webp)
+<img alt='InnoDB各版本功能对比' width='800px' src='https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/yDFWwV5aUxWkPhYGxYZ4NucdN0kzdwlt.webp'>
+
 ## 2.3 InnoDB体系结构
-![InnoDB存储引擎体系结构](https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/HBmRX6FTke9e4G124OGuMJsCDjX4wLPl.webp)
+<img alt= 'InnoDB存储引擎体系结构' width ='500px' src='https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/HBmRX6FTke9e4G124OGuMJsCDjX4wLPl.webp'>
 
 内存池
 * 维护所有进程/线程需要访问的多个内部数据结构
