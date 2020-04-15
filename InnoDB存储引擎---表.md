@@ -22,8 +22,24 @@ src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/I
 ### 4.2.3 区
 区是由连续页组成的空间，在任何情况下每个区的大小都为1MB。为了保证区中页的连续性，InnoDB存储引擎一次从磁盘申请4-5个区
 
-在启用了innodb_file_per_table后，默认创建表的大小为96K。每个段开始时，先用32个页大小的碎片页来存放数据，使用完这些页之后才是64个连续页的申请，目的是对于一些小表，或者是undo这类的段，可以在开始时申请较少的空间，节省磁盘容量的开销
+在启用了参数innodb_file_per_table后，创建的表默认大小是96K
+在每个段开始时，先用32个页大小的碎片页来存放数据，在使用完这些页之后才是64个连续页的申请；目的是：对于一些小表，或者是undo这类的段，可以在开始时申请较少的空间，节省磁盘容量的开销
 
 参数
 * innodb_page_size（默认页的大小）
    * 4K、8K、16K
+
+### 4.2.4 页
+页类型
+* 数据页（B-tree Node）
+* undo页（undo Log Page）
+* 系统页（System Page）
+* 事务数据页（Transaction system Page）
+* 插入缓冲位图页（Insert Buffer Bitmap）
+* 插入缓冲空闲列表页（Insert Buffer Free List）
+* 未压缩的二进制大对象页（Uncompressed BLOB Page）
+* 压缩的二进制大对象页（compressed BLOB Page）
+
+### 4.2.5 行
+每个页最多存放7992行记录
+* 16KB/2 - 200
