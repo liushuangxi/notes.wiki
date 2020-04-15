@@ -41,5 +41,6 @@ src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/I
 * 压缩的二进制大对象页（compressed BLOB Page）
 
 ### 4.2.5 行
-每个页最多存放7992行记录
-* 16KB/2 - 200
+每个页可存储行数
+* 最小：2
+* 最大：7992；16KB / 2 - 200
