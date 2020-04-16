@@ -49,8 +49,8 @@ src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/I
 行记录格式
  文件格式 | 行记录格式 | 差异  
 -|-|-
- Antelope | Redundant | 
- Antelope | Compact | 
+ Antelope | Redundant | CHAR的NULL值占空间
+ Antelope | Compact | CHAR、VARCHAR的NULL值都不占空间
  Barracuda | Compressed | 
  Barracuda | Dynamic | 
 
