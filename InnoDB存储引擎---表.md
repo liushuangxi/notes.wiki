@@ -44,3 +44,12 @@ src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/I
 每个页可存储行数
 * 最小：2
 * 最大：7992；16KB / 2 - 200
+
+## 4.3 InnoDB行记录格式
+行记录格式
+ 文件格式 | 行记录格式 | 差异  
+-|-|-
+ Antelope | Redundant | 
+ Antelope | Compact | 
+ Barracuda | Compressed | 
+ Barracuda | Dynamic | 
