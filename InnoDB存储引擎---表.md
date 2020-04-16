@@ -61,6 +61,7 @@ src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/I
   * 按照列的顺序逆序放置
 * NULL标志位
   * 只占有NULL标志位，实际存储不占任何空间
+  * 包含CHAR、VARCHAR
 * 记录头信息
 * 隐含数据
   * RowID
@@ -69,3 +70,23 @@ src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/I
 * 列数据
   * 第1列
   * 第2列
+
+### 4.3.2 Redundant
+结构
+* 字段长度偏移列表
+  * 按照列的顺序逆序放置
+* 记录头信息
+  * n_fields
+    * 占10位
+    * 列的数量（1024-1）
+* 隐含数据
+  * RowID
+  * TransactionID
+  * Roll Pointer
+* 列数据
+  * 第1列
+  * 第2列
+
+NULL值处理
+* CHAR 占用存储空间
+* VARCHAR 不占用存储空间
