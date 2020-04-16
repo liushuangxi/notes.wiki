@@ -53,3 +53,19 @@ src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/I
  Antelope | Compact | 
  Barracuda | Compressed | 
  Barracuda | Dynamic | 
+
+### 4.3.1 Compact行记录格式
+结构
+* 变长字段长度列表
+  * 非NULL的变长字段
+  * 按照列的顺序逆序放置
+* NULL标志位
+  * 只占有NULL标志位，实际存储不占任何空间
+* 记录头信息
+* 隐含数据
+  * RowID
+  * TransactionID
+  * Roll Pointer
+* 列数据
+  * 第1列
+  * 第2列
