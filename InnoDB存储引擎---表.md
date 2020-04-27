@@ -105,3 +105,6 @@ Barracuda（Compressed\Dynamic）：只存放20字节指针
 
 ### 4.3.5 CHAR的行存储
 多字节字符集的情况下，CHAR和VARCHAR的实际行存储基本没有区别
+
+## [4.4 InnoDB数据页结构](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---InnoDB数据页结构)
+## 4.5 Named File Formats机制
