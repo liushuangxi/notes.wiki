@@ -90,3 +90,18 @@ src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/I
 NULL值处理
 * CHAR 占用存储空间
 * VARCHAR 不占用存储空间
+
+### 4.3.3 行溢出数据
+varchar
+* 最多存储65532字节（所有varchar列）
+
+保存位置（varchar\text）
+* 数据页，长度小于8090字节（保证一个页中可以放入两条数据）
+* BLOB页，长度大于8090字节
+
+### 4.4.4 Compressed和Dynamic行记录格式
+Antelope（Compact\Redundant）：保留前768字节
+Barracuda（Compressed\Dynamic）：只存放20字节指针
+
+### 4.3.5 CHAR的行存储
+多字节字符集的情况下，CHAR和VARCHAR的实际行存储基本没有区别
