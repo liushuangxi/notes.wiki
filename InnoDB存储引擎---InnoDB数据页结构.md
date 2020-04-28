@@ -10,7 +10,7 @@
 ### 4.4.1 File Header
 记录页的头信息，共38字节
 
-名称 | 大小 | 说明 
+名称 | 大小（字节） | 说明 
 -|-|-
 FIL_PAGE_SPACE_OR_CHKSUM | 4 | 页的checksum值，4.0之前为0
 FIL_PAGE_OFFSET | 4 | 页的偏移值
@@ -36,3 +36,23 @@ FILE_PAGE_TRX_SYS | 0x0007 | 事务系统数据
 FILE_PAGE_FSP_HDR | 0x0008 | File Space Header
 FILE_PAGE_XDES | 0x0009 | 扩展描述页
 FILE_PAGE_BLOB | 0x000A | BLOB页
+
+### 4.4.2 Page Header
+记录数据页的状态信息，共56字节
+
+名称 | 大小（字节） | 说明 
+-|-|-
+PAGE_N_DIR_SLOTS | 2 | Page Directory（页目录）中的Slot（槽）数
+PAGE_HEAP_TOP | 2 | 堆中第一个记录的指针
+PAGE_N_HEAP | 2 | 堆中的记录数
+PAGE_FREE | 2 | 指向可重用空间的首指针
+PAGE_GARBAGE | 2 | 已删除记录的字节数
+PAGE_LAST_INSERT | 2 | 最后插入记录的位置
+PAGE_DIRECTION | 2 | 最后插入的方向 <br> * PAGE_LEFT（0x01） <br> * PAGE_RIGHT（0x02）<br> * PAGE_SAME_REC（0x03）<br> * PAGE_SAME_PAGE（0x04）<br> * PAGE_NO_DIRECTION（0x05）
+PAGE_N_DIRECTION | 2 | 一个方向连续插入记录的数量
+PAGE_N_RECS | 2 | 该页中记录的数量
+PAGE_MAX_TRX_ID | 8 | 当前页的最大事务ID
+PAGE_LEVEL | 2 | 当前页在索引中的位置
+PAGE_INDEX_ID | 8 | 当前页属于那个索引
+PAGE_BTR_SEG_LEAF | 10 | 叶子节点段头页地址
+PAGE_BTR_SEG_TOP | 10 | 非叶节点段头页地址
