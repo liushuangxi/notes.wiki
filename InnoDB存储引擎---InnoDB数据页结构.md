@@ -25,11 +25,14 @@ FIL_PAGE_ARCH_LOG_NO_OR_SPACE_ID | 4 | 4.1开始，代表页属于那个表空�
 
 名称 | 十六进制 | 解释 
 -|-|-
-FILE_PAGE_  |  |
-FILE_PAGE_  |  |
-FILE_PAGE_  |  |
-FILE_PAGE_  |  |
-FILE_PAGE_  |  |
-FILE_PAGE_  |  |
-FILE_PAGE_  |  |
-FILE_PAGE_  |  |
+FILE_PAGE_INDEX | 0x45BF | B+树叶节点
+FILE_PAGE_ALLOCATED | 0x0000 | 该页为最新分配
+FILE_PAGE_UNDO_LOG  | 0x0002 | Undo Log 页
+FILE_PAGE_INODE | 0x0003 | 索引节点
+FILE_PAGE_IBUF_FREE_LIST | 0x0004 | Insert Buffer 空闲列表
+FILE_PAGE_BITMAP | 0x0005 | Insert Buffer 位图
+FILE_PAGE_SYS | 0x0006 | 系统页
+FILE_PAGE_TRX_SYS | 0x0007 | 事务系统数据
+FILE_PAGE_FSP_HDR | 0x0008 | File Space Header
+FILE_PAGE_XDES | 0x0009 | 扩展描述页
+FILE_PAGE_BLOB | 0x000A | BLOB页
