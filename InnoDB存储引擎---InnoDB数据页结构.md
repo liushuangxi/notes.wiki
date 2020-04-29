@@ -56,3 +56,21 @@ PAGE_LEVEL | 2 | 当前页在索引中的位置
 PAGE_INDEX_ID | 8 | 当前页属于那个索引
 PAGE_BTR_SEG_LEAF | 10 | 叶子节点段头页地址
 PAGE_BTR_SEG_TOP | 10 | 非叶节点段头页地址
+
+### 4.4.3 Infimum和Supermum Record
+两个虚拟的行记录
+* 限定记录的边界
+* 页创建时被建立
+* 任何情况下不会被删除
+
+### 4.4.4 User Record 和 Free Space
+
+### 4.4.5 Page Directory
+存放了记录的相对位置
+
+InnoDB存储引擎的槽是一个稀疏目录，一个槽中可能包含多个记录，当记录被插入或删除时需要对槽进行分裂或平衡的维护操作
+
+### 4.5.6 File Trailer
+FIL_PAGE_END_LSN（8字节）
+* 前4字节，该页的checksum
+* 后4字节，与File Header中的FIL_PAGE_LSN相同
