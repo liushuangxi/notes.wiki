@@ -108,3 +108,6 @@ Barracuda（Compressed\Dynamic）：只存放20字节指针
 
 ## [4.4 InnoDB数据页结构](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---InnoDB数据页结构)
 ## 4.5 Named File Formats机制
+## [4.6 约束](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---InnoDB数据页结构)
+## [4.7 视图](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---InnoDB数据页结构)
+## [4.8 分区表](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---InnoDB数据页结构)
