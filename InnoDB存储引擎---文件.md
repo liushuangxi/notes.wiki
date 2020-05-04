@@ -18,48 +18,9 @@ SET
 | [global | session] system_var_name = expr
 | [@@global. | @@session. | @@] system_var_name = expr
 </pre>
-## 3.2 日志文件
-### 3.2.1 错误日志（error log）
-参数
-* log_error（文件位置）
-### 3.2.2 慢查询日志（slow query log）
-参数
-* log_slow_queries（是否开启慢查询）
-* log_queries_not_using_indexes（没有用到索引的查询）
-* log_output（慢日志输出的位置）
-  * FILE（默认）
-  * TABLE（mysql.slow_log）
-* slow_query_type
-  * 0：不记录
-  * 1：根据运行时间
-  * 2：根据逻辑IO次数
-  * 3：根据运行时间和逻辑IO次数
-* long_query_time（慢查询时间）
-* long_query_io（逻辑IO次数）
-### 3.2.3 二进制日志（binlog）
-记录了对MySQL数据库执行更改的所有操作（包括空操作，不包括SELECT和SHOW这类操作）
 
-作用
-* 恢复
-* 复制
-* 审计
+## 3.2 [日志文件](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---日志文件)
 
-参数
-* datadir（文件路径）
-* log-bin（文件名称）
-* max_binlog_size（单个二进制文件的最大值；默认1G）
-* binlog_cache_size（存储未提交的二进制日志；基于会话，默认32K）
-  * binlog_cache_use
-  * binlog_cache_disk_use
-* sync_binlog（每写缓冲多少次就同步磁盘；默认0）
-* binlog-do-db（同步那些DB）
-* binlog-ignore-db（排除那些DB）
-* log-slave-update（将master的binlog写入自己的binlog；默认OFF）
-* binlog_format（二进制日志的格式；默认：STATEMENT）
-  * STATEMENT（逻辑SQL语句）
-  * ROW（数据行更改）
-  * MIXED（混合使用STATEMENT和ROW；默认使用STATEMENT）
-### 3.2.4 查询日志（log）
 ## 3.3 套接字文件
 参数
 * socket（文件位置）
