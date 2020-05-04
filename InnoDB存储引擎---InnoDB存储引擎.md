@@ -2,64 +2,8 @@
 ## 2.2 InnoDB存储引擎的版本
 <img alt='InnoDB各版本功能对比' width='800px' src='https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/yDFWwV5aUxWkPhYGxYZ4NucdN0kzdwlt.webp'>
 
-## 2.3 InnoDB体系结构
-<img alt= 'InnoDB存储引擎体系结构' width ='500px' src='https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/HBmRX6FTke9e4G124OGuMJsCDjX4wLPl.webp'>
+## 2.3 [InnoDB体系结构](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---InnoDB体系结构)
 
-内存池
-* 维护所有进程/线程需要访问的多个内部数据结构
-* 缓存磁盘上的数据，方便快速地读取
-* 对磁盘文件的数据修改之前在这里缓存
-* 重做日志（redo log）缓冲
-
-后台线程
-* 负责刷新内存池中的数据
-* 保证内存池中的内存缓存的是最近的数据
-* 将已修改的数据文件刷新到磁盘文件
-* 保证数据库异常的情况下InnoDB能恢复到正常的运行状态
-
-### 2.3.1 后台线程
-#### 1. Master Thread
-* 核心线程
-* 负责将缓冲池中的数据异步刷新到磁盘，保证数据的一致性。包括：
-  * 脏页的刷新
-  * 合并插入缓冲（Insert Buffer）
-  * UNDO页的回收
-#### 2. IO Thread
-* 负责IO请求（Async IO）的回调（call back）
-  * write
-    * innodb_write_io_threads
-  * read
-    * innodb_read_io_threads
-  * insert buffer
-  * log IO thread
-#### 3. Purge Thread
-* 回收已经使用并分配的undo页
-  * innodb_purge_threads
-#### 4. Page Cleaner Thread
-* 负责脏页的刷新操作
-### 2.3.2 内存
-#### 1. [缓冲池](https://dev.mysql.com/doc/refman/5.7/en/innodb-buffer-pool.html)
-* 读取页
-  * 将从磁盘读到的页存放在缓冲池中；再次访问相同页时，优先从缓冲池中读取
-* 修改页
-  * 首先修改在缓冲池中的页，再以一定的频率刷新到磁盘上
-  * 并不是每次页发生更新时触发，而是通过Checkpoint机制刷新回磁盘（为了提高数据库的整体性能）
-* 缓存的数据页类型
-  * 索引页
-  * 数据页
-  * undo页
-  * 插入缓冲（innsert buffer）
-  * 自适应哈希（adaptive hash index）
-  * InnoDB存储的锁信息（lock info）
-  * 数据字典信息（data dictionary）
-* innodb_buffer_pool_size
-* innodb_buffer_poll_instances
-#### 2. LRU List、Free List和Flush List
-* [midpoint insertion strategy](https://dev.mysql.com/doc/refman/5.7/en/images/innodb-buffer-pool-list.png)
-* 朴素LRU算法不适用原因
-  * 索引或数据扫描会将访问到的数据页（仅本次查询需要）加载到LRU列表从而将热点数据页移除
-* innodb_old_blocks_pct（百分比, default:37）
-* innodb_old_blocks_time（等待时长, default:1000(ms)）
 #### 3.重做日志缓冲
 * innodb_log_buffer_size（default: 8MB）
 * 刷新回磁盘策略
@@ -121,5 +65,7 @@
 #### innodb_purge_batch_size
 控制full purge回收的undo页的数量
 ### 2.5.3 InnoDB 1.2.x 版本的 Master Thread
+
 ## 2.6 [InnoDB关键特性](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---InnoDB关键特性)
+
 ## 2.7 启动、关闭与恢复
