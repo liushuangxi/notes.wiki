@@ -12,7 +12,7 @@ mysql --help | grep my.cnf
   * 会话级别（session）
 * 静态参数（实例生命周期中不可修改）
 
-动态参数修改命令
+> 动态参数修改命令
 <pre>
 SET
 | [global | session] system_var_name = expr
