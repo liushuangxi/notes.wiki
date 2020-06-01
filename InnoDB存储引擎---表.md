@@ -4,7 +4,7 @@
    * 第一个定义的非空唯一索引（不是建表时列的顺序）
 2. 自动创建一个6字节大小的指针
 ## 4.2 InnoDB逻辑存储结构
-所有数据都被逻辑的存放在一个表空间中，表空间由段、区、页（块）组成。
+> 所有数据都被逻辑的存放在一个表空间中，表空间由段、区、页（块）组成。
 
 <img alt='InnoDB逻辑存储结构' width='500px' 
 src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/IQ6rDHwoM64AhDBrqHHFDltZAZ6NaaUO.png">
@@ -17,12 +17,12 @@ src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/I
    * 回滚信息、插入缓冲索引页、系统事务信息、二次写缓冲
 
 ### 4.2.2 段
-常见的段有数据段、索引段、回滚段等
+> 常见的段有数据段、索引段、回滚段等
 
 ### 4.2.3 区
-区是由连续页组成的空间，在任何情况下每个区的大小都为1MB。为了保证区中页的连续性，InnoDB存储引擎一次从磁盘申请4-5个区
+> 区是由连续页组成的空间，在任何情况下每个区的大小都为1MB。为了保证区中页的连续性，InnoDB存储引擎一次从磁盘申请4-5个区
 
-在启用了参数innodb_file_per_table后，创建的表默认大小是96K
+> 在启用了参数innodb_file_per_table后，创建的表默认大小是96K
 在每个段开始时，先用32个页大小的碎片页来存放数据，在使用完这些页之后才是64个连续页的申请；目的是：对于一些小表，或者是undo这类的段，可以在开始时申请较少的空间，节省磁盘容量的开销
 
 参数
