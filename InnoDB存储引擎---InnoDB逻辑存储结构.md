@@ -52,8 +52,9 @@ varchar
 * BLOB页，长度大于8090字节
 
 ### 4.3.4 Compressed和Dynamic行记录格式
-Antelope（Compact\Redundant）：保留前768字节
-Barracuda（Compressed\Dynamic）：只存放20字节指针
+> Antelope（Compact\Redundant）：保留前768字节
+
+> Barracuda（Compressed\Dynamic）：只存放20字节指针
 
 ### 4.3.5 CHAR的行存储
-多字节字符集的情况下，CHAR和VARCHAR的实际行存储基本没有区别
+> 多字节字符集的情况下，CHAR和VARCHAR的实际行存储基本没有区别
