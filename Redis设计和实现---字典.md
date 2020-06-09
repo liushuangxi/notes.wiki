@@ -1,5 +1,5 @@
 ## 4.1 字典的实现
-### 哈希表节点结构 [dict.h/dictEntry](https://github.com/antirez/redis/blob/5.0/src/dict.h)
+### 哈希表节点结构 [dict.h](https://github.com/antirez/redis/blob/2.8.24/src/dict.h#L46)
 <pre>
 typedef struct dictEntry {
     void *key;
@@ -10,12 +10,12 @@ typedef struct dictEntry {
         int64_ts64;
     } v;
 
-    //指向下个哈希表节点，形成链表
+    //指向下个哈希表节点，形成链表（解决哈希冲突）
     struct dictEntry *next;
 }dictEntry;
 </pre>
-next属性:解决哈希冲突
-### 哈希表结构 [dict.h/dictht](https://github.com/antirez/redis/blob/5.0/src/dict.h)
+
+### 哈希表结构 [dict.h](https://github.com/antirez/redis/blob/2.8.24/src/dict.h#L68)
 <pre>
 typedef struct dictht {
     //哈希表数组
@@ -32,7 +32,8 @@ typedef struct dictht {
     unsinged long used;
 }dictht;
 </pre>
-### 字典结构 [dict.h/dict](https://github.com/antirez/redis/blob/5.0/src/dict.h)
+
+### 字典结构 [dict.h](https://github.com/antirez/redis/blob/2.8.24/src/dict.h#L75)
 <pre>
 typedef struct dict {
     //类型特定函数
@@ -49,11 +50,14 @@ typedef struct dict {
     int rehashidx;
 }dict;
 </pre>
+
 ## 4.2 哈希算法
 * Murmurhash，随机分布，速度快
+
 ## 4.3 解决健冲突
 * 新加节点添加到链表表头位置
-## rehash
+
+## 4.4 rehash
 ### 步骤
 1. 为字典ht[1]哈希表分配空间
     * 扩展，第一个大于ht[0].used*2 2的n次方
@@ -68,6 +72,7 @@ load_factor = ht[0].used / ht[0].size
 #### 触发条件
 * NO BGSAVE/BGREWRITEAOF && load_factor >= 1
 *    BGSAVE/BGREWRITEAOF && load_factor >= 5
+
 ## 4.5 渐进式rehash
 ### 步骤
 1. 为ht[1]分配空间
