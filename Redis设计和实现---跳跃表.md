@@ -46,7 +46,7 @@ typedef struct zskiplist {
 ### 节点插入过程 [t_zset.c](https://github.com/antirez/redis/blob/2.8.24/src/t_zset.c#L109)
 <pre>
 zskiplistNode *zslInsert(zskiplist *zsl, double score, robj *obj) {
-    //指向obj插入位置前每层最后一个节点的指针
+    //指向插入位置前每层最后一个节点的指针
     zskiplistNode *update[ZSKIPLIST_MAXLEVEL], *x;
     //插入位置前每层最后一个节点到开始节点的距离
     unsigned int rank[ZSKIPLIST_MAXLEVEL];
@@ -73,6 +73,7 @@ zskiplistNode *zslInsert(zskiplist *zsl, double score, robj *obj) {
      * happen since the caller of zslInsert() should test in the hash table
      * if the element is already inside or not. */
     level = zslRandomLevel();
+    //插入节点层高大于当前最大层高
     if (level > zsl->level) {
         for (i = zsl->level; i < level; i++) {
             rank[i] = 0;
@@ -83,15 +84,19 @@ zskiplistNode *zslInsert(zskiplist *zsl, double score, robj *obj) {
     }
     x = zslCreateNode(level,score,obj);
     for (i = 0; i < level; i++) {
+        //设置插入节点和每层前一个节点的向前指针
         x->level[i].forward = update[i]->level[i].forward;
         update[i]->level[i].forward = x;
 
         /* update span covered by update[i] as x is inserted here */
+        //插入节点跨度 = 每层最后一个节点的向前跨度 - (最底层节点到开始节点的距离 - 当前层节点到开始节点的距离)
         x->level[i].span = update[i]->level[i].span - (rank[0] - rank[i]);
+        //每层最后一个节点的向前跨度 = 最底层节点到开始节点的距离 - 当前层节点到开始节点的距离
         update[i]->level[i].span = (rank[0] - rank[i]) + 1;
     }
 
     /* increment span for untouched levels */
+    //插入层高小于当前最大层高的时候，需要将改跨度内节点的跨度+1
     for (i = level; i < zsl->level; i++) {
         update[i]->level[i].span++;
     }
