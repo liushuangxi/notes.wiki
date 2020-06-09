@@ -44,13 +44,64 @@ typedef struct zskiplist {
 </pre>
 
 ### 节点插入过程 [t_zset.c](https://github.com/antirez/redis/blob/2.8.24/src/t_zset.c#L109)
-#### 1. 定位插入节点的位置，定位该位置前每层的最后一个节点Node
-rank[level]: Node到开始节点的跨度<br>
-update[level]: 指向Node的指针
-#### 2. 设置插入节点的层高
-rank[level]: 0（新增加的层高）<br>
-update[level]: 指向开始节点，设置跨度为跳表长度（新增加的层高）
-#### 3. 插入节点，设置当前节点和Node的forward对应关系
-当前节点的跨度 = Node当前层跨度 - (rank[0] - rank[level])
-Node节点的跨度 = rank[0] - rank[level] + 1
-#### 
+<pre>
+zskiplistNode *zslInsert(zskiplist *zsl, double score, robj *obj) {
+    //指向obj插入位置前每层最后一个节点的指针
+    zskiplistNode *update[ZSKIPLIST_MAXLEVEL], *x;
+    //插入位置前每层最后一个节点到开始节点的距离
+    unsigned int rank[ZSKIPLIST_MAXLEVEL];
+    int i, level;
+
+    redisAssert(!isnan(score));
+    x = zsl->header;
+    for (i = zsl->level-1; i >= 0; i--) {
+        /* store rank that is crossed to reach the insert position */
+        rank[i] = i == (zsl->level-1) ? 0 : rank[i+1];
+        while (x->level[i].forward &&
+            (x->level[i].forward->score < score ||
+                (x->level[i].forward->score == score &&
+                compareStringObjects(x->level[i].forward->obj,obj) < 0))) {
+            //计算每层最后一个节点到开始节点的距离
+            rank[i] += x->level[i].span;
+            x = x->level[i].forward;
+        }
+        //指向每层最后一个节点的指针
+        update[i] = x;
+    }
+    /* we assume the key is not already inside, since we allow duplicated
+     * scores, and the re-insertion of score and redis object should never
+     * happen since the caller of zslInsert() should test in the hash table
+     * if the element is already inside or not. */
+    level = zslRandomLevel();
+    if (level > zsl->level) {
+        for (i = zsl->level; i < level; i++) {
+            rank[i] = 0;
+            update[i] = zsl->header;
+            update[i]->level[i].span = zsl->length;
+        }
+        zsl->level = level;
+    }
+    x = zslCreateNode(level,score,obj);
+    for (i = 0; i < level; i++) {
+        x->level[i].forward = update[i]->level[i].forward;
+        update[i]->level[i].forward = x;
+
+        /* update span covered by update[i] as x is inserted here */
+        x->level[i].span = update[i]->level[i].span - (rank[0] - rank[i]);
+        update[i]->level[i].span = (rank[0] - rank[i]) + 1;
+    }
+
+    /* increment span for untouched levels */
+    for (i = level; i < zsl->level; i++) {
+        update[i]->level[i].span++;
+    }
+
+    x->backward = (update[0] == zsl->header) ? NULL : update[0];
+    if (x->level[0].forward)
+        x->level[0].forward->backward = x;
+    else
+        zsl->tail = x;
+    zsl->length++;
+    return x;
+}
+</pre>
