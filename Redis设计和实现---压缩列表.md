@@ -1,6 +1,6 @@
 ## 应用场景
 * 少量列表项 && (小整数值 || 较短字符串)
-## 7.1 压缩列表的构成 [ziplist.c](https://github.com/antirez/redis/blob/5.0/src/ziplist.c)
+## 7.1 压缩列表的构成 [t_zset.c](https://github.com/antirez/redis/blob/2.8.24/src/t_zset.c)
 | 属性 | 类型 | 作用 |
 | ------------- |:-------------:| -----:|
 | zlbytes | uint32_t | 压缩列表占用内存字节数 |
