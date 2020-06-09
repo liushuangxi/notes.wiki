@@ -44,3 +44,13 @@ typedef struct zskiplist {
 </pre>
 
 ### 节点插入过程 [t_zset.c](https://github.com/antirez/redis/blob/2.8.24/src/t_zset.c#L109)
+#### 1. 定位插入节点的位置，定位该位置前每层的最后一个节点Node
+rank[level]: Node到开始节点的跨度<br>
+update[level]: 指向Node的指针
+#### 2. 设置插入节点的层高
+rank[level]: 0（新增加的层高）<br>
+update[level]: 指向开始节点，设置跨度为跳表长度（新增加的层高）
+#### 3. 插入节点，设置当前节点和Node的forward对应关系
+当前节点的跨度 = Node当前层跨度 - (rank[0] - rank[level])
+Node节点的跨度 = rank[0] - rank[level] + 1
+#### 
