@@ -30,7 +30,7 @@ struct sdshdr {
 ### 兼容部分C字符串函数
 
 ## 源码分析
-### 编码设置 [object.c](https://github.com/antirez/redis/blob/3.0.0/src/object.c#L363)
+### 编码设置 [tryObjectEncoding](https://github.com/antirez/redis/blob/3.0.0/src/object.c#L363)
 
 1. 检查是否可以表示为整型
    * **检查是否可以使用共享整型内存**
