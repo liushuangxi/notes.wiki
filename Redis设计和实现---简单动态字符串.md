@@ -33,17 +33,17 @@ struct sdshdr {
 ### 编码设置 [object.c](https://github.com/antirez/redis/blob/3.0.0/src/object.c#L363)
 
 1. 检查是否可以表示为整型
-   * 检查是否可以使用共享整型内存
+   * **检查是否可以使用共享整型内存**
    * C unit64 取值范围 0 ~ 18446744073709551615（20位）
 2. 检查是否可以使用EMBSTR
-   * 字符长度小于等于 REDIS_ENCODING_EMBSTR_SIZE_LIMIT（39）
+   * **字符长度小于等于 REDIS_ENCODING_EMBSTR_SIZE_LIMIT（39）**
    * [redisObject](https://github.com/antirez/redis/blob/3.0.0/src/redis.h#L411) 长度为 16B
-   * sdshdr 最小长度为 8 + 1 (\0) = 9B
-   * jemalloc 分配的内存为 8、16、32、64 等字节的内存
+   * [sdshdr](https://github.com/antirez/redis/blob/3.0.0/src/sds.h#L40) 最小长度为 8 + 1 (\0) = 9B
+   * jemalloc 可分配长度为 8、16、32、64 等字节的内存
    * EMBSTR 可选长度为
       * 32 - redisObject - sdshdr = 7
       * 64 - redisObject - sdshdr = 39
       * 128 - redisObject - sdshdr = 103
       * 综合考虑，选择了39，字符串不能太短、也不能太长
 3. 检查剩余空间
-   * free > len / 10，则将剩余空间释放
+   * **free > len / 10，则将剩余空间释放**
