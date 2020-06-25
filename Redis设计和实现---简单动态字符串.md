@@ -13,6 +13,7 @@ struct sdshdr {
     char buf[];
 }
 </pre>
+
 ## 2.2 SDS与C字符串的区别
 ### 常数复杂度获取字符串长度
 * O(1)
@@ -27,3 +28,5 @@ struct sdshdr {
 ### 二进制安全
 * buf[]=二进制数据
 ### 兼容部分C字符串函数
+
+## [源码分析](https://github.com/antirez/redis/blob/3.0.0/src/object.c#L363)
