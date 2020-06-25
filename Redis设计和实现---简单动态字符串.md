@@ -43,3 +43,7 @@ struct sdshdr {
    * EMBSTR 可选长度为
       * 32 - redisObject - sdshdr = 7
       * 64 - redisObject - sdshdr = 39
+      * 128 - redisObject - sdshdr = 103
+      * 综合考虑，选择了39，字符串不能太短、也不能太长
+3. 检查剩余空间
+   * free > len / 10，则将剩余空间释放
