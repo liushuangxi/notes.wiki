@@ -29,4 +29,5 @@ struct sdshdr {
 * buf[]=二进制数据
 ### 兼容部分C字符串函数
 
-## [源码分析](https://github.com/antirez/redis/blob/3.0.0/src/object.c#L363)
+## 源码分析 [object.c](https://github.com/antirez/redis/blob/3.0.0/src/object.c#L363)
+* C unit64 取值范围 0 ~ 18446744073709551615（20位）
