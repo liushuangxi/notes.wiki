@@ -50,3 +50,5 @@ typedef struct list {
     1. [pushGenericCommand](https://github.com/antirez/redis/blob/3.0.0/src/t_list.c#L294)
     2. [dbAdd](https://github.com/antirez/redis/blob/3.0.0/src/db.c#L92)
     3. [signalListAsReady](https://github.com/antirez/redis/blob/3.0.0/src/t_list.c#L845)
+    4. [processCommand](https://github.com/antirez/redis/blob/3.0.0/src/redis.c#L2125)
+    5. [handleClientsBlockedOnLists](https://github.com/antirez/redis/blob/3.0.0/src/t_list.c#L947)
