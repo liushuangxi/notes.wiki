@@ -1,5 +1,5 @@
 ## 2.1 SDS的定义
-### 结构 [sds.h](https://github.com/antirez/redis/blob/3.0.0/src/sds.h#L40)
+### 结构 [sdshdr](https://github.com/antirez/redis/blob/3.0.0/src/sds.h#L40)
 <pre>
 struct sdshdr {
     //记录buf数组中已使用字节的数量
