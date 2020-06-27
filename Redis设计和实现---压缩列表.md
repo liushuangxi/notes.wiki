@@ -8,7 +8,7 @@
 | zllen | uint16_t | 节点数量 |
 | entryX | 列表节点 |  |
 | zlend | uint8_t | 压缩列表末端 |
-## 7.2 压缩列表节点的构成 [ziplist.c](https://github.com/antirez/redis/blob/2.8.24/src/ziplist.c#L156)
+## 7.2 压缩列表节点的构成 [ziplist.c](https://github.com/antirez/redis/blob/3.0.0/src/ziplist.c#L156)
 | 属性 | 长度 | 作用 |
 | ------------- |:-------------:| -----:|
 | previous_entry_length | 1字节/5字节 | 前一节点的长度 |
