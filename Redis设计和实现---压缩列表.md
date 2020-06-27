@@ -15,3 +15,6 @@
 | encoding |  | 节点类型和长度 |
 | content |  | 节点的值 |
 ## 7.3 连锁更新
+
+## 源码分析
+### [压缩列表讲解](https://redisbook.readthedocs.io/en/latest/compress-datastruct/ziplist.html)
