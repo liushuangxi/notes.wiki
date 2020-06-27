@@ -1,5 +1,5 @@
 ## 3.1 链表和链表节点的实现
-### 链表节点结构 [adlist.h](https://github.com/antirez/redis/blob/2.8.24/src/adlist.h#L35)
+### 链表节点结构 [listNode](https://github.com/antirez/redis/blob/3.0.0/src/adlist.h#L35)
 <pre>
 typedef struct listNode {
     //前置节点
@@ -12,7 +12,7 @@ typedef struct listNode {
     void *value;
 }listNode;
 </pre>
-### 链表结构 [adlist.h](https://github.com/antirez/redis/blob/2.8.24/src/adlist.h#L46)
+### 链表结构 [list](https://github.com/antirez/redis/blob/3.0.0/src/adlist.h#L46)
 <pre>
 typedef struct list {
     //表头节点
@@ -40,3 +40,6 @@ typedef struct list {
 * 表头指针和表尾指针
 * 链表长度计数器
 * 多态
+
+## 源码分析
+### BRPOP、BLPOP [实现](https://redisbook.readthedocs.io/en/latest/datatype/list.html)
