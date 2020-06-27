@@ -47,3 +47,7 @@ struct sdshdr {
       * 综合考虑，选择了39，字符串不能太短、也不能太长
 3. 检查剩余空间
    * **free > len / 10，则将剩余空间释放**
+### 优化追加操作
+1. [appendCommand](https://github.com/antirez/redis/blob/3.0.0/src/t_string.c#L418)
+2. [sdscatlen](https://github.com/antirez/redis/blob/3.0.0/src/sds.c#L238)
+3. [sdsMakeRoomFor](https://github.com/antirez/redis/blob/3.0.0/src/sds.c#L128)
