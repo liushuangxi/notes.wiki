@@ -34,7 +34,7 @@ struct sdshdr {
 
 1. 检查是否可以表示为整型
    * **检查是否可以使用共享整型内存**
-   * C unit64 取值范围 0 ~ 18446744073709551615（20位）
+   * C uint64 取值范围 0 ~ 18446744073709551615（20位）
 2. 检查是否可以使用EMBSTR
    * **字符长度小于等于 REDIS_ENCODING_EMBSTR_SIZE_LIMIT（39）**
    * [redisObject](https://github.com/antirez/redis/blob/3.0.0/src/redis.h#L411) 长度为 16B
