@@ -41,8 +41,8 @@ struct sdshdr {
    * [sdshdr](https://github.com/antirez/redis/blob/3.0.0/src/sds.h#L40) 最小长度为 8 + 1 (\0) = 9B
    * jemalloc 可分配长度为 8、16、32、64 等字节的内存
    * EMBSTR 可选长度为
-      * 32 - redisObject - sdshdr = 7
-      * 64 - redisObject - sdshdr = 39
+      * 32  - redisObject - sdshdr = 7
+      * 64  - redisObject - sdshdr = 39
       * 128 - redisObject - sdshdr = 103
       * 综合考虑，选择了39，字符串不能太短、也不能太长
 3. 检查剩余空间
