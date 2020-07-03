@@ -1,6 +1,6 @@
 ## 应用场景
 * 少量列表项 && (小整数值 || 较短字符串)
-## 7.1 压缩列表的构成
+## 7.1 压缩列表的构成 [结构](https://github.com/redis-io/redis/blob/3.0.0/src/ziplist.c#L141)
 | 属性 | 类型 | 作用 |
 | ------------- |:-------------:| -----:|
 | zlbytes | uint32_t | 压缩列表占用内存字节数 |
@@ -19,3 +19,9 @@
 ## 源码分析
 ### [压缩列表讲解](https://redisbook.readthedocs.io/en/latest/compress-datastruct/ziplist.html)
 ### [添加元素](https://github.com/redis-io/redis/blob/3.0.0/src/ziplist.c#L577)
+1. 计算前置节点的长度 prevlen
+2. 尝试对插入字符串进行编码，并且计算插入字符串的长度 reqlen
+3. 计算新节点的长度
+   * reqlen + 编码前置结点长度(prevlen)所需的字节数 + 编码插入字符串长度(reqlen)所需字的节数
+4. 计算 previous_entry_length 长度变化 nextdiff
+   * 编码新元素所需的字节数 - 编码前置节点所需的字节数
