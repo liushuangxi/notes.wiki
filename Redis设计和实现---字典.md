@@ -85,3 +85,13 @@ load_factor = ht[0].used / ht[0].size
 
 ## 源码分析
 ### [字典讲解](https://redisbook.readthedocs.io/en/latest/internal-datastruct/dict.html)
+### 扩容
+1. [hsetCommand](https://github.com/redis-io/redis/blob/3.0.0/src/t_hash.c#L463)
+2. [hashTypeSet](https://github.com/redis-io/redis/blob/3.0.0/src/t_hash.c#L169)
+3. [dictReplace](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L374)
+4. [dictAdd](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L322)
+5. [dictAddRaw](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L345)
+   1. [_dictRehashStep](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L316)
+   2. [dictRehash](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L244)
+6. [_dictKeyIndex](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L962)
+### 缩容
