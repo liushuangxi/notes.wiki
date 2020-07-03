@@ -82,3 +82,6 @@ load_factor = ht[0].used / ht[0].size
 ### 渐进式rehas执行期间的哈希表操作
 * 查找 ht[0] => ht[1]
 * 新增 ht[1]
+
+## 源码分析
+### [字典讲解](https://redisbook.readthedocs.io/en/latest/internal-datastruct/dict.html)
