@@ -14,7 +14,7 @@ struct sdshdr {
 }
 </pre>
 
-## 2.2 SDS与C字符串的区别
+## 2.2 [SDS与C字符串的区别](http://redisbook.com/preview/sds/different_between_sds_and_c_string.html)
 ### 常数复杂度获取字符串长度
 * O(1)
 ### 杜绝缓冲区溢出
