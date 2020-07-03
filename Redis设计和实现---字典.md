@@ -94,4 +94,6 @@ load_factor = ht[0].used / ht[0].size
    1. [_dictRehashStep](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L316)
    2. [dictRehash](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L244)
 6. [_dictKeyIndex](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L962)
+7. [_dictExpandIfNeeded](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L922)
+8. [dictExpand](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L203)
 ### 缩容
