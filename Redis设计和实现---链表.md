@@ -46,7 +46,7 @@ typedef struct list {
 1. 阻塞调用
     1. [blockingPopGenericCommand](https://github.com/antirez/redis/blob/3.0.0/src/t_list.c#L1027)
     2. [blockForKeys](https://github.com/antirez/redis/blob/3.0.0/src/t_list.c#L774)
-2. 取消阻塞
+2. 解除阻塞
     1. [pushGenericCommand](https://github.com/antirez/redis/blob/3.0.0/src/t_list.c#L294)
     2. [dbAdd](https://github.com/antirez/redis/blob/3.0.0/src/db.c#L92)
     3. [signalListAsReady](https://github.com/antirez/redis/blob/3.0.0/src/t_list.c#L845)
