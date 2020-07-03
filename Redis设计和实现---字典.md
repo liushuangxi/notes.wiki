@@ -93,7 +93,11 @@ load_factor = ht[0].used / ht[0].size
 5. [dictAddRaw](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L345)
    1. [_dictRehashStep](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L316)
    2. [dictRehash](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L244)
+       * 渐进式 rehash
 6. [_dictKeyIndex](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L962)
 7. [_dictExpandIfNeeded](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L922)
 8. [dictExpand](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L203)
 ### 缩容
+1. [hdelCommand](https://github.com/redis-io/redis/blob/3.0.0/src/t_hash.c#L651)
+2. [hashTypeDelete](https://github.com/redis-io/redis/blob/3.0.0/src/t_hash.c#L223)
+3. [htNeedsResize](https://github.com/redis-io/redis/blob/3.0.0/src/redis.c#L650)
