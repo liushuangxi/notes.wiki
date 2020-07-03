@@ -18,3 +18,4 @@
 
 ## 源码分析
 ### [压缩列表讲解](https://redisbook.readthedocs.io/en/latest/compress-datastruct/ziplist.html)
+### [添加元素](https://github.com/redis-io/redis/blob/3.0.0/src/ziplist.c#L577)
