@@ -101,3 +101,6 @@ load_factor = ht[0].used / ht[0].size
 1. [hdelCommand](https://github.com/redis-io/redis/blob/3.0.0/src/t_hash.c#L651)
 2. [hashTypeDelete](https://github.com/redis-io/redis/blob/3.0.0/src/t_hash.c#L223)
 3. [htNeedsResize](https://github.com/redis-io/redis/blob/3.0.0/src/redis.c#L650)
+### SCAN [参考](http://chenzhenianqing.com/articles/1101.html)
+1. [scanGenericCommand](https://github.com/redis-io/redis/blob/3.0.0/src/db.c#L422)
+2. [dictScan](https://github.com/redis-io/redis/blob/3.0.0/src/dict.c#L848)
