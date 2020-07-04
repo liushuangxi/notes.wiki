@@ -6,7 +6,7 @@
 * 集群节点内部数据结构
 ## [详解](http://www.cnblogs.com/jiangz222/p/7117908.html)
 ## 5.1 跳跃表的实现
-### 跳跃表节点结构 [redis.h](https://github.com/antirez/redis/blob/2.8.24/src/redis.h#L560)
+### 跳跃表节点结构 [redis.h](https://github.com/antirez/redis/blob/3.0.0/src/redis.h#L560)
 <pre>
 typedef struct zskiplistNode {
     //层
@@ -29,7 +29,7 @@ typedef struct zskiplistNode {
 }zskiplistNode;
 </pre>
 
-### 跳跃表结构 [redis.h](https://github.com/antirez/redis/blob/2.8.24/src/redis.h#L570)
+### 跳跃表结构 [redis.h](https://github.com/antirez/redis/blob/3.0.0/src/redis.h#L570)
 <pre>
 typedef struct zskiplist {
     //表头节点和表尾节点
@@ -43,7 +43,7 @@ typedef struct zskiplist {
 }zskiplist;
 </pre>
 
-### 节点插入过程 [t_zset.c](https://github.com/antirez/redis/blob/2.8.24/src/t_zset.c#L109)
+### 节点插入过程 [t_zset.c](https://github.com/antirez/redis/blob/3.0.0/src/t_zset.c#L109)
 <pre>
 zskiplistNode *zslInsert(zskiplist *zsl, double score, robj *obj) {
     //指向插入位置前每层最后一个节点的指针
