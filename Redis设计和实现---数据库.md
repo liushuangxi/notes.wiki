@@ -71,9 +71,9 @@ PERSIST
 ### 9.5.3 定期删除
 ## 9.6 Redis的过期键删除策略
 ### 9.6.1 惰性删除策略的实现
-实现函数 [db.c/expireIfNeeded](https://github.com/antirez/redis/blob/5.0/src/db.c)
+实现函数 [db.c/expireIfNeeded](https://github.com/redis-io/redis/blob/3.0.0/src/db.c#L821)
 ### 9.6.2 定期删除策略的实现
-实现函数 [server.h/activeExpireCycle](https://github.com/antirez/redis/blob/5.0/src/server.h)
+实现函数 [redis.c/activeExpireCycle](https://github.com/redis-io/redis/blob/3.0.0/src/redis.c#L755)
 ## 9.7 AOF、RDB和复制功能对过期键的处理
 ### 9.7.1 生成RDB文件
 ### 9.7.2 载入RDB文件
