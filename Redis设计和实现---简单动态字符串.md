@@ -33,7 +33,7 @@ struct sdshdr {
 ### 编码设置 [tryObjectEncoding](https://github.com/antirez/redis/blob/3.0.0/src/object.c#L363)
 
 1. 检查是否可以表示为整型
-   * 字符串长度小于等于21(Bug，应该为20)
+   * 字符串长度小于等于21([Bug](https://github.com/redis-io/redis/pull/3338)，应该为20)
      * 20 = 19 + 1(+/-符号)
      * C LLONG_MAX（有符号数） 取值范围 0 ~ 9223372036854775807（19位）
    * 检查是否可以使用共享整型内存
