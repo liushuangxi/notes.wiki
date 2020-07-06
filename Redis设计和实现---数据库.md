@@ -1,5 +1,5 @@
 ## 9.1 服务器中的数据库
-### 服务器状态 [server.h/redisServer](https://github.com/antirez/redis/blob/5.0/src/server.h)
+### 服务器 [redisServer](https://github.com/redis-io/redis/blob/3.0.0/src/redis.h#L647)
 <pre>
 struct redisServer {
     //一个数组，保存着服务器中的所有数据库
@@ -14,7 +14,7 @@ struct redisServer {
 <pre>
 SELECT N
 </pre>
-### 客户端状态 [server.h/client](https://github.com/antirez/redis/blob/5.0/src/server.h)
+### 客户端 [redisClient](https://github.com/redis-io/redis/blob/3.0.0/src/redis.h#L513)
 <pre>
 typedef struct redisClient {
     //记录客户端当前正在使用的数据库
