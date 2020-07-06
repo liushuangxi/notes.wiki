@@ -1,4 +1,4 @@
-## 对象结构 [redis.h](https://github.com/antirez/redis/blob/2.8.24/src/redis.h#L419)
+## 对象结构 [redisObject](https://github.com/redis-io/redis/blob/3.0.0/src/redis.h#L411)
 <pre>
 typedef struct redisObject {
     //类型
