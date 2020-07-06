@@ -33,8 +33,11 @@ struct sdshdr {
 ### 编码设置 [tryObjectEncoding](https://github.com/antirez/redis/blob/3.0.0/src/object.c#L363)
 
 1. 检查是否可以表示为整型
-   * **检查是否可以使用共享整型内存**
-   * C uint64 取值范围 0 ~ 18446744073709551615（20位）
+   * 字符串长度小于等于21
+     * **21 = 20 + 1 (要判断的整数存储格式为字符串，所以末尾有\0)**
+     * C LLONG_MAX（有符合数） 取值范围 0 ~ 9223372036854775807（19位）
+     * C ULLONG_MAX（无符合数） 取值范围 0 ~ 18446744073709551615（20位）
+   * 检查是否可以使用共享整型内存
 2. 检查是否可以使用EMBSTR
    * **字符长度小于等于 REDIS_ENCODING_EMBSTR_SIZE_LIMIT（39）**
    * [redisObject](https://github.com/antirez/redis/blob/3.0.0/src/redis.h#L411) 长度为 16B
