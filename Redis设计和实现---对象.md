@@ -63,7 +63,7 @@ embstr对象只读，修改时embstr对象=>raw对象，保存为raw对象
 * hashtable
   * 其他情况
 ## 8.6 有序集合对象
-zset结构 [server.h/zset](https://github.com/antirez/redis/blob/2.8.24/src/redis.h#L577)
+zset结构 [server.h/zset](https://github.com/redis-io/redis/blob/3.0.0/src/redis.h#L598)
 <pre>
 typedef struct zset{
     zskiplist *zsl;
