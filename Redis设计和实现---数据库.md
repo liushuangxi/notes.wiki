@@ -73,12 +73,12 @@ PERSIST
 ### 9.6.1 惰性删除策略的实现
 实现函数 [db.c/expireIfNeeded](https://github.com/redis-io/redis/blob/3.0.0/src/db.c#L821)
 ### 9.6.2 定期删除策略的实现
-实现函数 [redis.c/activeExpireCycle](https://github.com/redis-io/redis/blob/3.0.0/src/redis.c#L755)
+实现函数 [redis.c/activeExpireCycle](https://github.com/redis/redis/blob/3.0.0/src/redis.c#L755)
 ## 9.7 AOF、RDB和复制功能对过期键的处理
 ### 9.7.1 生成RDB文件
 ### 9.7.2 载入RDB文件
 * 主服务器，载入未过期的键
-* 从服务器，载入所有的键
+* 从服务器，载入所有的键；数据同步的时候，数据库会被清空
 ### 9.7.3 AOF文件写入
 ### 9.7.4 AOF重写
 ### 9.7.5 复制
@@ -86,4 +86,4 @@ PERSIST
 * 键空间通知
 * 键事件通知
 ### 9.8.1 发送通知
-### 9.8.2 发送通知的实现
+### 9.8.2 发送通知的实现 [notifyKeyspaceEvent](https://github.com/redis/redis/blob/3.0.0/src/notify.c#L94)
