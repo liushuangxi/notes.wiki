@@ -21,7 +21,7 @@ typedef struct redisClient {
     redisDb *db;
 }redisClient;
 </pre>
-## 9.3 数据库键空间
+## 9.3 数据库键空间 [redisDb](https://github.com/redis/redis/blob/3.0.0/src/redis.h#L452)
 <pre>
 typedef struct redisDb {
     //数据库键空间，保存着数据库中的所有键值对
@@ -36,11 +36,11 @@ typedef struct redisDb {
 * FLUSHDB
 * RAMDOMKEY
 * DBSIZE
-### 读写键空间时的维护操作
+#### 读写键空间时的维护操作
 * 键空间命中(hit)次数和未命中(miss)次数
 * LRU(最后一次使用)时间
-* 过期，删除键
-* WATCH键，修改时标记键为脏
+* 键过期，则删除键
+* WATCH键，修改键时标记键为脏
 * 键修改，服务器通知
 ## 9.4 设置键的生存时间或过期时间
 ### 9.4.1 设置过期时间
