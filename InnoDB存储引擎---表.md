@@ -45,7 +45,6 @@ src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/I
 * 最小：2
 * 最大：7992；16KB / 2 - 200
 
-## [4.2 InnoDB逻辑存储结构](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---InnoDB逻辑存储结构)
 ## [4.3 InnoDB行记录格式](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---InnoDB行记录格式)
 ## [4.4 InnoDB数据页结构](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---InnoDB数据页结构)
 ## 4.5 Named File Formats机制
