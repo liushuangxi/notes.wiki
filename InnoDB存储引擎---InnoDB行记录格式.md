@@ -23,7 +23,7 @@
   * 第1列
   * 第2列
 
-### 4.3.2 Redundant
+### 4.3.2 [Redundant](https://dev.mysql.com/doc/internals/en/innodb-overview.html)
 结构
 * 字段长度偏移列表
   * 按照列的顺序逆序放置
