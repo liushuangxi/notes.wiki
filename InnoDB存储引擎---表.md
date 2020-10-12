@@ -8,6 +8,7 @@
 
 <img alt='InnoDB逻辑存储结构' width='500px' 
 src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/IQ6rDHwoM64AhDBrqHHFDltZAZ6NaaUO.png">
+<img width='500px' src="https://img-blog.csdn.net/20140902191746906?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvendsZWFnbGU=/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/Center">
 
 ### 4.2.1 表空间
 存储内容
