@@ -45,7 +45,7 @@ src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/I
 ### 4.2.5 行
 每个页可存储行数
 * 最小：2
-* 最大：7992；16KB / 2 - 200
+* 最大：7992；16KB / 2 - 200，[设置](https://github.com/mysql/mysql-server/blob/5.7/storage/innobase/include/btr0btr.h#L49)
 
 ## [4.3 InnoDB行记录格式](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---InnoDB行记录格式)
 ## [4.4 InnoDB数据页结构](https://github.com/liushuangxi/notes/wiki/InnoDB存储引擎---InnoDB数据页结构)
