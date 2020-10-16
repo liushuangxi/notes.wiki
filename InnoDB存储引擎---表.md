@@ -9,9 +9,12 @@
 <img alt='InnoDB逻辑存储结构' width='500px' 
 src="https://raw.githubusercontent.com/liushuangxi/resource/master/images/2020/IQ6rDHwoM64AhDBrqHHFDltZAZ6NaaUO.png">
 <br>
-<img width='1000px' src="https://img-blog.csdn.net/20140902191746906?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvendsZWFnbGU=/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/Center">
 <br>
 <img width='1000px' src="https://img-blog.csdn.net/20180718113322315?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2JvaHU4Mw==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70">
+<br>
+<br>
+<img width='1000px' src="https://img-blog.csdn.net/20140902191746906?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvendsZWFnbGU=/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/Center">
+<br>
 ### 4.2.1 表空间
 存储内容
 * 每张表的表空间
