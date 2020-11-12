@@ -5,6 +5,27 @@
 ## 插件
 * [Ctags](http://ctags.sourceforge.net/)
 * [LeaderF](https://github.com/Yggdroot/LeaderF)
+<pre>
+let g:Lf_ShowDevIcons=0
+let g:Lf_WindowPosition = 'popup'
+let g:Lf_PreviewInPopup = 1
+let g:Lf_StlSeparator = { 'left': "\ue0b0", 'right': "\ue0b2", 'font': "DejaVu Sans Mono for Powerline" }
+let g:Lf_PreviewResult = {'Function': 0, 'BufTag': 0 }
+
+let g:Lf_UseCache = 0
+let g:Lf_UseMemoryCache = 0
+
+map lf :Leaderf file <cr>
+map lt :Leaderf tag<cr>
+map lb :Leaderf buffer<cr>
+</pre>
+* [TagBar](http://www.vim.org/scripts/script.php?script_id=3465)
+<pre>
+let g:tagbar_ctags_bin='/usr/local/bin/ctags'
+let g:tagbar_width=30
+map tb :TagbarToggle <cr>
+autocmd BufReadPost *.php,*.c,*.cc,*.h call tagbar#autoopen()
+</pre>
 * [ag](https://github.com/rking/ag.vim)
 * [ack.vim](https://github.com/mileszs/ack.vim)
 * [neocomplete](https://github.com/Shougo/neocomplete.vim)
