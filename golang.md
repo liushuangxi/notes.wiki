@@ -11,4 +11,4 @@
 }
 </pre>
 
-## [vim-go](https://bewaremypower.github.io/2019/06/21/%E6%88%91%E7%9A%84vim%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA-3-Go%E5%BC%80%E5%8F%91%E9%85%8D%E7%BD%AE/)
+## [vim-go](https://bewaremypower.github.io/2019/06/21/我的vim开发环境搭建-3-Go开发配置/)
