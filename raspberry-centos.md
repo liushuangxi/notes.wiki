@@ -20,7 +20,7 @@ resize2fs /dev/mmcblk0p3
 </pre>
 
 ### 镜像源
-[How Can I Enable EPEL 7 on armhfp](https://wiki.centos.org/SpecialInterestGroup/AltArch/armhfp#How_Can_I_Enable_EPEL_7_on_armhfp_.3F)
+[PHP 7.2 for CentOS 7 armhfp](https://seven.centos.org/2018/01/php-7-2-for-centos-7-armhfp/)
 <pre>
 # CentOS-Base.repo
 #
