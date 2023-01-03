@@ -1,5 +1,7 @@
 ### 联网
 <pre>
+https://blog.csdn.net/qq_45624685/article/details/122633136
+
 查找wifi
 nmcli d wifi
 
